@@ -1233,6 +1233,17 @@
  },
  {
   "nr": 185,
+  "ordner": "massiv_185_central_mexican_volcanoes_nevado_de_toluca",
+  "name": "Central Mexican Volcanoes, Nevado de Toluca",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 14953,
+  "routen": 9,
+  "mb": 5.6,
+  "version": 1
+ },
+ {
+  "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_pico_de_orizaba",
   "name": "Central Mexican Volcanoes, Pico de Orizaba",
   "art": "Massiv",
