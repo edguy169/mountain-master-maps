@@ -573,6 +573,17 @@
  },
  {
   "nr": 97,
+  "ordner": "massiv_97_cordillera_real_illampu",
+  "name": "Cordillera Real, Illampu",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 68972,
+  "routen": 41,
+  "mb": 15.4,
+  "version": 1
+ },
+ {
+  "nr": 97,
   "ordner": "massiv_97_cordillera_real_illimani",
   "name": "Cordillera Real, Illimani",
   "art": "Massiv",

@@ -1,0 +1,768 @@
+{
+ "format": 1,
+ "nr": 97,
+ "name": "Cordillera Real, Illampu",
+ "ordner": "massiv_97_cordillera_real_illampu",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32719,
+ "ursprung": [
+  539202.5,
+  8261697.5
+ ],
+ "groesse": [
+  22355.0,
+  23935.0
+ ],
+ "zmin": 2854.79443359375,
+ "zmax": 6427.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 287,
+ "baumgrenze": 3900,
+ "schneegrenze": 5300,
+ "raster": {
+  "res": 5.0,
+  "nx": 4472,
+  "ny": 4788
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 2730.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 559,
+    "ny": 599
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 1118,
+    "ny": 1197
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 2236,
+    "ny": 2394
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 4472,
+    "ny": 4788
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "3": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.68,
+    "mittel": 0.279,
+    "grob": 0.041
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 9,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 24,
+     "ohne_eigene_hoehe": 0.208
+    },
+    {
+     "stufe": 3,
+     "kacheln": 78,
+     "ohne_eigene_hoehe": 0.409
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2024"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.236,
+  0.216,
+  0.186
+ ],
+ "stueck": {
+  "nr": "119.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 258.4,
+  "einheiten": 3,
+  "nebengipfel": 17
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e02a000",
+  "e02a001",
+  "e02a002"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    11128.9,
+    8981.0,
+    5880.7
+   ],
+   "felder_von": 68800,
+   "felder": 34
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    11213.6,
+    8423.9,
+    5765.1
+   ],
+   "felder_von": 68834,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    10704.6,
+    9236.4,
+    5843.0
+   ],
+   "felder_von": 68852,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    13515.6,
+    8509.4,
+    5128.6
+   ],
+   "felder_von": 68868,
+   "felder": 17
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    13349.9,
+    8658.3,
+    5201.7
+   ],
+   "felder_von": 68885,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    16972.1,
+    6789.1,
+    3802.4
+   ],
+   "felder_von": 68899,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    14655.8,
+    8119.4,
+    4435.7
+   ],
+   "felder_von": 68910,
+   "felder": 10
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    8129.2,
+    12836.8,
+    5404.7
+   ],
+   "felder_von": 68920,
+   "felder": 32
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    10245.6,
+    13831.6,
+    5921.1
+   ],
+   "felder_von": 68952,
+   "felder": 11
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    10234.9,
+    14630.3,
+    6014.3
+   ],
+   "felder_von": 68963,
+   "felder": 9
+  }
+ ],
+ "waende": [],
+ "felder": 68972,
+ "felder_gelaende": 68800,
+ "routen": 41,
+ "bau": {
+  "sekunden": 436,
+  "speicher_mb": 2409,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 30527,
+    "nf": 30647,
+    "nw": 7,
+    "sekunden": 170,
+    "speicher_mb": 1008
+   },
+   {
+    "nr": 2,
+    "n0": 23962,
+    "nf": 24014,
+    "nw": 3,
+    "sekunden": 165,
+    "speicher_mb": 2409
+   },
+   {
+    "nr": 3,
+    "n0": 14311,
+    "nf": 14311,
+    "nw": 0,
+    "sekunden": 94,
+    "speicher_mb": 1963
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
