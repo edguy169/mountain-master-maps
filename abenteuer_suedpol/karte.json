@@ -1,0 +1,340 @@
+{
+ "format": 1,
+ "nr": 252,
+ "ordner": "abenteuer_suedpol",
+ "kurz": "suedpol",
+ "ziel": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
+ "name": "Auf Skiern zum Südpol",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=stere +lat_0=-90 +lat_ts=-84.99 +lon_0=-80.60 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "polar"
+ },
+ "ursprung": [
+  -128000.0,
+  1248000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 513,
+  "ny": 2753
+ },
+ "groesse": [
+  256000.0,
+  1376000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": 84.1,
+ "zmax": 3054.4,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 321
+ },
+ "route": "route.json",
+ "laenge_km": 1130,
+ "punkte": 1318081,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Fels, Moränen und Schelfeis",
+   "name": "SCAR Antarctic Digital Database, British Antarctic Survey (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "SCAR Composite Gazetteer of Antarctica"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.3
+  }
+ ],
+ "bau": {
+  "sekunden": 340.6,
+  "speicher_mb": 1502,
+  "hoehenkacheln": 936,
+  "teile": [
+   {
+    "von": "Hercules Inlet",
+    "bis": "Aufstieg bei den Wilson-Nunatakern",
+    "km": 14,
+    "linie_km": 13.95,
+    "luft_km": 13.16
+   },
+   {
+    "von": "Aufstieg bei den Wilson-Nunatakern",
+    "bis": "Messpunkt 80,6 Grad Süd",
+    "km": 68,
+    "linie_km": 63.58,
+    "luft_km": 62.7
+   },
+   {
+    "von": "Messpunkt 80,6 Grad Süd",
+    "bis": "Messpunkt 81,6 Grad Süd",
+    "km": 118,
+    "linie_km": 118.66,
+    "luft_km": 118.66
+   },
+   {
+    "von": "Messpunkt 81,6 Grad Süd",
+    "bis": "Erster Nachschub bei 83 Grad",
+    "km": 153,
+    "linie_km": 152.14,
+    "luft_km": 151.87
+   },
+   {
+    "von": "Erster Nachschub bei 83 Grad",
+    "bis": "Thiel Corner Skiway",
+    "km": 230,
+    "linie_km": 232.95,
+    "luft_km": 232.67
+   },
+   {
+    "von": "Thiel Corner Skiway",
+    "bis": "Dritter Nachschub bei 87 Grad",
+    "km": 213,
+    "linie_km": 214.08,
+    "luft_km": 214.08
+   },
+   {
+    "von": "Dritter Nachschub bei 87 Grad",
+    "bis": "Letzter Breitengrad (89 Grad)",
+    "km": 223,
+    "linie_km": 223.38,
+    "luft_km": 223.38
+   },
+   {
+    "von": "Letzter Breitengrad (89 Grad)",
+    "bis": "Geografischer Südpol",
+    "km": 111,
+    "linie_km": 111.69,
+    "luft_km": 111.69
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Aufstieg vom Schelfeis durch die Spaltenzone",
+    "stufe": 2,
+    "anteil_vorher": 0.0,
+    "anteil": 0.1502
+   },
+   {
+    "abschnitt": "Offene Schneefläche",
+    "stufe": 1,
+    "anteil_vorher": 0.0,
+    "anteil": 0.05
+   },
+   {
+    "abschnitt": "Weg zum Thiel Corner",
+    "stufe": 2,
+    "anteil_vorher": 0.0,
+    "anteil": 0.15
+   }
+  ],
+  "spur": {
+   "was": "Lagerplätze einer Skitour vom November 2021 bis Januar 2022, Breite und Länge aus den Tagesberichten",
+   "punkte": [
+    {
+     "tag": 1,
+     "lat": -79.9908,
+     "lon": -79.9165,
+     "in_linie": true,
+     "abstand_km": 0.1
+    },
+    {
+     "tag": 2,
+     "lat": -80.0428,
+     "lon": -80.2431,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 4,
+     "lat": -80.2292,
+     "lon": -80.6076,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 5,
+     "lat": -80.3923,
+     "lon": -80.549,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 6,
+     "lat": -80.497,
+     "lon": -80.3262,
+     "in_linie": false,
+     "abstand_km": 4.6
+    },
+    {
+     "tag": 9,
+     "lat": -81.0487,
+     "lon": -80.0143,
+     "in_linie": false,
+     "abstand_km": 10.4
+    },
+    {
+     "tag": 12,
+     "lat": -81.7539,
+     "lon": -80.2173,
+     "in_linie": false,
+     "abstand_km": 5.8
+    },
+    {
+     "tag": 14,
+     "lat": -82.2256,
+     "lon": -80.3618,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 18,
+     "lat": -83.1803,
+     "lon": -80.5825,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 22,
+     "lat": -84.1743,
+     "lon": -80.8448,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 23,
+     "lat": -84.3902,
+     "lon": -80.8387,
+     "in_linie": false,
+     "abstand_km": 1.2
+    },
+    {
+     "tag": 24,
+     "lat": -84.6249,
+     "lon": -81.0745,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": 25,
+     "lat": -84.8611,
+     "lon": -81.0115,
+     "in_linie": true,
+     "abstand_km": 0.1
+    },
+    {
+     "tag": 26,
+     "lat": -85.0881,
+     "lon": -80.778,
+     "in_linie": false,
+     "abstand_km": 0.1
+    },
+    {
+     "tag": 44,
+     "lat": -88.9366,
+     "lon": -80.5265,
+     "in_linie": false,
+     "abstand_km": 1.0
+    },
+    {
+     "tag": 45,
+     "lat": -89.1155,
+     "lon": -80.9593,
+     "in_linie": false,
+     "abstand_km": 0.1
+    },
+    {
+     "tag": 46,
+     "lat": -89.3332,
+     "lon": -78.7503,
+     "in_linie": false,
+     "abstand_km": 2.9
+    },
+    {
+     "tag": 47,
+     "lat": -89.5567,
+     "lon": -77.1139,
+     "in_linie": false,
+     "abstand_km": 3.3
+    },
+    {
+     "tag": 48,
+     "lat": -89.7636,
+     "lon": -80.3951,
+     "in_linie": false,
+     "abstand_km": 0.3
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+Prüfung Abenteuer suedpol, Version 1
+Gelände: 321 Kacheln, 1314816 Zellen zu 500 m, 84 bis 3054 m hoch, steilste Stelle 37 Grad, Spalten keine/wenige/viele/sehr viele 1293276/18313/3034/193
+Linie: 2266 Punkte, 1130 km, steilste Stelle 4.9 Grad, 3442 m hinauf, 781 m hinunter, Spalten an 80 Punkten
+Wegpunkte: 9, größter Höhenunterschied zur Recherche 8 m, berichtigt 2
+Gefahren: Wind und Sturm in 5, Kälte in 5, Spalten in 3, Windrippen in 3, Keine Sicht in 2, Höhe in 2, Erschöpfung in 1 von 7 Abschnitten
+Vergleich mit einer echten Tour: 19 Lagerplätze, im Mittel 1.6 km und höchstens 10.4 km neben der Linie
+Stationen 4, Orte 18, Rekorde 9, 1.49 MB
+FERTIG: ja
