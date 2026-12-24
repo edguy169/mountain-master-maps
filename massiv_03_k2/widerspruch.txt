@@ -1,0 +1,32 @@
+Widersprüche im Massiv 3, 647551 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     42  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2379 (x 37550, y 29800) 5528 bis 5537 m, 43 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 208529 (x 19830, y 34870) 4831 bis 4843 m, 41 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 355180 (x 39172, y 52529) 4063 bis 4108 m, 18 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
+             Feld 489190 (x 31710, y 31295) 4584 bis 4598 m, 51 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 646176 (x 48747, y 30093) 5086 bis 5114 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    370  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 14600 (x 50980, y 35666) 4561 bis 4624 m, 18 Grad, Rinne, Boden Moräne, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
+             Feld 197786 (x 22635, y 33020) 5536 bis 5582 m, 44 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 1, Haken 3, Lager 0
+             Feld 248361 (x 50238, y 19350) 7973 bis 8040 m, 59 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 351978 (x 41173, y 51609) 5220 bis 5261 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 644461 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Erstbesteigung 1980 allein durch Ivano Ghirardini: Rinne auf der rechten Bergseite, Grat und Gipfelwand geht zwischendurch 153 m bergab
+HINWEIS        Route Südostwand, Route der Erstbesteigung 1960 geht zwischendurch 218 m bergab
+HINWEIS        Route Versuch 1938: Serac-Gletscher und Südostwand, Umkehr rund 200 m unter dem Gipfel geht zwischendurch 158 m bergab
+HINWEIS        Route Versuch 1957: Manchester Himalayan Expedition, Südostwand, rund 100 m unter dem Gipfel umgekehrt geht zwischendurch 173 m bergab
+HINWEIS        Route Ostgrat (Ziel der Briten 1989), erreicht wurde nur der Fuß des Masherbrum East geht zwischendurch 391 m bergab
+HINWEIS        Route Ostwand: Erkundung 1987 durch Child, Swenson, Scott und Macartney-Snape, bis 6500 m abgebrochen geht zwischendurch 248 m bergab
+HINWEIS        Route Westgrat und Nordwestgrat, britische Erstbesteigung 1956 geht zwischendurch 641 m bergab
+HINWEIS        Route Südostgrat, französische Route 1956 geht zwischendurch 245 m bergab
+HINWEIS        Route Skil-Brum-Sattel, Versuch 1995 (Italiener unter Visintini), am Sattel abgebrochen geht zwischendurch 167 m bergab
+HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwischendurch 506 m bergab
+HINWEIS        Route Slowenische Route über die Südsüdostwand (Jugoslawische Route) geht zwischendurch 385 m bergab
+HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 687 m bergab
+HINWEIS        Route No Fear, Nordwestwand (2011) geht zwischendurch 737 m bergab
+HINWEIS        Route Südostpfeiler, italienische Route 1988 geht zwischendurch 160 m bergab
+HINWEIS        Route Ostwand, Russian Roulette 2013 geht zwischendurch 156 m bergab
+HINWEIS        Route Magic Line (Südsüdwestpfeiler) über den Negrotto-Sattel, Polen und Slowaken 1986 geht zwischendurch 217 m bergab
+HINWEIS        Route Westwand (direkt): russische Expedition 2007 geht zwischendurch 191 m bergab
+WIDERSPRUCHSFREI: ja

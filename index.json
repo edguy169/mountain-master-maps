@@ -22,6 +22,17 @@
   "version": 1
  },
  {
+  "nr": 3,
+  "ordner": "massiv_03_k2",
+  "name": "Baltoro, K2",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 647551,
+  "routen": 103,
+  "mb": 105.8,
+  "version": 1
+ },
+ {
   "nr": 5,
   "ordner": "massiv_05_mont_blanc",
   "name": "Mont Blanc",
