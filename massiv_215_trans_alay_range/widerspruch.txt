@@ -1,0 +1,17 @@
+Widersprüche im Massiv 215, 126118 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    122  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 244 (x 7940, y 1860) 4116 bis 4125 m, 32 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 21118 (x 20672, y 9732) 5537 bis 5592 m, 47 Grad, Firnhang, Boden Firn, Fels 1, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 50952 (x 22255, y 13771) 6327 bis 6414 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 67036 (x 11876, y 16316) 5607 bis 5627 m, 35 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 125973 (x 9265, y 14122) 5270 bis 5310 m, 68 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Überschreitung vom Pik Dserschinski (1960) geht zwischendurch 865 m bergab
+HINWEIS        Route Überschreitung vom Pik Oktjabrski (1955) geht zwischendurch 954 m bergab
+HINWEIS        Route Überschreitung Oktjabrski, Lenin, Dserschinski (Georgier 1960) geht zwischendurch 954 m bergab
+HINWEIS        Route Westrippe des Oktjabrski und Überschreitung (ZSKA 1964) geht zwischendurch 941 m bergab
+HINWEIS        Route Überschreitung vom Pik Schukow (1967) geht zwischendurch 405 m bergab
+HINWEIS        Route Überschreitung von einem Sechstausender (Pjankow 1967) geht zwischendurch 170 m bergab
+HINWEIS        Route Über Pik Spartak vom Korschenewski-Gletscher (1991) geht zwischendurch 339 m bergab
+HINWEIS        Route Über Pik XIX. Parteitag und Spartak (1982) geht zwischendurch 499 m bergab
+WIDERSPRUCHSFREI: ja

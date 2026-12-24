@@ -495,6 +495,17 @@
   "version": 1
  },
  {
+  "nr": 215,
+  "ordner": "massiv_215_trans_alay_range",
+  "name": "Trans-Alay Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 126118,
+  "routen": 31,
+  "mb": 13.3,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
