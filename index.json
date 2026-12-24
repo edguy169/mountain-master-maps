@@ -605,6 +605,17 @@
   "version": 1
  },
  {
+  "nr": 89,
+  "ordner": "massiv_89_mount_kenya",
+  "name": "Mount Kenya",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 18784,
+  "routen": 43,
+  "mb": 6.3,
+  "version": 1
+ },
+ {
   "nr": 94,
   "ordner": "massiv_94_garhwal_himalaya_panchachuli_ii",
   "name": "Garhwal Himalaya, Panchachuli II",
