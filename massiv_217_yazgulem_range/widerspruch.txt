@@ -1,0 +1,16 @@
+Widersprüche im Massiv 217, 56364 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    142  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1859 (x 11702, y 6379) 5836 bis 5872 m, 36 Grad, Randkluft, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 13849 (x 6325, y 10420) 6147 bis 6202 m, 52 Grad, Riss, Boden Firn, Fels 8, Eis 4, Griffe 3, Haken 1, Lager 0
+             Feld 21672 (x 7446, y 12079) 5832 bis 5905 m, 59 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 8, Eis 3, Griffe 3, Haken 2, Lager 0
+             Feld 27909 (x 7750, y 13496) 5700 bis 5758 m, 40 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 55092 (x 5539, y 13899) 4730 bis 4762 m, 68 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Südostschulter über den Pik Tumanny (Sawwon 1960) geht zwischendurch 184 m bergab
+HINWEIS        Route Südgrat über den Pik Schipka (Artjuchin 1968) geht zwischendurch 512 m bergab
+HINWEIS        Route Südwestwand (Nekrassow 1968) geht zwischendurch 201 m bergab
+HINWEIS        Route Pfeiler der Südwand vom Chabarwiw-Gletscher (Iwanowa 1979) geht zwischendurch 199 m bergab
+HINWEIS        Route Rechter Teil der Südostwand (Saidler 1979) geht zwischendurch 153 m bergab
+HINWEIS        Route Gegenpfeiler am Südgrat (Staroselz 1969) geht zwischendurch 201 m bergab
+HINWEIS        Route Südwestwand, Route Studenin 1979 geht zwischendurch 199 m bergab
+WIDERSPRUCHSFREI: ja

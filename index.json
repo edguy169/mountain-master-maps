@@ -825,6 +825,17 @@
   "version": 1
  },
  {
+  "nr": 217,
+  "ordner": "massiv_217_yazgulem_range",
+  "name": "Yazgulem Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 56364,
+  "routen": 20,
+  "mb": 9.1,
+  "version": 1
+ },
+ {
   "nr": 226,
   "ordner": "massiv_226_zion_canyon",
   "name": "Zion Canyon",
