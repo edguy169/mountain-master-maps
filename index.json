@@ -561,6 +561,17 @@
   "version": 1
  },
  {
+  "nr": 78,
+  "ordner": "massiv_78_kanadische_rockies_mount_edith_cavell",
+  "name": "Kanadische Rockies, Mount Edith Cavell",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24215,
+  "routen": 12,
+  "mb": 7.2,
+  "version": 1
+ },
+ {
   "nr": 81,
   "ordner": "massiv_81_ala_archa_kyrgyz_ala_too",
   "name": "Ala Archa / Kyrgyz Ala-Too",
