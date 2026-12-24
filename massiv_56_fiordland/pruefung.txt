@@ -1,0 +1,17 @@
+1. Felder 219045, Punkte im Gelände 46054575, Punkte in Wandnetzen 4260586
+   Stück 50.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Mount Tutoko             echt  2723 Modell  2723 
+2. Gipfel Sabre Peak               echt  2160 Modell  2160 
+2. Gipfel Mitre Peak               echt  1683 Modell  1683 
+3. Routen 21 (belegt 2, teilweise 11, geschätzt 8, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 7, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 72 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 366, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 66 %
+8. Weitab große Felder: 3243, im Mittel 25070 m² (alle anderen Felder im Gelände von oben: 144143, im Mittel 2877 m²)
+9. Rand des Stücks 50.1: Randlinie mit 1003 Punkten, geschlossen ja | Randfelder 1294, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 56 (mit Namen 47, nach der Höhe benannt 9) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 61.3 MB
+FERTIG: ja

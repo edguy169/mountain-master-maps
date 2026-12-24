@@ -375,6 +375,17 @@
  },
  {
   "nr": 56,
+  "ordner": "massiv_56_fiordland",
+  "name": "Fiordland",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 219045,
+  "routen": 28,
+  "mb": 60.2,
+  "version": 1
+ },
+ {
+  "nr": 56,
   "ordner": "massiv_56_neuseelaendische_alpen_mount_aspiring",
   "name": "Neuseeländische Alpen, Mount Aspiring",
   "art": "Massiv",
