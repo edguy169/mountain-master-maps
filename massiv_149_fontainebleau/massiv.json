@@ -1,0 +1,874 @@
+{
+ "format": 1,
+ "nr": 149,
+ "name": "Fontainebleau",
+ "ordner": "massiv_149_fontainebleau",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32631,
+ "ursprung": [
+  464300.5,
+  5366299.5
+ ],
+ "groesse": [
+  9899.0,
+  8399.0
+ ],
+ "zmin": 67.67870330810547,
+ "zmax": 135.21128845214844,
+ "halbkugel": "N",
+ "hauptwind_grad": 230,
+ "baumgrenze": 1900,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 9900,
+  "ny": 8400
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 50.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 16.0,
+    "nx": 619,
+    "ny": 525
+   },
+   {
+    "stufe": 1,
+    "res": 8.0,
+    "nx": 1238,
+    "ny": 1050
+   },
+   {
+    "stufe": 2,
+    "res": 4.0,
+    "nx": 2475,
+    "ny": 2100
+   },
+   {
+    "stufe": 3,
+    "res": 2.0,
+    "nx": 4950,
+    "ny": 4200
+   },
+   {
+    "stufe": 4,
+    "res": 1.0,
+    "nx": 9900,
+    "ny": 8400
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "2": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "3": [
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "4": [
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     3,
+     12
+    ],
+    [
+     4,
+     12
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     1,
+     13
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     1,
+     16
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 5,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 9,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 3,
+     "kacheln": 18,
+     "ohne_eigene_hoehe": 0.951
+    },
+    {
+     "stufe": 4,
+     "kacheln": 43,
+     "ohne_eigene_hoehe": 0.918
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.66,
+  0.63,
+  0.57
+ ],
+ "stueck": {
+  "nr": "184.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.2,
+  "einheiten": 13,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01marie_rose",
+  "e01prestat",
+  "e01joker",
+  "e01carre_das",
+  "e01wehrlin",
+  "e01abattoir",
+  "e02angle_allain",
+  "e02cetait_demain",
+  "e03ptit_toit",
+  "e04toit_cul_de_chien"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01marie_rose",
+   "datei": 0,
+   "ort": [
+    8938.4,
+    223.0,
+    89.6
+   ],
+   "felder_von": 340,
+   "felder": 4
+  },
+  {
+   "kurz": "e01prestat",
+   "datei": 0,
+   "ort": [
+    9000.9,
+    233.1,
+    90.6
+   ],
+   "felder_von": 344,
+   "felder": 2
+  },
+  {
+   "kurz": "e01joker",
+   "datei": 0,
+   "ort": [
+    9018.9,
+    244.6,
+    90.9
+   ],
+   "felder_von": 346,
+   "felder": 3
+  },
+  {
+   "kurz": "e01carre_das",
+   "datei": 0,
+   "ort": [
+    9043.8,
+    268.6,
+    91.4
+   ],
+   "felder_von": 349,
+   "felder": 3
+  },
+  {
+   "kurz": "e01wehrlin",
+   "datei": 0,
+   "ort": [
+    9043.3,
+    285.4,
+    91.4
+   ],
+   "felder_von": 352,
+   "felder": 2
+  },
+  {
+   "kurz": "e01abattoir",
+   "datei": 0,
+   "ort": [
+    9003.4,
+    286.7,
+    89.7
+   ],
+   "felder_von": 354,
+   "felder": 3
+  },
+  {
+   "kurz": "e02angle_allain",
+   "datei": 1,
+   "ort": [
+    9611.1,
+    427.0,
+    127.5
+   ],
+   "felder_von": 357,
+   "felder": 3
+  },
+  {
+   "kurz": "e02cetait_demain",
+   "datei": 1,
+   "ort": [
+    9604.4,
+    450.9,
+    119.7
+   ],
+   "felder_von": 360,
+   "felder": 3
+  },
+  {
+   "kurz": "e03ptit_toit",
+   "datei": 2,
+   "ort": [
+    955.6,
+    7000.2,
+    91.9
+   ],
+   "felder_von": 363,
+   "felder": 3
+  },
+  {
+   "kurz": "e04toit_cul_de_chien",
+   "datei": 3,
+   "ort": [
+    361.0,
+    8151.0,
+    79.7
+   ],
+   "felder_von": 366,
+   "felder": 4
+  }
+ ],
+ "waende": [
+  {
+   "name": "Block der Marie Rose",
+   "wand": "e01marie_rose",
+   "mitte": [
+    8938.4,
+    223.0,
+    89.6
+   ],
+   "blick_grad": 230,
+   "breite": 37,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    36.6
+   ]
+  },
+  {
+   "name": "Block der Prestat",
+   "wand": "e01prestat",
+   "mitte": [
+    9000.9,
+    233.1,
+    90.6
+   ],
+   "blick_grad": 305,
+   "breite": 35,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    34.6
+   ]
+  },
+  {
+   "name": "Block der Joker",
+   "wand": "e01joker",
+   "mitte": [
+    9018.9,
+    244.6,
+    90.9
+   ],
+   "blick_grad": 204,
+   "breite": 34,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    34.5
+   ]
+  },
+  {
+   "name": "Block des Carré d'As",
+   "wand": "e01carre_das",
+   "mitte": [
+    9043.8,
+    268.6,
+    91.4
+   ],
+   "blick_grad": 40,
+   "breite": 36,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    36.4
+   ]
+  },
+  {
+   "name": "Block der Fissure Wehrlin",
+   "wand": "e01wehrlin",
+   "mitte": [
+    9043.3,
+    285.4,
+    91.4
+   ],
+   "blick_grad": 188,
+   "breite": 37,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    36.7
+   ]
+  },
+  {
+   "name": "Block des Abattoir",
+   "wand": "e01abattoir",
+   "mitte": [
+    9003.4,
+    286.7,
+    89.7
+   ],
+   "blick_grad": 0,
+   "breite": 35,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    34.6
+   ]
+  },
+  {
+   "name": "Block des Angle Allain",
+   "wand": "e02angle_allain",
+   "mitte": [
+    9611.1,
+    427.0,
+    127.5
+   ],
+   "blick_grad": 314,
+   "breite": 35,
+   "hoehe": 8,
+   "s": [
+    0.0,
+    35.2
+   ]
+  },
+  {
+   "name": "Block von C'était demain",
+   "wand": "e02cetait_demain",
+   "mitte": [
+    9604.4,
+    450.9,
+    119.7
+   ],
+   "blick_grad": 148,
+   "breite": 39,
+   "hoehe": 9,
+   "s": [
+    0.0,
+    38.6
+   ]
+  },
+  {
+   "name": "Block des P'tit Toit",
+   "wand": "e03ptit_toit",
+   "mitte": [
+    955.6,
+    7000.2,
+    91.9
+   ],
+   "blick_grad": 340,
+   "breite": 36,
+   "hoehe": 7,
+   "s": [
+    0.0,
+    36.2
+   ]
+  },
+  {
+   "name": "Rocher du Cul de Chien",
+   "wand": "e04toit_cul_de_chien",
+   "mitte": [
+    360.9,
+    8151.0,
+    79.7
+   ],
+   "blick_grad": 145,
+   "breite": 39,
+   "hoehe": 6,
+   "s": [
+    0.0,
+    39.3
+   ]
+  }
+ ],
+ "felder": 370,
+ "felder_gelaende": 340,
+ "routen": 12,
+ "bau": {
+  "sekunden": 19,
+  "speicher_mb": 178,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 86,
+    "nf": 103,
+    "nw": 6,
+    "sekunden": 11,
+    "speicher_mb": 178
+   },
+   {
+    "nr": 2,
+    "n0": 61,
+    "nf": 67,
+    "nw": 2,
+    "sekunden": 1,
+    "speicher_mb": 172
+   },
+   {
+    "nr": 3,
+    "n0": 48,
+    "nf": 51,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 167
+   },
+   {
+    "nr": 4,
+    "n0": 76,
+    "nf": 80,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 171
+   },
+   {
+    "nr": 5,
+    "n0": 3,
+    "nf": 3,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 6,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 7,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 8,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 10,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 11,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 12,
+    "n0": 2,
+    "nf": 2,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 13,
+    "n0": 8,
+    "nf": 8,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "LiDAR HD, IGN (0,5 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "LiDAR HD, IGN (0,5 m), Licence Ouverte Etalab 2.0, frei auch für Verkauf",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

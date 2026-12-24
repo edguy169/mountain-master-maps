@@ -957,6 +957,17 @@
   "version": 1
  },
  {
+  "nr": 149,
+  "ordner": "massiv_149_fontainebleau",
+  "name": "Fontainebleau",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 370,
+  "routen": 12,
+  "mb": 2.1,
+  "version": 1
+ },
+ {
   "nr": 152,
   "ordner": "massiv_152_joshua_tree",
   "name": "Joshua Tree",

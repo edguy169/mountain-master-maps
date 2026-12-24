@@ -1,0 +1,58 @@
+[
+{
+"art": "markant",
+"name": "Bas Cuvier",
+"x": 8981.5,
+"y": 256.5,
+"z": 88,
+"feld": 22,
+"hoehe_echt": 88,
+"hoehe_modell": 88,
+"baujahr": null,
+"lager": null,
+"quelle": "https://27crags.com/crags/Bas-Cuvier/map",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Block des Angle Allain",
+"x": 9611.0,
+"y": 427.0,
+"z": 131,
+"feld": 357,
+"hoehe_echt": 131,
+"hoehe_modell": 131,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "95.2",
+"x": 914.5,
+"y": 7019.2,
+"z": 89,
+"feld": 182,
+"hoehe_echt": 89,
+"hoehe_modell": 88,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.harasdelafontaine.com/en/cottage-rock-climbing-fontainebleau",
+"herkunft": "geschätzt"
+},
+{
+"art": "markant",
+"name": "Cul de Chien",
+"x": 425.8,
+"y": 8047.6,
+"z": 80,
+"feld": 213,
+"hoehe_echt": 80,
+"hoehe_modell": 79,
+"baujahr": null,
+"lager": null,
+"quelle": "https://climbingaway.fr/en/climbing-areas/fontainebleau-les-trois-pignons-le-cul-de-chien",
+"herkunft": "geschätzt"
+}
+]
