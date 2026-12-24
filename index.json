@@ -297,6 +297,17 @@
   "version": 3
  },
  {
+  "nr": 76,
+  "ordner": "massiv_76_front_range",
+  "name": "Front Range",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 66965,
+  "routen": 22,
+  "mb": 26.3,
+  "version": 1
+ },
+ {
   "nr": 96,
   "ordner": "massiv_96_cotopaxi",
   "name": "Cotopaxi",
