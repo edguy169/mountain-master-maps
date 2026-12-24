@@ -506,6 +506,17 @@
   "version": 1
  },
  {
+  "nr": 78,
+  "ordner": "massiv_78_banff_und_bow_valley",
+  "name": "Banff und Bow Valley",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 165156,
+  "routen": 27,
+  "mb": 38.8,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",

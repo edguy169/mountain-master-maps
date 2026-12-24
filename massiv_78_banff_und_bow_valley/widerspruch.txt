@@ -1,0 +1,16 @@
+Widersprüche im Massiv 78, 165156 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     29  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 17522 (x 24024, y 21347) 2539 bis 2561 m, 39 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 50349 (x 24945, y 15782) 1387 bis 1399 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 88331 (x 45585, y 22610) 1680 bis 1696 m, 40 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 143502 (x 35530, y 25640) 1344 bis 1352 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 163447 (x 37451, y 23542) 2194 bis 2222 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS     76  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 5319 (x 20284, y 16160) 2908 bis 2949 m, 33 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 14406 (x 24515, y 20150) 1917 bis 1923 m, 47 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 143660 (x 37278, y 25727) 1555 bis 1582 m, 47 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 161870 (x 46811, y 18357) 1874 bis 1894 m, 75 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 164670 (x 37377, y 23245) 2202 bis 2242 m, 82 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Rundle Traverse geht zwischendurch 351 m bergab
+WIDERSPRUCHSFREI: ja
