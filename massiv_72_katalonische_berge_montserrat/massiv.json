@@ -4,15 +4,15 @@
  "name": "Katalonische Berge, Montserrat",
  "ordner": "massiv_72_katalonische_berge_montserrat",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32631,
  "ursprung": [
   395102.5,
-  4613297.5
+  4613197.5
  ],
  "groesse": [
   13485.0,
-  14845.0
+  14775.0
  ],
  "zmin": 69.42025756835938,
  "zmax": 1234.3646240234375,
@@ -23,7 +23,7 @@
  "raster": {
   "res": 5.0,
   "nx": 2698,
-  "ny": 2970
+  "ny": 2956
  },
  "pyramide": {
   "kachel": 512,
@@ -35,19 +35,19 @@
     "stufe": 0,
     "res": 20.0,
     "nx": 675,
-    "ny": 743
+    "ny": 739
    },
    {
     "stufe": 1,
     "res": 10.0,
     "nx": 1349,
-    "ny": 1485
+    "ny": 1478
    },
    {
     "stufe": 2,
     "res": 5.0,
     "nx": 2698,
-    "ny": 2970
+    "ny": 2956
    }
   ],
   "vorhanden": {
@@ -237,7 +237,7 @@
   "gelaende_stufen": {
    "anteil": {
     "fein": 0.808,
-    "mittel": 0.187,
+    "mittel": 0.188,
     "grob": 0.005
    },
    "je_stufe": [
@@ -249,12 +249,12 @@
     {
      "stufe": 1,
      "kacheln": 9,
-     "ohne_eigene_hoehe": 0.23
+     "ohne_eigene_hoehe": 0.224
     },
     {
      "stufe": 2,
      "kacheln": 31,
-     "ohne_eigene_hoehe": 0.53
+     "ohne_eigene_hoehe": 0.528
     }
    ]
   }
@@ -269,15 +269,15 @@
  "maske_ansicht": "gelaende/maske_ansicht.png",
  "felsfarbe": [
   0.207,
-  0.173,
-  0.133
+  0.174,
+  0.134
  ],
  "stueck": {
   "nr": "68.1",
   "gebiet": "gelaende/gebiet.png",
   "rand": "rand.json",
   "rand_felder": "rand.bin",
-  "flaeche_km2": 63.5,
+  "flaeche_km2": 63.4,
   "einheiten": 1,
   "nebengipfel": 40
  },
@@ -424,11 +424,7 @@
   "e01a139",
   "e01a140",
   "e01a141",
-  "e01a142",
-  "e01a143",
-  "e01a144",
-  "e01a145",
-  "e01a146"
+  "e01a142"
  ],
  "wandnetze_dateien": [
   "waende/netze_01.mmw"
@@ -444,33 +440,33 @@
    "kurz": "e01a000",
    "datei": 0,
    "ort": [
-    5260.8,
-    6394.3,
-    972.3
+    5260.1,
+    6294.5,
+    972.6
    ],
-   "felder_von": 33428,
-   "felder": 104
+   "felder_von": 33459,
+   "felder": 111
   },
   {
    "kurz": "e01a001",
    "datei": 0,
    "ort": [
-    4159.9,
-    6037.8,
-    1002.8
+    4162.3,
+    5938.0,
+    1003.7
    ],
-   "felder_von": 33532,
-   "felder": 110
+   "felder_von": 33570,
+   "felder": 104
   },
   {
    "kurz": "e01a002",
    "datei": 0,
    "ort": [
-    6255.5,
-    6607.1,
-    1001.0
+    6255.2,
+    6506.4,
+    1001.1
    ],
-   "felder_von": 33642,
+   "felder_von": 33674,
    "felder": 139
   },
   {
@@ -478,241 +474,241 @@
    "datei": 0,
    "ort": [
     6045.0,
-    6467.6,
-    1007.6
+    6367.4,
+    1007.2
    ],
-   "felder_von": 33781,
-   "felder": 55
+   "felder_von": 33813,
+   "felder": 51
   },
   {
    "kurz": "e01a004",
    "datei": 0,
    "ort": [
-    7842.1,
-    7553.3,
-    813.8
+    7842.4,
+    7453.4,
+    813.7
    ],
-   "felder_von": 33836,
-   "felder": 116
+   "felder_von": 33864,
+   "felder": 117
   },
   {
    "kurz": "e01a005",
    "datei": 0,
    "ort": [
-    5872.3,
-    6540.8,
-    1051.6
+    5872.0,
+    6442.1,
+    1052.4
    ],
-   "felder_von": 33952,
-   "felder": 112
+   "felder_von": 33981,
+   "felder": 106
   },
   {
    "kurz": "e01a006",
    "datei": 0,
    "ort": [
-    8463.5,
-    8742.0,
-    709.4
+    8464.3,
+    8639.5,
+    708.1
    ],
-   "felder_von": 34064,
-   "felder": 95
+   "felder_von": 34087,
+   "felder": 101
   },
   {
    "kurz": "e01a007",
    "datei": 0,
    "ort": [
-    6663.7,
-    7060.5,
-    973.5
+    6663.1,
+    6962.1,
+    976.0
    ],
-   "felder_von": 34159,
-   "felder": 97
+   "felder_von": 34188,
+   "felder": 93
   },
   {
    "kurz": "e01a008",
    "datei": 0,
    "ort": [
-    8574.9,
-    10111.9,
-    492.6
+    8575.1,
+    10011.7,
+    492.5
    ],
-   "felder_von": 34256,
+   "felder_von": 34281,
    "felder": 45
   },
   {
    "kurz": "e01a009",
    "datei": 0,
    "ort": [
-    4624.6,
-    6148.5,
-    925.6
+    4624.8,
+    6049.1,
+    926.0
    ],
-   "felder_von": 34301,
-   "felder": 18
+   "felder_von": 34326,
+   "felder": 16
   },
   {
    "kurz": "e01a010",
    "datei": 0,
    "ort": [
-    5452.1,
-    7220.4,
-    994.9
+    5452.6,
+    7120.6,
+    994.3
    ],
-   "felder_von": 34319,
-   "felder": 52
+   "felder_von": 34342,
+   "felder": 53
   },
   {
    "kurz": "e01a011",
    "datei": 0,
    "ort": [
-    6152.1,
-    8714.8,
-    698.1
+    6152.2,
+    8614.8,
+    697.9
    ],
-   "felder_von": 34371,
-   "felder": 46
+   "felder_von": 34395,
+   "felder": 48
   },
   {
    "kurz": "e01a012",
    "datei": 0,
    "ort": [
-    6493.7,
-    6873.8,
-    988.9
+    6492.5,
+    6772.6,
+    988.3
    ],
-   "felder_von": 34417,
-   "felder": 41
+   "felder_von": 34443,
+   "felder": 44
   },
   {
    "kurz": "e01a013",
    "datei": 0,
    "ort": [
-    7669.2,
-    6982.3,
-    574.2
+    7667.3,
+    6880.6,
+    573.6
    ],
-   "felder_von": 34458,
-   "felder": 38
+   "felder_von": 34487,
+   "felder": 36
   },
   {
    "kurz": "e01a014",
    "datei": 0,
    "ort": [
-    7863.6,
-    8300.3,
-    842.9
+    7865.2,
+    8199.4,
+    843.3
    ],
-   "felder_von": 34496,
-   "felder": 18
+   "felder_von": 34523,
+   "felder": 22
   },
   {
    "kurz": "e01a015",
    "datei": 0,
    "ort": [
-    7764.9,
-    10178.5,
+    7764.0,
+    10078.6,
     561.3
    ],
-   "felder_von": 34514,
-   "felder": 33
+   "felder_von": 34545,
+   "felder": 34
   },
   {
    "kurz": "e01a016",
    "datei": 0,
    "ort": [
-    5509.4,
-    6725.2,
-    1115.9
+    5509.3,
+    6625.6,
+    1116.3
    ],
-   "felder_von": 34547,
+   "felder_von": 34579,
    "felder": 29
   },
   {
    "kurz": "e01a017",
    "datei": 0,
    "ort": [
-    5951.8,
-    8492.1,
-    683.4
+    5952.1,
+    8391.5,
+    683.6
    ],
-   "felder_von": 34576,
-   "felder": 34
+   "felder_von": 34608,
+   "felder": 30
   },
   {
    "kurz": "e01a018",
    "datei": 0,
    "ort": [
-    8926.3,
-    10125.9,
-    355.0
+    8925.5,
+    10026.7,
+    355.2
    ],
-   "felder_von": 34610,
-   "felder": 22
+   "felder_von": 34638,
+   "felder": 20
   },
   {
    "kurz": "e01a019",
    "datei": 0,
    "ort": [
     6154.6,
-    6437.0,
-    964.2
+    6336.3,
+    963.5
    ],
-   "felder_von": 34632,
-   "felder": 43
+   "felder_von": 34658,
+   "felder": 41
   },
   {
    "kurz": "e01a020",
    "datei": 0,
    "ort": [
     8826.2,
-    8694.1,
-    380.1
+    8594.0,
+    380.0
    ],
-   "felder_von": 34675,
-   "felder": 42
+   "felder_von": 34699,
+   "felder": 43
   },
   {
    "kurz": "e01a021",
    "datei": 0,
    "ort": [
-    5667.6,
-    6628.9,
-    1014.7
+    5667.7,
+    6527.7,
+    1013.2
    ],
-   "felder_von": 34717,
-   "felder": 22
+   "felder_von": 34742,
+   "felder": 16
   },
   {
    "kurz": "e01a022",
    "datei": 0,
    "ort": [
-    8456.3,
-    8280.6,
-    474.0
+    8455.8,
+    8180.0,
+    474.3
    ],
-   "felder_von": 34739,
+   "felder_von": 34758,
    "felder": 13
   },
   {
    "kurz": "e01a023",
    "datei": 0,
    "ort": [
-    5060.3,
-    8343.2,
-    620.3
+    5061.6,
+    8239.5,
+    623.2
    ],
-   "felder_von": 34752,
+   "felder_von": 34771,
    "felder": 10
   },
   {
    "kurz": "e01a024",
    "datei": 0,
    "ort": [
-    6161.2,
-    8398.9,
-    717.2
+    6160.9,
+    8299.5,
+    716.9
    ],
-   "felder_von": 34762,
+   "felder_von": 34781,
    "felder": 14
   },
   {
@@ -720,87 +716,87 @@
    "datei": 0,
    "ort": [
     6192.1,
-    8853.9,
-    670.5
+    8755.7,
+    667.9
    ],
-   "felder_von": 34776,
-   "felder": 24
+   "felder_von": 34795,
+   "felder": 22
   },
   {
    "kurz": "e01a026",
    "datei": 0,
    "ort": [
-    8292.6,
-    10280.7,
-    370.7
+    8425.6,
+    10153.9,
+    369.6
    ],
-   "felder_von": 34800,
-   "felder": 18
+   "felder_von": 34817,
+   "felder": 36
   },
   {
    "kurz": "e01a027",
    "datei": 0,
    "ort": [
     8104.2,
-    8569.9,
+    8469.8,
     840.3
    ],
-   "felder_von": 34818,
-   "felder": 30
+   "felder_von": 34853,
+   "felder": 32
   },
   {
    "kurz": "e01a028",
    "datei": 0,
    "ort": [
-    8036.1,
-    7923.8,
-    802.3
+    8036.5,
+    7823.4,
+    802.6
    ],
-   "felder_von": 34848,
+   "felder_von": 34885,
    "felder": 20
   },
   {
    "kurz": "e01a029",
    "datei": 0,
    "ort": [
-    8627.9,
-    8068.4,
-    466.2
+    8628.2,
+    7968.0,
+    466.3
    ],
-   "felder_von": 34868,
-   "felder": 32
+   "felder_von": 34905,
+   "felder": 33
   },
   {
    "kurz": "e01a030",
    "datei": 0,
    "ort": [
-    6258.7,
-    8839.5,
-    693.4
+    6258.8,
+    8739.5,
+    693.5
    ],
-   "felder_von": 34900,
-   "felder": 11
+   "felder_von": 34938,
+   "felder": 13
   },
   {
    "kurz": "e01a031",
    "datei": 0,
    "ort": [
     4195.9,
-    7297.7,
+    7197.7,
     772.5
    ],
-   "felder_von": 34911,
+   "felder_von": 34951,
    "felder": 26
   },
   {
    "kurz": "e01a032",
    "datei": 0,
    "ort": [
-    3399.1,
-    6248.4,
-    958.6
+    3399.2,
+    6148.3,
+    958.3
    ],
-   "felder_von": 34937,
+   "felder_von": 34977,
    "felder": 19
   },
   {
@@ -808,1254 +804,1210 @@
    "datei": 0,
    "ort": [
     6050.2,
-    7233.9,
-    1092.4
+    7132.5,
+    1093.4
    ],
-   "felder_von": 34956,
-   "felder": 17
+   "felder_von": 34996,
+   "felder": 19
   },
   {
    "kurz": "e01a034",
    "datei": 0,
    "ort": [
     9036.4,
-    9371.8,
-    583.7
+    9272.2,
+    584.0
    ],
-   "felder_von": 34973,
+   "felder_von": 35015,
    "felder": 16
   },
   {
    "kurz": "e01a035",
    "datei": 0,
    "ort": [
-    4284.9,
-    7455.4,
-    786.6
+    7895.6,
+    10175.6,
+    423.1
    ],
-   "felder_von": 34989,
-   "felder": 24
+   "felder_von": 35031,
+   "felder": 26
   },
   {
    "kurz": "e01a036",
    "datei": 0,
    "ort": [
-    7985.5,
-    7467.6,
-    628.1
+    4285.4,
+    7355.2,
+    787.1
    ],
-   "felder_von": 35013,
-   "felder": 14
+   "felder_von": 35057,
+   "felder": 24
   },
   {
    "kurz": "e01a037",
    "datei": 0,
    "ort": [
-    5461.4,
-    8382.2,
-    672.6
+    7985.5,
+    7367.1,
+    627.8
    ],
-   "felder_von": 35027,
-   "felder": 16
+   "felder_von": 35081,
+   "felder": 14
   },
   {
    "kurz": "e01a038",
    "datei": 0,
    "ort": [
-    7373.3,
-    7932.3,
-    1025.4
+    5462.0,
+    8281.9,
+    672.5
    ],
-   "felder_von": 35043,
-   "felder": 15
+   "felder_von": 35095,
+   "felder": 14
   },
   {
    "kurz": "e01a039",
    "datei": 0,
    "ort": [
-    7837.6,
-    8033.8,
-    782.2
+    7373.5,
+    7831.5,
+    1026.3
    ],
-   "felder_von": 35058,
-   "felder": 26
+   "felder_von": 35109,
+   "felder": 12
   },
   {
    "kurz": "e01a040",
    "datei": 0,
    "ort": [
-    6974.8,
-    7010.3,
-    752.4
+    7838.1,
+    7932.8,
+    782.8
    ],
-   "felder_von": 35084,
-   "felder": 17
+   "felder_von": 35121,
+   "felder": 24
   },
   {
    "kurz": "e01a041",
    "datei": 0,
    "ort": [
-    7504.2,
-    7607.2,
-    1037.2
+    6975.8,
+    6911.5,
+    752.6
    ],
-   "felder_von": 35101,
-   "felder": 19
+   "felder_von": 35145,
+   "felder": 17
   },
   {
    "kurz": "e01a042",
    "datei": 0,
    "ort": [
-    4428.5,
-    7546.7,
-    787.3
+    7504.1,
+    7507.5,
+    1037.7
    ],
-   "felder_von": 35120,
-   "felder": 7
+   "felder_von": 35162,
+   "felder": 16
   },
   {
    "kurz": "e01a043",
    "datei": 0,
    "ort": [
-    9066.4,
-    9055.3,
-    351.7
+    4428.5,
+    7448.7,
+    788.1
    ],
-   "felder_von": 35127,
-   "felder": 3
+   "felder_von": 35178,
+   "felder": 6
   },
   {
    "kurz": "e01a044",
    "datei": 0,
    "ort": [
-    6235.9,
-    7340.5,
-    1032.6
+    9058.0,
+    8933.6,
+    349.1
    ],
-   "felder_von": 35130,
-   "felder": 11
+   "felder_von": 35184,
+   "felder": 6
   },
   {
    "kurz": "e01a045",
    "datei": 0,
    "ort": [
-    7088.0,
-    8363.7,
-    1079.1
+    6234.2,
+    7239.0,
+    1036.0
    ],
-   "felder_von": 35141,
-   "felder": 5
+   "felder_von": 35190,
+   "felder": 8
   },
   {
    "kurz": "e01a046",
    "datei": 0,
    "ort": [
-    9058.4,
-    9223.9,
-    452.7
+    7085.8,
+    8267.7,
+    1081.1
    ],
-   "felder_von": 35146,
-   "felder": 18
+   "felder_von": 35198,
+   "felder": 6
   },
   {
    "kurz": "e01a047",
    "datei": 0,
    "ort": [
-    7471.3,
-    10137.4,
-    539.4
+    9058.1,
+    9123.1,
+    452.5
    ],
-   "felder_von": 35164,
-   "felder": 7
+   "felder_von": 35204,
+   "felder": 18
   },
   {
    "kurz": "e01a048",
    "datei": 0,
    "ort": [
-    6420.6,
-    6868.4,
-    1033.4
+    7473.1,
+    10037.6,
+    537.8
    ],
-   "felder_von": 35171,
-   "felder": 15
+   "felder_von": 35222,
+   "felder": 7
   },
   {
    "kurz": "e01a049",
    "datei": 0,
    "ort": [
-    8541.2,
-    7993.7,
-    598.5
+    6421.0,
+    6767.4,
+    1032.5
    ],
-   "felder_von": 35186,
-   "felder": 12
+   "felder_von": 35229,
+   "felder": 15
   },
   {
    "kurz": "e01a050",
    "datei": 0,
    "ort": [
-    6559.3,
-    9094.0,
-    795.6
+    8541.1,
+    7893.8,
+    598.4
    ],
-   "felder_von": 35198,
-   "felder": 5
+   "felder_von": 35244,
+   "felder": 12
   },
   {
    "kurz": "e01a051",
    "datei": 0,
    "ort": [
-    5414.1,
-    6657.4,
-    1136.8
+    6558.8,
+    8995.3,
+    794.6
    ],
-   "felder_von": 35203,
-   "felder": 9
+   "felder_von": 35256,
+   "felder": 5
   },
   {
    "kurz": "e01a052",
    "datei": 0,
    "ort": [
-    7533.9,
-    7769.1,
-    1054.3
+    5422.4,
+    6551.6,
+    1135.1
    ],
-   "felder_von": 35212,
-   "felder": 11
+   "felder_von": 35261,
+   "felder": 8
   },
   {
    "kurz": "e01a053",
    "datei": 0,
    "ort": [
-    3488.7,
-    7400.4,
-    711.8
+    7533.7,
+    7669.3,
+    1054.1
    ],
-   "felder_von": 35223,
-   "felder": 13
+   "felder_von": 35269,
+   "felder": 11
   },
   {
    "kurz": "e01a054",
    "datei": 0,
    "ort": [
-    8746.8,
-    9004.2,
-    544.1
+    3488.6,
+    7300.7,
+    711.7
    ],
-   "felder_von": 35236,
-   "felder": 14
+   "felder_von": 35280,
+   "felder": 13
   },
   {
    "kurz": "e01a055",
    "datei": 0,
    "ort": [
-    4874.7,
-    8323.4,
-    589.3
+    8746.7,
+    8902.9,
+    544.4
    ],
-   "felder_von": 35250,
-   "felder": 12
+   "felder_von": 35293,
+   "felder": 13
   },
   {
    "kurz": "e01a056",
    "datei": 0,
    "ort": [
-    6342.7,
-    9028.9,
-    668.5
+    4876.1,
+    8223.0,
+    588.8
    ],
-   "felder_von": 35262,
-   "felder": 8
+   "felder_von": 35306,
+   "felder": 13
   },
   {
    "kurz": "e01a057",
    "datei": 0,
    "ort": [
-    3471.3,
-    6371.7,
-    947.7
+    6343.1,
+    8927.7,
+    669.5
    ],
-   "felder_von": 35270,
-   "felder": 7
+   "felder_von": 35319,
+   "felder": 8
   },
   {
    "kurz": "e01a058",
    "datei": 0,
    "ort": [
-    5764.2,
-    6500.2,
-    926.2
+    3471.3,
+    6271.3,
+    947.7
    ],
-   "felder_von": 35277,
+   "felder_von": 35327,
    "felder": 9
   },
   {
    "kurz": "e01a059",
    "datei": 0,
    "ort": [
-    8329.0,
-    8524.3,
-    711.2
+    5764.4,
+    6400.2,
+    926.3
    ],
-   "felder_von": 35286,
-   "felder": 14
+   "felder_von": 35336,
+   "felder": 8
   },
   {
    "kurz": "e01a060",
    "datei": 0,
    "ort": [
-    6215.6,
-    9255.3,
-    585.7
+    8326.8,
+    8426.2,
+    711.8
    ],
-   "felder_von": 35300,
-   "felder": 8
+   "felder_von": 35344,
+   "felder": 15
   },
   {
    "kurz": "e01a061",
    "datei": 0,
    "ort": [
-    4976.3,
-    7259.3,
-    935.1
+    6215.6,
+    9153.7,
+    585.9
    ],
-   "felder_von": 35308,
-   "felder": 13
+   "felder_von": 35359,
+   "felder": 8
   },
   {
    "kurz": "e01a062",
    "datei": 0,
    "ort": [
-    7341.7,
-    7723.5,
-    1100.1
+    4976.2,
+    7159.2,
+    935.4
    ],
-   "felder_von": 35321,
-   "felder": 6
+   "felder_von": 35367,
+   "felder": 14
   },
   {
    "kurz": "e01a063",
    "datei": 0,
    "ort": [
-    5839.0,
-    6281.8,
-    794.4
+    7342.4,
+    7623.4,
+    1101.3
    ],
-   "felder_von": 35327,
-   "felder": 8
+   "felder_von": 35381,
+   "felder": 7
   },
   {
    "kurz": "e01a064",
    "datei": 0,
    "ort": [
-    6903.2,
-    7271.3,
-    923.7
+    5839.0,
+    6181.5,
+    794.2
    ],
-   "felder_von": 35335,
-   "felder": 10
+   "felder_von": 35388,
+   "felder": 8
   },
   {
    "kurz": "e01a065",
    "datei": 0,
    "ort": [
-    4434.8,
-    7389.2,
-    796.5
+    6903.3,
+    7171.3,
+    923.6
    ],
-   "felder_von": 35345,
-   "felder": 7
+   "felder_von": 35396,
+   "felder": 11
   },
   {
    "kurz": "e01a066",
    "datei": 0,
    "ort": [
-    8387.3,
-    8380.5,
-    603.0
+    4434.6,
+    7289.9,
+    796.2
    ],
-   "felder_von": 35352,
-   "felder": 6
+   "felder_von": 35407,
+   "felder": 9
   },
   {
    "kurz": "e01a067",
    "datei": 0,
    "ort": [
-    5641.4,
-    6757.7,
-    1076.7
+    8385.8,
+    8283.4,
+    603.9
    ],
-   "felder_von": 35358,
-   "felder": 3
+   "felder_von": 35416,
+   "felder": 6
   },
   {
    "kurz": "e01a068",
    "datei": 0,
    "ort": [
-    9247.4,
-    9649.7,
-    521.1
+    5641.9,
+    6659.3,
+    1076.7
    ],
-   "felder_von": 35361,
-   "felder": 8
+   "felder_von": 35422,
+   "felder": 4
   },
   {
    "kurz": "e01a069",
    "datei": 0,
    "ort": [
-    7402.6,
-    7771.8,
-    1100.6
+    9247.1,
+    9549.5,
+    521.1
    ],
-   "felder_von": 35369,
-   "felder": 5
+   "felder_von": 35426,
+   "felder": 8
   },
   {
    "kurz": "e01a070",
    "datei": 0,
    "ort": [
-    5536.5,
-    6592.7,
-    1097.7
+    7402.6,
+    7671.0,
+    1100.3
    ],
-   "felder_von": 35374,
-   "felder": 4
+   "felder_von": 35434,
+   "felder": 5
   },
   {
    "kurz": "e01a071",
    "datei": 0,
    "ort": [
-    7571.9,
-    10196.7,
-    495.6
+    5536.6,
+    6493.5,
+    1098.5
    ],
-   "felder_von": 35378,
-   "felder": 7
+   "felder_von": 35439,
+   "felder": 4
   },
   {
    "kurz": "e01a072",
    "datei": 0,
    "ort": [
-    4482.5,
-    6160.3,
-    1010.8
+    7571.9,
+    10096.7,
+    495.6
    ],
-   "felder_von": 35385,
-   "felder": 6
+   "felder_von": 35443,
+   "felder": 7
   },
   {
    "kurz": "e01a073",
    "datei": 0,
    "ort": [
-    3273.1,
-    6651.7,
-    847.8
+    4478.5,
+    6057.8,
+    1020.4
    ],
-   "felder_von": 35391,
-   "felder": 4
+   "felder_von": 35450,
+   "felder": 6
   },
   {
    "kurz": "e01a074",
    "datei": 0,
    "ort": [
-    7150.6,
-    7488.1,
-    997.9
+    3274.4,
+    6546.6,
+    851.1
    ],
-   "felder_von": 35395,
+   "felder_von": 35456,
    "felder": 4
   },
   {
    "kurz": "e01a075",
    "datei": 0,
    "ort": [
-    5620.8,
-    7303.7,
-    947.7
+    7151.1,
+    7386.0,
+    996.9
    ],
-   "felder_von": 35399,
-   "felder": 7
+   "felder_von": 35460,
+   "felder": 8
   },
   {
    "kurz": "e01a076",
    "datei": 0,
    "ort": [
-    5448.5,
-    6985.1,
-    1098.6
+    5620.8,
+    7203.7,
+    947.7
    ],
-   "felder_von": 35406,
-   "felder": 4
+   "felder_von": 35468,
+   "felder": 7
   },
   {
    "kurz": "e01a077",
    "datei": 0,
    "ort": [
-    3627.0,
-    6094.1,
-    980.6
+    5448.5,
+    6885.1,
+    1098.6
    ],
-   "felder_von": 35410,
-   "felder": 52
+   "felder_von": 35475,
+   "felder": 4
   },
   {
    "kurz": "e01a078",
    "datei": 0,
    "ort": [
-    4993.4,
-    6237.3,
-    880.9
+    3631.0,
+    5992.5,
+    980.8
    ],
-   "felder_von": 35462,
-   "felder": 27
+   "felder_von": 35479,
+   "felder": 45
   },
   {
    "kurz": "e01a079",
    "datei": 0,
    "ort": [
-    4370.4,
-    5881.8,
-    853.0
+    4992.8,
+    6137.2,
+    881.1
    ],
-   "felder_von": 35489,
-   "felder": 16
+   "felder_von": 35524,
+   "felder": 26
   },
   {
    "kurz": "e01a080",
    "datei": 0,
    "ort": [
-    5033.4,
-    6366.0,
-    993.9
+    4370.1,
+    5781.0,
+    852.9
    ],
-   "felder_von": 35505,
-   "felder": 18
+   "felder_von": 35550,
+   "felder": 16
   },
   {
    "kurz": "e01a081",
    "datei": 0,
    "ort": [
-    4753.5,
-    6133.2,
-    880.7
+    5034.6,
+    6265.4,
+    992.0
    ],
-   "felder_von": 35523,
-   "felder": 8
+   "felder_von": 35566,
+   "felder": 20
   },
   {
    "kurz": "e01a082",
    "datei": 0,
    "ort": [
-    5550.7,
-    6522.6,
-    971.0
+    4765.3,
+    6043.8,
+    882.8
    ],
-   "felder_von": 35531,
-   "felder": 25
+   "felder_von": 35586,
+   "felder": 10
   },
   {
    "kurz": "e01a083",
    "datei": 0,
    "ort": [
-    7962.1,
-    10253.0,
-    495.5
+    5550.4,
+    6422.2,
+    970.8
    ],
-   "felder_von": 35556,
-   "felder": 15
+   "felder_von": 35596,
+   "felder": 27
   },
   {
    "kurz": "e01a084",
    "datei": 0,
    "ort": [
-    9186.7,
-    10050.5,
-    337.4
+    7961.2,
+    10153.2,
+    495.0
    ],
-   "felder_von": 35571,
-   "felder": 14
+   "felder_von": 35623,
+   "felder": 15
   },
   {
    "kurz": "e01a085",
    "datei": 0,
    "ort": [
-    8572.2,
-    8381.0,
-    483.6
+    9191.3,
+    9948.3,
+    336.5
    ],
-   "felder_von": 35585,
-   "felder": 11
+   "felder_von": 35638,
+   "felder": 14
   },
   {
    "kurz": "e01a086",
    "datei": 0,
    "ort": [
-    5994.6,
-    6604.2,
-    1106.7
+    8572.7,
+    8281.0,
+    483.1
    ],
-   "felder_von": 35596,
-   "felder": 24
+   "felder_von": 35652,
+   "felder": 12
   },
   {
    "kurz": "e01a087",
    "datei": 0,
    "ort": [
-    7307.4,
-    6775.2,
-    532.9
+    5995.0,
+    6503.5,
+    1106.2
    ],
-   "felder_von": 35620,
-   "felder": 19
+   "felder_von": 35664,
+   "felder": 24
   },
   {
    "kurz": "e01a088",
    "datei": 0,
    "ort": [
-    5051.1,
-    8203.7,
-    675.7
+    7309.2,
+    6676.1,
+    533.5
    ],
-   "felder_von": 35639,
-   "felder": 14
+   "felder_von": 35688,
+   "felder": 21
   },
   {
    "kurz": "e01a089",
    "datei": 0,
    "ort": [
-    8016.4,
-    10170.6,
-    612.1
+    5050.6,
+    8104.0,
+    676.0
    ],
-   "felder_von": 35653,
-   "felder": 15
+   "felder_von": 35709,
+   "felder": 14
   },
   {
    "kurz": "e01a090",
    "datei": 0,
    "ort": [
-    5762.9,
-    6940.2,
-    1079.5
+    8014.5,
+    10071.3,
+    611.7
    ],
-   "felder_von": 35668,
-   "felder": 16
+   "felder_von": 35723,
+   "felder": 15
   },
   {
    "kurz": "e01a091",
    "datei": 0,
    "ort": [
-    6439.5,
-    6726.3,
-    875.4
+    5762.8,
+    6840.3,
+    1079.6
    ],
-   "felder_von": 35684,
-   "felder": 12
+   "felder_von": 35738,
+   "felder": 16
   },
   {
    "kurz": "e01a092",
    "datei": 0,
    "ort": [
-    6213.5,
-    8439.1,
+    6213.9,
+    8339.0,
     737.0
    ],
-   "felder_von": 35696,
-   "felder": 13
+   "felder_von": 35754,
+   "felder": 14
   },
   {
    "kurz": "e01a093",
    "datei": 0,
    "ort": [
-    5142.9,
-    6430.8,
-    1089.0
+    5140.1,
+    6334.3,
+    1093.7
    ],
-   "felder_von": 35709,
-   "felder": 4
+   "felder_von": 35768,
+   "felder": 9
   },
   {
    "kurz": "e01a094",
    "datei": 0,
    "ort": [
-    5970.1,
-    6562.4,
-    1084.6
+    7999.7,
+    8302.6,
+    857.6
    ],
-   "felder_von": 35713,
-   "felder": 11
+   "felder_von": 35777,
+   "felder": 9
   },
   {
    "kurz": "e01a095",
    "datei": 0,
    "ort": [
-    8000.3,
-    8402.4,
-    858.0
+    5969.4,
+    6463.3,
+    1085.9
    ],
-   "felder_von": 35724,
-   "felder": 8
+   "felder_von": 35786,
+   "felder": 14
   },
   {
    "kurz": "e01a096",
    "datei": 0,
    "ort": [
-    8998.9,
-    9054.6,
-    399.5
+    5411.5,
+    6782.1,
+    1126.2
    ],
-   "felder_von": 35732,
-   "felder": 6
+   "felder_von": 35800,
+   "felder": 12
   },
   {
    "kurz": "e01a097",
    "datei": 0,
    "ort": [
-    5690.0,
-    6647.1,
-    1050.9
+    5677.8,
+    6590.7,
+    1067.3
    ],
-   "felder_von": 35738,
-   "felder": 9
+   "felder_von": 35812,
+   "felder": 13
   },
   {
    "kurz": "e01a098",
    "datei": 0,
    "ort": [
-    5412.2,
-    6875.9,
-    1129.5
+    6186.5,
+    8577.5,
+    724.4
    ],
-   "felder_von": 35747,
+   "felder_von": 35825,
    "felder": 12
   },
   {
    "kurz": "e01a099",
    "datei": 0,
    "ort": [
-    8510.0,
-    8681.2,
-    646.4
+    5267.0,
+    6379.8,
+    1125.5
    ],
-   "felder_von": 35759,
-   "felder": 13
+   "felder_von": 35837,
+   "felder": 4
   },
   {
    "kurz": "e01a100",
    "datei": 0,
    "ort": [
-    6187.0,
-    8677.2,
-    724.8
+    6330.7,
+    8714.2,
+    745.2
    ],
-   "felder_von": 35772,
-   "felder": 12
+   "felder_von": 35841,
+   "felder": 15
   },
   {
    "kurz": "e01a101",
    "datei": 0,
    "ort": [
-    5265.9,
-    6480.5,
-    1125.6
+    6430.6,
+    6643.5,
+    897.8
    ],
-   "felder_von": 35784,
-   "felder": 4
+   "felder_von": 35856,
+   "felder": 12
   },
   {
    "kurz": "e01a102",
    "datei": 0,
    "ort": [
-    6330.1,
-    8815.0,
-    744.3
+    3308.6,
+    6327.4,
+    910.8
    ],
-   "felder_von": 35788,
-   "felder": 15
+   "felder_von": 35868,
+   "felder": 9
   },
   {
    "kurz": "e01a103",
    "datei": 0,
    "ort": [
-    3309.5,
-    6425.9,
-    912.0
+    5380.9,
+    6372.7,
+    950.6
    ],
-   "felder_von": 35803,
-   "felder": 6
+   "felder_von": 35877,
+   "felder": 9
   },
   {
    "kurz": "e01a104",
    "datei": 0,
    "ort": [
-    5380.4,
-    6472.1,
-    950.7
+    8996.4,
+    8961.5,
+    404.7
    ],
-   "felder_von": 35809,
-   "felder": 10
+   "felder_von": 35886,
+   "felder": 8
   },
   {
    "kurz": "e01a105",
    "datei": 0,
    "ort": [
-    7112.0,
-    8452.9,
-    1102.1
+    7204.7,
+    8372.6,
+    1072.6
    ],
-   "felder_von": 35819,
+   "felder_von": 35894,
    "felder": 4
   },
   {
    "kurz": "e01a106",
    "datei": 0,
    "ort": [
-    7205.8,
-    8472.9,
-    1071.1
+    5374.7,
+    7367.5,
+    972.6
    ],
-   "felder_von": 35823,
-   "felder": 5
+   "felder_von": 35898,
+   "felder": 6
   },
   {
    "kurz": "e01a107",
    "datei": 0,
    "ort": [
-    6796.7,
-    7202.1,
-    1021.5
+    7431.0,
+    7535.2,
+    1091.1
    ],
-   "felder_von": 35828,
-   "felder": 9
+   "felder_von": 35904,
+   "felder": 8
   },
   {
    "kurz": "e01a108",
    "datei": 0,
    "ort": [
-    5373.4,
-    7465.5,
-    978.2
+    8329.9,
+    8254.5,
+    576.5
    ],
-   "felder_von": 35837,
-   "felder": 5
+   "felder_von": 35912,
+   "felder": 7
   },
   {
    "kurz": "e01a109",
    "datei": 0,
    "ort": [
-    8330.0,
-    8354.2,
-    576.1
+    6795.9,
+    7103.5,
+    1022.6
    ],
-   "felder_von": 35842,
+   "felder_von": 35919,
    "felder": 7
   },
   {
    "kurz": "e01a110",
    "datei": 0,
    "ort": [
-    7430.9,
-    7635.6,
-    1091.6
+    3798.3,
+    5774.0,
+    894.3
    ],
-   "felder_von": 35849,
-   "felder": 8
+   "felder_von": 35926,
+   "felder": 11
   },
   {
    "kurz": "e01a111",
    "datei": 0,
    "ort": [
-    3798.3,
-    5873.8,
-    894.0
+    6002.5,
+    6318.0,
+    1053.9
    ],
-   "felder_von": 35857,
-   "felder": 11
+   "felder_von": 35937,
+   "felder": 8
   },
   {
    "kurz": "e01a112",
    "datei": 0,
    "ort": [
-    5085.3,
-    8269.7,
-    670.6
+    6490.7,
+    9092.2,
+    716.1
    ],
-   "felder_von": 35868,
-   "felder": 9
+   "felder_von": 35945,
+   "felder": 8
   },
   {
    "kurz": "e01a113",
    "datei": 0,
    "ort": [
-    6491.2,
-    9190.9,
-    716.6
+    5042.8,
+    6205.7,
+    918.0
    ],
-   "felder_von": 35877,
-   "felder": 8
+   "felder_von": 35953,
+   "felder": 11
   },
   {
    "kurz": "e01a114",
    "datei": 0,
    "ort": [
-    6005.3,
-    6409.5,
-    1050.1
+    4753.7,
+    7471.9,
+    876.5
    ],
-   "felder_von": 35885,
-   "felder": 8
+   "felder_von": 35964,
+   "felder": 5
   },
   {
    "kurz": "e01a115",
    "datei": 0,
    "ort": [
-    7526.5,
-    7731.8,
-    1069.2
+    5367.3,
+    7305.9,
+    1008.3
    ],
-   "felder_von": 35893,
-   "felder": 4
+   "felder_von": 35969,
+   "felder": 6
   },
   {
    "kurz": "e01a116",
    "datei": 0,
    "ort": [
-    5042.8,
-    6306.9,
-    918.4
+    7402.4,
+    7796.5,
+    1041.0
    ],
-   "felder_von": 35897,
-   "felder": 10
+   "felder_von": 35975,
+   "felder": 7
   },
   {
    "kurz": "e01a117",
    "datei": 0,
    "ort": [
-    4753.5,
-    7573.8,
-    875.4
+    3815.0,
+    5740.2,
+    880.9
    ],
-   "felder_von": 35907,
-   "felder": 5
+   "felder_von": 35982,
+   "felder": 6
   },
   {
    "kurz": "e01a118",
    "datei": 0,
    "ort": [
-    5370.0,
-    7407.1,
-    1006.2
+    5433.3,
+    6396.3,
+    960.7
    ],
-   "felder_von": 35912,
-   "felder": 9
+   "felder_von": 35988,
+   "felder": 7
   },
   {
    "kurz": "e01a119",
    "datei": 0,
    "ort": [
-    7403.5,
-    7897.0,
-    1039.7
+    6462.0,
+    6579.9,
+    818.3
    ],
-   "felder_von": 35921,
-   "felder": 7
+   "felder_von": 35995,
+   "felder": 4
   },
   {
    "kurz": "e01a120",
    "datei": 0,
    "ort": [
-    3815.4,
-    5840.8,
-    880.9
+    6394.3,
+    6597.9,
+    869.0
    ],
-   "felder_von": 35928,
-   "felder": 6
+   "felder_von": 35999,
+   "felder": 1
   },
   {
    "kurz": "e01a121",
    "datei": 0,
    "ort": [
-    5354.2,
-    6641.5,
-    1122.7
+    5353.8,
+    6541.3,
+    1126.4
    ],
-   "felder_von": 35934,
+   "felder_von": 36000,
    "felder": 5
   },
   {
    "kurz": "e01a122",
    "datei": 0,
    "ort": [
-    5433.4,
-    6496.4,
-    960.8
+    6327.8,
+    6545.6,
+    882.5
    ],
-   "felder_von": 35939,
-   "felder": 7
+   "felder_von": 36005,
+   "felder": 4
   },
   {
    "kurz": "e01a123",
    "datei": 0,
    "ort": [
-    6394.2,
-    6698.9,
-    869.1
+    7271.6,
+    8426.7,
+    1055.0
    ],
-   "felder_von": 35946,
-   "felder": 2
+   "felder_von": 36009,
+   "felder": 4
   },
   {
    "kurz": "e01a124",
    "datei": 0,
    "ort": [
-    7153.8,
-    8026.8,
-    984.9
+    6217.6,
+    8587.5,
+    731.5
    ],
-   "felder_von": 35948,
-   "felder": 6
+   "felder_von": 36013,
+   "felder": 4
   },
   {
    "kurz": "e01a125",
    "datei": 0,
    "ort": [
-    6218.3,
-    8686.7,
-    732.7
+    6771.4,
+    7052.6,
+    925.5
    ],
-   "felder_von": 35954,
-   "felder": 4
+   "felder_von": 36017,
+   "felder": 7
   },
   {
    "kurz": "e01a126",
    "datei": 0,
    "ort": [
-    6327.9,
-    6644.8,
-    881.5
+    4784.0,
+    7459.9,
+    899.6
    ],
-   "felder_von": 35958,
-   "felder": 4
+   "felder_von": 36024,
+   "felder": 3
   },
   {
    "kurz": "e01a127",
    "datei": 0,
    "ort": [
-    6343.2,
-    6850.4,
-    999.5
+    5096.3,
+    8123.1,
+    682.0
    ],
-   "felder_von": 35962,
+   "felder_von": 36027,
    "felder": 5
   },
   {
    "kurz": "e01a128",
    "datei": 0,
    "ort": [
-    6771.6,
-    7152.4,
-    926.7
+    7968.8,
+    7799.3,
+    840.4
    ],
-   "felder_von": 35967,
-   "felder": 9
+   "felder_von": 36032,
+   "felder": 4
   },
   {
    "kurz": "e01a129",
    "datei": 0,
    "ort": [
-    7403.0,
-    7739.5,
-    1110.8
+    7400.5,
+    7638.1,
+    1114.4
    ],
-   "felder_von": 35976,
+   "felder_von": 36036,
    "felder": 3
   },
   {
    "kurz": "e01a130",
    "datei": 0,
    "ort": [
-    4784.4,
-    7558.8,
-    900.5
+    7049.6,
+    8257.2,
+    1102.0
    ],
-   "felder_von": 35979,
-   "felder": 3
+   "felder_von": 36039,
+   "felder": 4
   },
   {
    "kurz": "e01a131",
    "datei": 0,
    "ort": [
-    7968.2,
-    7901.4,
-    839.2
+    6460.3,
+    6697.6,
+    979.3
    ],
-   "felder_von": 35982,
-   "felder": 3
+   "felder_von": 36043,
+   "felder": 4
   },
   {
    "kurz": "e01a132",
    "datei": 0,
    "ort": [
-    6458.3,
-    6794.3,
-    969.2
+    6299.4,
+    6811.6,
+    1098.3
    ],
-   "felder_von": 35985,
-   "felder": 3
+   "felder_von": 36047,
+   "felder": 4
   },
   {
    "kurz": "e01a133",
    "datei": 0,
    "ort": [
-    7052.3,
-    8355.6,
-    1098.9
+    3834.8,
+    5895.6,
+    987.7
    ],
-   "felder_von": 35988,
-   "felder": 4
+   "felder_von": 36051,
+   "felder": 6
   },
   {
    "kurz": "e01a134",
    "datei": 0,
    "ort": [
-    6299.4,
-    6911.6,
-    1098.3
+    4502.9,
+    5935.1,
+    864.7
    ],
-   "felder_von": 35992,
-   "felder": 4
+   "felder_von": 36057,
+   "felder": 12
   },
   {
    "kurz": "e01a135",
    "datei": 0,
    "ort": [
-    7895.2,
-    10275.6,
-    423.4
+    8632.3,
+    8421.0,
+    507.2
    ],
-   "felder_von": 35996,
-   "felder": 28
+   "felder_von": 36069,
+   "felder": 10
   },
   {
    "kurz": "e01a136",
    "datei": 0,
    "ort": [
-    4503.0,
-    6035.0,
-    864.4
+    5070.2,
+    6327.7,
+    1054.3
    ],
-   "felder_von": 36024,
-   "felder": 12
+   "felder_von": 36079,
+   "felder": 8
   },
   {
    "kurz": "e01a137",
    "datei": 0,
    "ort": [
-    8646.0,
-    8534.5,
-    506.6
+    3608.2,
+    6124.7,
+    1003.2
    ],
-   "felder_von": 36036,
-   "felder": 6
+   "felder_von": 36087,
+   "felder": 8
   },
   {
    "kurz": "e01a138",
    "datei": 0,
    "ort": [
-    5068.5,
-    6428.4,
-    1053.8
+    4729.2,
+    6110.5,
+    969.4
    ],
-   "felder_von": 36042,
-   "felder": 11
+   "felder_von": 36095,
+   "felder": 5
   },
   {
    "kurz": "e01a139",
    "datei": 0,
    "ort": [
-    3608.3,
-    6224.6,
-    1003.3
+    7274.1,
+    8383.4,
+    1056.5
    ],
-   "felder_von": 36053,
-   "felder": 8
+   "felder_von": 36100,
+   "felder": 4
   },
   {
    "kurz": "e01a140",
    "datei": 0,
    "ort": [
-    4742.6,
-    6210.0,
-    963.6
+    7154.6,
+    7926.8,
+    984.7
    ],
-   "felder_von": 36061,
-   "felder": 7
+   "felder_von": 36104,
+   "felder": 6
   },
   {
    "kurz": "e01a141",
    "datei": 0,
    "ort": [
-    5661.7,
-    6748.8,
-    1086.0
+    4713.5,
+    6033.8,
+    886.8
    ],
-   "felder_von": 36068,
-   "felder": 6
+   "felder_von": 36110,
+   "felder": 5
   },
   {
    "kurz": "e01a142",
    "datei": 0,
    "ort": [
-    4667.6,
-    6116.9,
-    876.4
+    4666.8,
+    6017.6,
+    876.8
    ],
-   "felder_von": 36074,
-   "felder": 6
-  },
-  {
-   "kurz": "e01a143",
-   "datei": 0,
-   "ort": [
-    7068.7,
-    8401.9,
-    1096.0
-   ],
-   "felder_von": 36080,
-   "felder": 4
-  },
-  {
-   "kurz": "e01a144",
-   "datei": 0,
-   "ort": [
-    4712.2,
-    6135.7,
-    889.5
-   ],
-   "felder_von": 36084,
+   "felder_von": 36115,
    "felder": 5
-  },
-  {
-   "kurz": "e01a145",
-   "datei": 0,
-   "ort": [
-    7489.5,
-    7753.5,
-    1080.6
-   ],
-   "felder_von": 36089,
-   "felder": 3
-  },
-  {
-   "kurz": "e01a146",
-   "datei": 0,
-   "ort": [
-    6768.5,
-    7191.2,
-    1049.3
-   ],
-   "felder_von": 36092,
-   "felder": 3
   }
  ],
  "waende": [
@@ -2063,13 +2015,13 @@
    "name": "Montserrat, Nordwand",
    "wand": "e01a000",
    "mitte": [
-    5260.8,
-    6394.3,
-    972.3
+    5260.1,
+    6294.5,
+    972.6
    ],
    "blick_grad": 0,
    "breite": 368,
-   "hoehe": 384,
+   "hoehe": 380,
    "s": [
     -1000000000.0,
     1000000000.0
@@ -2080,13 +2032,13 @@
    "name": "Montserrat, Nordwand 2",
    "wand": "e01a001",
    "mitte": [
-    4159.9,
-    6037.8,
-    1002.8
+    4162.3,
+    5938.0,
+    1003.7
    ],
    "blick_grad": 0,
    "breite": 684,
-   "hoehe": 216,
+   "hoehe": 212,
    "s": [
     -1000000000.0,
     1000000000.0
@@ -2097,9 +2049,9 @@
    "name": "Montserrat, Nordostwand",
    "wand": "e01a002",
    "mitte": [
-    6255.5,
-    6607.1,
-    1001.0
+    6255.2,
+    6506.4,
+    1001.1
    ],
    "blick_grad": 0,
    "breite": 676,
@@ -2115,8 +2067,8 @@
    "wand": "e01a003",
    "mitte": [
     6045.0,
-    6467.6,
-    1007.6
+    6367.4,
+    1007.2
    ],
    "blick_grad": 0,
    "breite": 380,
@@ -2131,9 +2083,9 @@
    "name": "Montserrat, Nordostwand 3",
    "wand": "e01a004",
    "mitte": [
-    7842.1,
-    7553.3,
-    813.8
+    7842.4,
+    7453.4,
+    813.7
    ],
    "blick_grad": 0,
    "breite": 812,
@@ -2148,13 +2100,13 @@
    "name": "Montserrat, Nordwestwand",
    "wand": "e01a005",
    "mitte": [
-    5872.3,
-    6540.8,
-    1051.6
+    5872.0,
+    6442.1,
+    1052.4
    ],
    "blick_grad": 0,
    "breite": 568,
-   "hoehe": 348,
+   "hoehe": 344,
    "s": [
     -1000000000.0,
     1000000000.0
@@ -2165,9 +2117,9 @@
    "name": "Nordostwand",
    "wand": "e01a006",
    "mitte": [
-    8463.5,
-    8742.0,
-    709.4
+    8464.3,
+    8639.5,
+    708.1
    ],
    "blick_grad": 0,
    "breite": 764,
@@ -2182,12 +2134,12 @@
    "name": "Montserrat, Nordostwand 4",
    "wand": "e01a007",
    "mitte": [
-    6663.7,
-    7060.5,
-    973.5
+    6663.1,
+    6962.1,
+    976.0
    ],
    "blick_grad": 0,
-   "breite": 452,
+   "breite": 448,
    "hoehe": 288,
    "s": [
     -1000000000.0,
@@ -2199,9 +2151,9 @@
    "name": "Montserrat, Südostwand",
    "wand": "e01a010",
    "mitte": [
-    5452.1,
-    7220.4,
-    994.9
+    5452.6,
+    7120.6,
+    994.3
    ],
    "blick_grad": 0,
    "breite": 540,
@@ -2216,9 +2168,9 @@
    "name": "Montserrat, Westwand",
    "wand": "e01a011",
    "mitte": [
-    6152.1,
-    8714.8,
-    698.1
+    6152.2,
+    8614.8,
+    697.9
    ],
    "blick_grad": 0,
    "breite": 420,
@@ -2230,29 +2182,12 @@
    "bild": 9
   },
   {
-   "name": "Montserrat, Nordwestwand 2",
-   "wand": "e01a019",
-   "mitte": [
-    6154.6,
-    6437.0,
-    964.2
-   ],
-   "blick_grad": 0,
-   "breite": 352,
-   "hoehe": 296,
-   "s": [
-    -1000000000.0,
-    1000000000.0
-   ],
-   "bild": 10
-  },
-  {
    "name": "Montserrat, Nordwand 5",
-   "wand": "e01a077",
+   "wand": "e01a078",
    "mitte": [
-    3627.0,
-    6094.1,
-    980.6
+    3631.0,
+    5992.5,
+    980.8
    ],
    "blick_grad": 0,
    "breite": 416,
@@ -2261,23 +2196,23 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 11
+   "bild": 10
   }
  ],
- "felder": 36095,
- "felder_gelaende": 33428,
+ "felder": 36120,
+ "felder_gelaende": 33459,
  "routen": 8,
  "bau": {
-  "sekunden": 130,
-  "speicher_mb": 1805,
+  "sekunden": 131,
+  "speicher_mb": 1782,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 33428,
-    "nf": 36095,
-    "nw": 147,
-    "sekunden": 126,
-    "speicher_mb": 1805
+    "n0": 33459,
+    "nf": 36120,
+    "nw": 143,
+    "sekunden": 128,
+    "speicher_mb": 1782
    }
   ]
  },

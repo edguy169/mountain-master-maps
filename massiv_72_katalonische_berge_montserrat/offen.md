@@ -1,14 +1,14 @@
 # Offen und geschätzt: Stück 68.1, Katalonische Berge, Montserrat
 
-Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 35 eingebauten Fehlern gefunden
+Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 35 eingebauten Fehlern gefunden
 
 | Was | Wert |
 |---|---|
-| Fläche | 63,5 km² |
-| Felder | 36.095, davon 33.428 im Gelände |
+| Fläche | 63,4 km² |
+| Felder | 36.120, davon 33.459 im Gelände |
 | Routen | 7 mit eigener Linie, dazu 1 Verweise |
 | Nebengipfel | 40 |
-| Datenmenge | 9,3 MB |
+| Datenmenge | 9,2 MB |
 
 ## Routen je Berg
 
@@ -21,7 +21,7 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | | |
 |---|---|
 | Lawinen | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
-| Steinschlag | 81,7 % / 12,2 % / 4,1 % / 1,9 % |
+| Steinschlag | 99,1 % / 0,8 % / 0,1 % / 0,0 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht

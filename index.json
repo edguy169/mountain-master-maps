@@ -489,10 +489,10 @@
   "name": "Katalonische Berge, Montserrat",
   "art": "Massiv",
   "welle": 3,
-  "felder": 36095,
+  "felder": 36120,
   "routen": 8,
   "mb": 9.1,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 72,
