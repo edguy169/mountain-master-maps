@@ -638,6 +638,17 @@
   "version": 1
  },
  {
+  "nr": 91,
+  "ordner": "massiv_91_tafelberg_bei_kapstadt",
+  "name": "Tafelberg bei Kapstadt",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 37579,
+  "routen": 15,
+  "mb": 6.9,
+  "version": 1
+ },
+ {
   "nr": 94,
   "ordner": "massiv_94_garhwal_himalaya_panchachuli_ii",
   "name": "Garhwal Himalaya, Panchachuli II",
