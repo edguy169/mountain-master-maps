@@ -1,0 +1,25 @@
+1. Felder 559147, Punkte im Gelände 100793727, Punkte in Wandnetzen 4595394
+   Stück 25.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Piz Bernina              echt  4048 Modell  4047 
+2. Gipfel Piz Zupò                 echt  3996 Modell  3994 
+2. Gipfel Piz Scerscen             echt  3971 Modell  3968 
+2. Gipfel Piz Roseg                echt  3937 Modell  3934 
+2. Gipfel Bellavista               echt  3922 Modell  3920 
+2. Gipfel Piz Palü                 echt  3899 Modell  3898 
+2. Gipfel Crast' Agüzza            echt  3870 Modell  3869 
+2. Gipfel Piz Morteratsch          echt  3751 Modell  3745 
+2. Gipfel Monte Disgrazia          echt  3678 Modell  3675 
+2. Gipfel Piz Cengalo              echt  3369 Modell  3367 
+2. Gipfel Piz Badile               echt  3308 Modell  3306 
+3. Routen 94 (belegt 37, teilweise 28, geschätzt 29, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 20, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 162 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 340, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 67 %
+8. Weitab große Felder: 3132, im Mittel 17649 m² (alle anderen Felder im Gelände von oben: 475476, im Mittel 2725 m²)
+9. Rand des Stücks 25.1: Randlinie mit 1885 Punkten, geschlossen ja | Randfelder 3141, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 252 (mit Namen 246, nach der Höhe benannt 6) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 131.5 MB
+FERTIG: ja

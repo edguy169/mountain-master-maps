@@ -1,0 +1,27 @@
+Widersprüche im Massiv 29, 559147 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    260  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 58 (x 42052, y 9977) 2795 bis 2821 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 111325 (x 24902, y 23603) 2667 bis 2689 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 276754 (x 4390, y 24020) 348 bis 369 m, 59 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 393019 (x 50016, y 21952) 2516 bis 2555 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 557263 (x 26024, y 18225) 2650 bis 2666 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    292  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 514 (x 40612, y 10337) 2340 bis 2380 m, 47 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 15935 (x 42172, y 16952) 3754 bis 3792 m, 34 Grad, Leichter Fels, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 189490 (x 30768, y 29409) 3390 bis 3437 m, 42 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 485525 (x 42914, y 16567) 3998 bis 4042 m, 69 Grad, Firngrat, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 550116 (x 19046, y 26155) 2858 bis 2886 m, 66 Grad, Quergang, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 2, Lager 0
+HINWEIS        Route Überschreitung Ost nach West geht zwischendurch 271 m bergab
+HINWEIS        Route Westwand des Piz Spinas (Corti) geht zwischendurch 245 m bergab
+HINWEIS        Route Ostwand (Corti und Battaglia) geht zwischendurch 179 m bergab
+HINWEIS        Route Via del Fratello geht zwischendurch 179 m bergab
+HINWEIS        Route Hiroshima geht zwischendurch 179 m bergab
+HINWEIS        Route Panoramica geht zwischendurch 179 m bergab
+HINWEIS        Route Estasi geht zwischendurch 179 m bergab
+HINWEIS        Route Diretta del Popolo geht zwischendurch 179 m bergab
+HINWEIS        Route Via Belica und Koller geht zwischendurch 179 m bergab
+HINWEIS        Route Englische Route geht zwischendurch 179 m bergab
+HINWEIS        Route Via Nardella (Nordostpfeiler) geht zwischendurch 179 m bergab
+HINWEIS        Route Tumiturbi geht zwischendurch 179 m bergab
+WIDERSPRUCHSFREI: ja

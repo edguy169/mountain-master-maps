@@ -176,6 +176,17 @@
   "version": 1
  },
  {
+  "nr": 29,
+  "ordner": "massiv_29_bernina_bergell",
+  "name": "Bernina und Bergell",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 559147,
+  "routen": 114,
+  "mb": 128.0,
+  "version": 1
+ },
+ {
   "nr": 33,
   "ordner": "massiv_33_ecrins",
   "name": "Écrins",
