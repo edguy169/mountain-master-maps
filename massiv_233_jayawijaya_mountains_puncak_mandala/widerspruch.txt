@@ -1,0 +1,10 @@
+Widersprüche im Massiv 233, 25537 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     30  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 75 (x 6055, y 3200) 3713 bis 3719 m, 45 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 6267 (x 4050, y 7325) 3249 bis 3280 m, 45 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 11298 (x 6598, y 9425) 3805 bis 3839 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 17128 (x 10340, y 11245) 4088 bis 4093 m, 35 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 25420 (x 6521, y 13433) 2730 bis 2770 m, 68 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Route der Erstbesteigung (1959) geht zwischendurch 164 m bergab
+WIDERSPRUCHSFREI: ja

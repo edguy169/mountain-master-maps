@@ -1596,6 +1596,17 @@
  },
  {
   "nr": 233,
+  "ordner": "massiv_233_jayawijaya_mountains_puncak_mandala",
+  "name": "Jayawijaya Mountains, Puncak Mandala",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 25537,
+  "routen": 4,
+  "mb": 7.1,
+  "version": 1
+ },
+ {
+  "nr": 233,
   "ordner": "massiv_233_jayawijaya_mountains_puncak_trikora",
   "name": "Jayawijaya Mountains, Puncak Trikora",
   "art": "Massiv",
