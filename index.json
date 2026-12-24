@@ -33,6 +33,17 @@
   "version": 1
  },
  {
+  "nr": 38,
+  "ordner": "massiv_38_temple_crag",
+  "name": "High Sierra, Temple Crag",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 91328,
+  "routen": 41,
+  "mb": 32.4,
+  "version": 1
+ },
+ {
   "nr": 96,
   "ordner": "massiv_96_cotopaxi",
   "name": "Cotopaxi",
