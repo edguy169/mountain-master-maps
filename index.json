@@ -385,6 +385,17 @@
   "version": 1
  },
  {
+  "nr": 71,
+  "ordner": "massiv_71_pyrenaeen_pic_du_midi_d_ossau",
+  "name": "Pyrenäen, Pic du Midi d'Ossau",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 279304,
+  "routen": 48,
+  "mb": 70.8,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",

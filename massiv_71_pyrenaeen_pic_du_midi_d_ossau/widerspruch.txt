@@ -1,0 +1,17 @@
+Widersprüche im Massiv 71, 279304 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    286  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1220 (x 30489, y 5211) 1439 bis 1462 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 71598 (x 38515, y 26185) 2231 bis 2242 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 122535 (x 20283, y 9526) 2657 bis 2677 m, 43 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 206445 (x 37187, y 23704) 2884 bis 2930 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 271690 (x 36653, y 26531) 2406 bis 2446 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    227  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 16174 (x 29231, y 10183) 2199 bis 2209 m, 45 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 64418 (x 43864, y 24168) 2900 bis 2937 m, 34 Grad, Randkluft, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 160434 (x 11291, y 5537) 2508 bis 2522 m, 45 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 250926 (x 28997, y 14304) 3002 bis 3038 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 278101 (x 16213, y 9127) 2574 bis 2610 m, 57 Grad, Riss, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Überschreitung Cylindre zum Marboré geht zwischendurch 160 m bergab
+HINWEIS        Route Überschreitung der vier Gipfel geht zwischendurch 168 m bergab
+WIDERSPRUCHSFREI: ja
