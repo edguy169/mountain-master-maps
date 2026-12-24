@@ -1,0 +1,21 @@
+Widersprüche im Massiv 163, 60895 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1325 (x 5918, y 11748) 4721 bis 4743 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 16974 (x 10334, y 17958) 5500 bis 5548 m, 44 Grad, Flacher Gletscher, Boden Firn, Fels 9, Eis 7, Griffe 5, Haken 2, Lager 0
+             Feld 26289 (x 6649, y 22497) 4821 bis 4839 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 47621 (x 13812, y 15380) 4800 bis 4823 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 48468 (x 13538, y 16698) 4737 bis 4783 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    221  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 17 (x 5665, y 10767) 4227 bis 4250 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 11909 (x 8244, y 15766) 5928 bis 5947 m, 52 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 42747 (x 8130, y 10645) 5657 bis 5693 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 44242 (x 8263, y 11222) 5589 bis 5652 m, 57 Grad, Platte, Boden Firn, Fels 7, Eis 5, Griffe 2, Haken 2, Lager 0
+             Feld 60573 (x 8110, y 10900) 5870 bis 5918 m, 65 Grad, Steile Wand, Boden Firn, Fels 6, Eis 5, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Westwand, Westrippe (Cassinweg) geht zwischendurch 272 m bergab
+HINWEIS        Route Südwand (Bowlin und Caldwell) geht zwischendurch 272 m bergab
+HINWEIS        Route Südwestwand (Drlík und Stejskal) geht zwischendurch 272 m bergab
+HINWEIS        Route Versuch von Westsüdwesten (1964) geht zwischendurch 226 m bergab
+HINWEIS        Route Südostgrat (geplant 2010) geht zwischendurch 168 m bergab
+HINWEIS        Route Nordnordostgrat (japanische Route) geht zwischendurch 188 m bergab
+WIDERSPRUCHSFREI: ja

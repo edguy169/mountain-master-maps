@@ -583,6 +583,17 @@
   "version": 1
  },
  {
+  "nr": 163,
+  "ordner": "massiv_163_cordillera_huayhuash",
+  "name": "Cordillera Huayhuash",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 60895,
+  "routen": 69,
+  "mb": 14.0,
+  "version": 1
+ },
+ {
   "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_fairweather",
   "name": "Saint Elias Mountains, Mount Fairweather",
