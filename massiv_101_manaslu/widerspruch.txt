@@ -1,0 +1,28 @@
+Widersprüche im Massiv 101, 439568 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    192  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 403 (x 15546, y 9466) 3964 bis 4000 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 114977 (x 35290, y 15790) 3220 bis 3243 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 174549 (x 8532, y 22528) 3389 bis 3417 m, 46 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 277768 (x 16776, y 7563) 4936 bis 4989 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 438598 (x 31120, y 17318) 5034 bis 5046 m, 37 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    190  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 386 (x 14503, y 9467) 3599 bis 3630 m, 29 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 1
+             Feld 65523 (x 27984, y 27301) 7325 bis 7412 m, 60 Grad, Firnhang, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 127150 (x 40972, y 19316) 3431 bis 3468 m, 57 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 301974 (x 18155, y 20200) 5159 bis 5183 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 434532 (x 34231, y 33832) 4658 bis 4686 m, 71 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Nordostseite, Normalweg der Japaner (1956) geht zwischendurch 200 m bergab
+HINWEIS        Route Westwand und Westgrat (Japaner 1971) geht zwischendurch 180 m bergab
+HINWEIS        Route Südwestwand, Tiroler Route (1972) geht zwischendurch 506 m bergab
+HINWEIS        Route Südgrat und Südostwand (Polen 1984) geht zwischendurch 390 m bergab
+HINWEIS        Route Versuch 1953 auf der Nordostseite geht zwischendurch 200 m bergab
+HINWEIS        Route Westwand (Franzosen 1981) geht zwischendurch 246 m bergab
+HINWEIS        Route Südwestwand, neue russische Linie (2025) geht zwischendurch 506 m bergab
+HINWEIS        Route Westgrat, erste sichere Besteigung (Polen 1979) geht zwischendurch 506 m bergab
+HINWEIS        Route Südwestflanke, Versuche 1974 bis 1982 geht zwischendurch 240 m bergab
+HINWEIS        Route Nordostgrat, Versuch 1959 geht zwischendurch 544 m bergab
+HINWEIS        Route Südostgrat und Südostwand (1985) geht zwischendurch 206 m bergab
+HINWEIS        Route Nordostwand und Nordwestgrat (Ukraine 2007) geht zwischendurch 492 m bergab
+HINWEIS        Route Ostgrat (Japaner 1970, Gipfel ungeklärt) geht zwischendurch 375 m bergab
+WIDERSPRUCHSFREI: ja
