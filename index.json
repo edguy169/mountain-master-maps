@@ -1023,6 +1023,17 @@
   "version": 1
  },
  {
+  "nr": 164,
+  "ordner": "massiv_164_bugaboos",
+  "name": "Bugaboos",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 33278,
+  "routen": 55,
+  "mb": 10.6,
+  "version": 1
+ },
+ {
   "nr": 165,
   "ordner": "massiv_165_pamir_alai",
   "name": "Pamir-Alai",
