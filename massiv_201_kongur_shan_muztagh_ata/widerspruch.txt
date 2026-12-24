@@ -1,0 +1,16 @@
+Widersprüche im Massiv 201, 66363 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 7436 (x 14911, y 13311) 6687 bis 6738 m, 57 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 28820 (x 10448, y 5353) 4059 bis 4084 m, 38 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 29128 (x 12535, y 6045) 4353 bis 4378 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 54947 (x 10986, y 12807) 4846 bis 4898 m, 71 Grad, Eiswand, Boden Eis, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
+             Feld 66164 (x 22683, y 13116) 4926 bis 4958 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    110  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 239 (x 6285, y 9064) 3899 bis 3908 m, 11 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 11925 (x 21015, y 14425) 5558 bis 5606 m, 62 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 29042 (x 10935, y 5947) 4156 bis 4194 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 46712 (x 25942, y 13615) 5447 bis 5495 m, 45 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 65962 (x 22608, y 13117) 4914 bis 4942 m, 69 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Frühe Versuche über den Nordgrat (Hedin 1894, Stein 1900) geht zwischendurch 270 m bergab
+WIDERSPRUCHSFREI: ja
