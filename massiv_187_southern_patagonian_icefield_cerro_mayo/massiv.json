@@ -1,0 +1,682 @@
+{
+ "format": 1,
+ "nr": 187,
+ "name": "Southern Patagonian Icefield, Cerro Mayo",
+ "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32718,
+ "ursprung": [
+  611302.5,
+  4436397.5
+ ],
+ "groesse": [
+  14005.0,
+  19905.0
+ ],
+ "zmin": 174.22308349609375,
+ "zmax": 2380.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 272,
+ "baumgrenze": 1000,
+ "schneegrenze": 1200,
+ "raster": {
+  "res": 5.0,
+  "nx": 2802,
+  "ny": 3982
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 160.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 701,
+    "ny": 996
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1401,
+    "ny": 1991
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 2802,
+    "ny": 3982
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.549,
+    "mittel": 0.348,
+    "grob": 0.102
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 12,
+     "ohne_eigene_hoehe": 0.384
+    },
+    {
+     "stufe": 2,
+     "kacheln": 45,
+     "ohne_eigene_hoehe": 0.539
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2021 bis 2026"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.153,
+  0.175,
+  0.2
+ ],
+ "stueck": {
+  "nr": "234.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 105.1,
+  "einheiten": 1,
+  "nebengipfel": 4
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    8086.9,
+    14776.4,
+    1773.7
+   ],
+   "felder_von": 23039,
+   "felder": 303
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    7500.4,
+    14313.1,
+    1847.1
+   ],
+   "felder_von": 23342,
+   "felder": 240
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    8450.6,
+    14411.5,
+    1859.4
+   ],
+   "felder_von": 23582,
+   "felder": 224
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    6962.0,
+    16273.4,
+    386.5
+   ],
+   "felder_von": 23806,
+   "felder": 234
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    8641.8,
+    12013.5,
+    1575.9
+   ],
+   "felder_von": 24040,
+   "felder": 70
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    9289.3,
+    10613.7,
+    1420.2
+   ],
+   "felder_von": 24110,
+   "felder": 71
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    8754.4,
+    15707.7,
+    933.2
+   ],
+   "felder_von": 24181,
+   "felder": 49
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    8589.3,
+    14393.4,
+    1728.2
+   ],
+   "felder_von": 24230,
+   "felder": 25
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    9309.2,
+    11872.8,
+    1531.3
+   ],
+   "felder_von": 24255,
+   "felder": 25
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    8389.0,
+    15722.5,
+    931.6
+   ],
+   "felder_von": 24280,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    7342.7,
+    16704.7,
+    332.4
+   ],
+   "felder_von": 24303,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    4496.5,
+    9889.8,
+    1894.6
+   ],
+   "felder_von": 24326,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    7658.2,
+    14672.7,
+    1727.8
+   ],
+   "felder_von": 24337,
+   "felder": 30
+  }
+ ],
+ "waende": [
+  {
+   "name": "Cerro Mayo, Südwand",
+   "wand": "e01a000",
+   "mitte": [
+    8086.9,
+    14776.4,
+    1773.7
+   ],
+   "blick_grad": 0,
+   "breite": 704,
+   "hoehe": 952,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Cerro Mayo, Südwestwand",
+   "wand": "e01a001",
+   "mitte": [
+    7500.4,
+    14313.1,
+    1847.1
+   ],
+   "blick_grad": 0,
+   "breite": 816,
+   "hoehe": 576,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Cerro Mayo, Ostwand",
+   "wand": "e01a002",
+   "mitte": [
+    8450.6,
+    14411.5,
+    1859.4
+   ],
+   "blick_grad": 0,
+   "breite": 916,
+   "hoehe": 676,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Cerro Mayo, Südwestwand 2",
+   "wand": "e01a003",
+   "mitte": [
+    6962.0,
+    16273.4,
+    386.5
+   ],
+   "blick_grad": 0,
+   "breite": 912,
+   "hoehe": 340,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Südostwand",
+   "wand": "e01a004",
+   "mitte": [
+    8641.8,
+    12013.5,
+    1575.9
+   ],
+   "blick_grad": 0,
+   "breite": 320,
+   "hoehe": 292,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Südostwand 2",
+   "wand": "e01a005",
+   "mitte": [
+    9289.3,
+    10613.7,
+    1420.2
+   ],
+   "blick_grad": 0,
+   "breite": 416,
+   "hoehe": 204,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  },
+  {
+   "name": "Cerro Mayo, Südwand 2",
+   "wand": "e01a006",
+   "mitte": [
+    8754.4,
+    15707.7,
+    933.2
+   ],
+   "blick_grad": 0,
+   "breite": 312,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 6
+  }
+ ],
+ "felder": 24367,
+ "felder_gelaende": 23039,
+ "routen": 4,
+ "bau": {
+  "sekunden": 159,
+  "speicher_mb": 2441,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 23039,
+    "nf": 24367,
+    "nw": 13,
+    "sekunden": 156,
+    "speicher_mb": 2441
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
