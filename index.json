@@ -1892,6 +1892,17 @@
   "version": 1
  },
  {
+  "nr": 219,
+  "ordner": "massiv_219_ellesmere_island_barbeau_peak",
+  "name": "Ellesmere Island, Barbeau Peak",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 4625,
+  "routen": 7,
+  "mb": 1.4,
+  "version": 1
+ },
+ {
   "nr": 220,
   "ordner": "massiv_220_gangdise_kailash_range",
   "name": "Gangdise / Kailash Range",
