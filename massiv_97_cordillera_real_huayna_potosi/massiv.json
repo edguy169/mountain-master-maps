@@ -1,0 +1,980 @@
+{
+ "format": 1,
+ "nr": 97,
+ "name": "Cordillera Real, Huayna Potosí",
+ "ordner": "massiv_97_cordillera_real_huayna_potosi",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32719,
+ "ursprung": [
+  574202.5,
+  8218997.5
+ ],
+ "groesse": [
+  26005.0,
+  26705.0
+ ],
+ "zmin": 3395.132080078125,
+ "zmax": 6088.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 289,
+ "baumgrenze": 3900,
+ "schneegrenze": 5250,
+ "raster": {
+  "res": 5.0,
+  "nx": 5202,
+  "ny": 5342
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1870.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 651,
+    "ny": 668
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 1301,
+    "ny": 1336
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 2601,
+    "ny": 2671
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 5202,
+    "ny": 5342
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     10
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.635,
+    "mittel": 0.218,
+    "grob": 0.147
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 8,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 26,
+     "ohne_eigene_hoehe": 0.35
+    },
+    {
+     "stufe": 3,
+     "kacheln": 82,
+     "ohne_eigene_hoehe": 0.495
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.182,
+  0.17,
+  0.153
+ ],
+ "stueck": {
+  "nr": "118.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 237.3,
+  "einheiten": 4,
+  "nebengipfel": 34
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003",
+  "e02a004",
+  "e04a000",
+  "e04a001",
+  "e04a002"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_04.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw",
+  "waende/ansichten_02.mmw"
+ ],
+ "ansichten_von": [
+  0,
+  3
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    10935.0,
+    7079.1,
+    4806.6
+   ],
+   "felder_von": 58200,
+   "felder": 205
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    7332.8,
+    8055.7,
+    5024.8
+   ],
+   "felder_von": 58405,
+   "felder": 74
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    13436.1,
+    5890.3,
+    4244.5
+   ],
+   "felder_von": 58479,
+   "felder": 47
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    10496.0,
+    4550.1,
+    4784.2
+   ],
+   "felder_von": 58526,
+   "felder": 41
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    7622.0,
+    6170.7,
+    5012.3
+   ],
+   "felder_von": 58567,
+   "felder": 37
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    7409.2,
+    7509.8,
+    5142.1
+   ],
+   "felder_von": 58604,
+   "felder": 34
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    8368.0,
+    7227.4,
+    5295.3
+   ],
+   "felder_von": 58638,
+   "felder": 28
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    12103.8,
+    9129.6,
+    4843.8
+   ],
+   "felder_von": 58666,
+   "felder": 28
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    10960.6,
+    10946.7,
+    4689.6
+   ],
+   "felder_von": 58694,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    10546.2,
+    5542.9,
+    4916.0
+   ],
+   "felder_von": 58721,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    7000.9,
+    7754.5,
+    5253.4
+   ],
+   "felder_von": 58747,
+   "felder": 9
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    15952.8,
+    17716.8,
+    5646.7
+   ],
+   "felder_von": 58756,
+   "felder": 92
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    16726.9,
+    12933.3,
+    4257.9
+   ],
+   "felder_von": 58848,
+   "felder": 46
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    17493.8,
+    16571.0,
+    5285.8
+   ],
+   "felder_von": 58894,
+   "felder": 27
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 1,
+   "ort": [
+    14460.1,
+    14797.5,
+    5044.6
+   ],
+   "felder_von": 58921,
+   "felder": 27
+  },
+  {
+   "kurz": "e02a004",
+   "datei": 1,
+   "ort": [
+    17384.4,
+    16466.0,
+    5531.7
+   ],
+   "felder_von": 58948,
+   "felder": 13
+  },
+  {
+   "kurz": "e04a000",
+   "datei": 2,
+   "ort": [
+    7383.9,
+    4613.3,
+    5102.2
+   ],
+   "felder_von": 58961,
+   "felder": 33
+  },
+  {
+   "kurz": "e04a001",
+   "datei": 2,
+   "ort": [
+    7689.2,
+    4036.4,
+    4943.1
+   ],
+   "felder_von": 58994,
+   "felder": 27
+  },
+  {
+   "kurz": "e04a002",
+   "datei": 2,
+   "ort": [
+    7538.6,
+    4949.5,
+    4930.0
+   ],
+   "felder_von": 59021,
+   "felder": 29
+  }
+ ],
+ "waende": [
+  {
+   "name": "Pequeño Alpamayo, Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    10935.0,
+    7079.1,
+    4806.6
+   ],
+   "blick_grad": 0,
+   "breite": 552,
+   "hoehe": 560,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Cabeza del Cóndor, Südostwand",
+   "wand": "e01a001",
+   "mitte": [
+    7332.8,
+    8055.7,
+    5024.8
+   ],
+   "blick_grad": 0,
+   "breite": 480,
+   "hoehe": 240,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Südostwand",
+   "wand": "e01a002",
+   "mitte": [
+    13436.1,
+    5890.3,
+    4244.5
+   ],
+   "blick_grad": 0,
+   "breite": 244,
+   "hoehe": 212,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Huayna Potosí, Westwand",
+   "wand": "e02a000",
+   "mitte": [
+    15952.8,
+    17716.8,
+    5646.7
+   ],
+   "blick_grad": 0,
+   "breite": 528,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  }
+ ],
+ "felder": 59050,
+ "felder_gelaende": 58200,
+ "routen": 33,
+ "bau": {
+  "sekunden": 332,
+  "speicher_mb": 1074,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 23540,
+    "nf": 24096,
+    "nw": 11,
+    "sekunden": 120,
+    "speicher_mb": 952
+   },
+   {
+    "nr": 2,
+    "n0": 25557,
+    "nf": 25762,
+    "nw": 5,
+    "sekunden": 158,
+    "speicher_mb": 1074
+   },
+   {
+    "nr": 3,
+    "n0": 4886,
+    "nf": 4886,
+    "nw": 0,
+    "sekunden": 23,
+    "speicher_mb": 454
+   },
+   {
+    "nr": 4,
+    "n0": 4217,
+    "nf": 4306,
+    "nw": 3,
+    "sekunden": 22,
+    "speicher_mb": 367
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

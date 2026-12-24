@@ -386,6 +386,17 @@
  },
  {
   "nr": 97,
+  "ordner": "massiv_97_cordillera_real_huayna_potosi",
+  "name": "Cordillera Real, Huayna Potosí",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 59050,
+  "routen": 33,
+  "mb": 14.3,
+  "version": 1
+ },
+ {
+  "nr": 97,
   "ordner": "massiv_97_cordillera_real_illimani",
   "name": "Cordillera Real, Illimani",
   "art": "Massiv",
