@@ -34,7 +34,7 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - **Gipfel gerückt.** Baintha Brakk (auf die höchste Stelle der gemessenen Höhen gerückt, 131 m neben der Kartenliste). Latok I (auf die höchste Stelle der gemessenen Höhen gerückt, 158 m neben der Kartenliste). Latok II (auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste).
 - **Wegpunkte.** 292 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
 - **Lawinen.** Die Anzeige zählt mit dem Faktor 0,5. 
-- Die Nordwände von Ogre und Latok hat die NASA kaum gemessen, dort gelten 30-m-Höhen von Copernicus. Diese Wände sind dadurch weicher als in echt.
+- Die Zahl 100 % oben zählt die gefüllten Lücken mit. Von der NASA gemessen sind rund 58 % der Fläche, 42 % sind Lücken und mit 30-m-Höhen von Copernicus gefüllt, vor allem die Nordwände von Ogre und Latok. Diese Wände sind dadurch weicher als in echt.
 - Der Fuß- und Mittelteil des Südostpfeilers am Latok III (Versuch 2025) ist geschätzt. Das obere Becken liegt nach dem Gelände auf der Nordseite des Kamms, nicht dahinter wie in der Recherche.
 - Das Basislager am Choktoi-Gletscher liegt auf dem Eis am südlichen Rand, in echt vermutlich am Nordufer außerhalb der Karte.
 - Die Westscharte des Ogre ist im Gelände 6.400 m hoch (Bericht 1977: 6.250 m), die Scharte zwischen Ogre und Ogre II 5.779 m (Bericht: 5.650 m).
