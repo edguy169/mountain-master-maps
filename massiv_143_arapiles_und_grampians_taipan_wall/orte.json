@@ -1,0 +1,30 @@
+[
+{
+"art": "gipfel",
+"name": "Taipan Wall",
+"x": 236.0,
+"y": 334.0,
+"z": 503,
+"feld": 132,
+"hoehe_echt": 503,
+"hoehe_modell": 503,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Block am erhöhten Band",
+"x": 231.7,
+"y": 404.3,
+"z": 320,
+"feld": 118,
+"hoehe_echt": 320,
+"hoehe_modell": 476,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813",
+"herkunft": "geschätzt"
+}
+]
