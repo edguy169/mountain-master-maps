@@ -1,0 +1,58 @@
+[
+{
+"art": "gipfel",
+"name": "Schaufelsen",
+"x": 2751.0,
+"y": 1031.0,
+"z": 776,
+"feld": 421,
+"hoehe_echt": 776,
+"hoehe_modell": 776,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Parkplatz",
+"x": 2554.3,
+"y": 1043.9,
+"z": 594,
+"feld": 450,
+"hoehe_echt": 594,
+"hoehe_modell": 594,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/area/249491673",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Stuhlfels",
+"x": 397.0,
+"y": 1025.0,
+"z": 761.9,
+"feld": 987,
+"hoehe_echt": 761.9,
+"hoehe_modell": 762,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Ebinger Haus, Zustieg",
+"x": 490.9,
+"y": 1157.6,
+"z": 641,
+"feld": 804,
+"hoehe_echt": 641,
+"hoehe_modell": 641,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/249499947",
+"herkunft": "geschätzt"
+}
+]

@@ -715,6 +715,17 @@
   "version": 1
  },
  {
+  "nr": 147,
+  "ordner": "massiv_147_donautal",
+  "name": "Donautal",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 991,
+  "routen": 24,
+  "mb": 0.9,
+  "version": 1
+ },
+ {
   "nr": 148,
   "ordner": "massiv_148_eldorado_flatirons",
   "name": "Eldorado Canyon und Flatirons",
