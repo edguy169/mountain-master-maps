@@ -1,0 +1,16 @@
+1. Felder 118839, Punkte im Gelände 50791617, Punkte in Wandnetzen 343524
+   Stück 123.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Cerro Juncal             echt  5953 Modell  5953 
+2. Gipfel Cerro El Plomo           echt  5424 Modell  5437 
+3. Routen 15 (belegt 3, teilweise 9, geschätzt 3, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 4, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 1 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 33, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 67 %
+8. Weitab große Felder: 6270, im Mittel 19939 m² (alle anderen Felder im Gelände von oben: 106895, im Mittel 3241 m²)
+9. Rand des Stücks 123.1: Randlinie mit 886 Punkten, geschlossen ja | Randfelder 1574, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 41 (mit Namen 36, nach der Höhe benannt 5) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 30.3 MB
+FERTIG: ja

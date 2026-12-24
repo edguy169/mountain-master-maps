@@ -892,6 +892,17 @@
  },
  {
   "nr": 98,
+  "ordner": "massiv_98_principal_cordillera_cerro_juncal",
+  "name": "Principal Cordillera, Cerro Juncal",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 118839,
+  "routen": 19,
+  "mb": 29.7,
+  "version": 1
+ },
+ {
+  "nr": 98,
   "ordner": "massiv_98_principal_cordillera_cerro_mercedario",
   "name": "Principal Cordillera, Cerro Mercedario",
   "art": "Massiv",

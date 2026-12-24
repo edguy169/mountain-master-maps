@@ -1,0 +1,18 @@
+Widersprüche im Massiv 98, 118839 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2582 (x 21610, y 6043) 3594 bis 3644 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 25589 (x 27590, y 13220) 4191 bis 4195 m, 36 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 34629 (x 7925, y 32905) 4661 bis 4677 m, 36 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 50761 (x 4897, y 36271) 3760 bis 3817 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 111606 (x 10668, y 41227) 3489 bis 3515 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     90  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 5838 (x 25318, y 7735) 4013 bis 4064 m, 45 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 18637 (x 21934, y 11677) 5612 bis 5689 m, 26 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 37497 (x 8210, y 33549) 4995 bis 5048 m, 39 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 87678 (x 19963, y 15957) 5294 bis 5356 m, 61 Grad, Firngrat, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 118704 (x 18301, y 9121) 4514 bis 4542 m, 75 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Südgrat auf den Südgipfel (Japaner und Chilenen 1965) geht zwischendurch 625 m bergab
+HINWEIS        Route Südwand auf den chilenischen Gipfel (Spanier und Chilene 1972) geht zwischendurch 924 m bergab
+HINWEIS        Route Überschreitung: Hauptgipfel über den Kamm zum Südgipfel (1972) geht zwischendurch 212 m bergab
+WIDERSPRUCHSFREI: ja
