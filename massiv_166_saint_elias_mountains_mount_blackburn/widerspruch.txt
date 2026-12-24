@@ -1,0 +1,13 @@
+Widersprüche im Massiv 166, 81791 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     87  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 937 (x 14042, y 5582) 2421 bis 2440 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 34965 (x 12698, y 14241) 4654 bis 4735 m, 46 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 46258 (x 9458, y 16506) 3259 bis 3304 m, 11 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
+             Feld 71416 (x 12802, y 21047) 2488 bis 2521 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 80992 (x 16030, y 20973) 2726 bis 2750 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Ostgrat über Rime Peak geht zwischendurch 225 m bergab
+HINWEIS        Route Südostgrat über den Ostgipfel geht zwischendurch 165 m bergab
+HINWEIS        Route Neuer Weg durch die Nordostwand geht zwischendurch 165 m bergab
+HINWEIS        Route Japanischer Versuch am Nordostgrat geht zwischendurch 225 m bergab
+WIDERSPRUCHSFREI: ja

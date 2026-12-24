@@ -749,6 +749,17 @@
  },
  {
   "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_blackburn",
+  "name": "Saint Elias Mountains, Mount Blackburn",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 81791,
+  "routen": 13,
+  "mb": 10.9,
+  "version": 1
+ },
+ {
+  "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_fairweather",
   "name": "Saint Elias Mountains, Mount Fairweather",
   "art": "Massiv",
