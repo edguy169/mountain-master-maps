@@ -407,6 +407,17 @@
   "version": 1
  },
  {
+  "nr": 72,
+  "ordner": "massiv_72_katalonische_berge_pedraforca",
+  "name": "Katalonische Berge, Pedraforca",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 13437,
+  "routen": 6,
+  "mb": 5.4,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
