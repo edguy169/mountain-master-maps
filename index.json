@@ -550,6 +550,17 @@
   "version": 1
  },
  {
+  "nr": 242,
+  "ordner": "massiv_242_yulong_snow_mountains",
+  "name": "Yulong Snow Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 31682,
+  "routen": 5,
+  "mb": 4.8,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
