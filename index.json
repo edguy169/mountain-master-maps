@@ -825,6 +825,17 @@
   "version": 2
  },
  {
+  "nr": 130,
+  "ordner": "massiv_130_damaraland_spitzkoppe",
+  "name": "Damaraland / Spitzkoppe",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 5671,
+  "routen": 13,
+  "mb": 2.0,
+  "version": 1
+ },
+ {
   "nr": 132,
   "ordner": "massiv_132_tahquitz",
   "name": "Tahquitz",
