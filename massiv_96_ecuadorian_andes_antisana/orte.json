@@ -1,0 +1,46 @@
+[
+{
+"art": "gipfel",
+"name": "Antisana",
+"x": 9240.0,
+"y": 6935.0,
+"z": 5758,
+"feld": 5920,
+"hoehe_echt": 5758,
+"hoehe_modell": 5758,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "lager",
+"name": "Lager West",
+"x": 6471.7,
+"y": 8031.9,
+"z": 4620,
+"feld": 8336,
+"hoehe_echt": 4620,
+"hoehe_modell": 4638,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html",
+"herkunft": "geschätzt"
+},
+{
+"art": "lager",
+"name": "Lager unter der Südwand",
+"x": 9810.5,
+"y": 8233.7,
+"z": 5000,
+"feld": 8725,
+"hoehe_echt": 5000,
+"hoehe_modell": 5000,
+"baujahr": null,
+"lager": null,
+"unterkunft": null,
+"quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+"herkunft": "geschätzt"
+}
+]
