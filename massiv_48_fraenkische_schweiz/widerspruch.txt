@@ -1,11 +1,15 @@
-Widersprüche im Massiv 48, 1045 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 48, 1329 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 558 (x 33741, y 12684) 492 bis 510 m, 68 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-HINWEIS     41  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 89 (x 466, y 5040) 514 bis 517 m, 45 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 289 (x 6918, y 1034) 501 bis 502 m, 47 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 811 (x 315, y 4912) 482 bis 496 m, 80 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 1018 (x 27703, y 12910) 400 bis 409 m, 85 Grad, Kamin, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 1042 (x 33694, y 12630) 496 bis 508 m, 95 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 3, Lager 0
+HINWEIS     10  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 166 (x 504, y 5078) 506 bis 508 m, 37 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 518 (x 27769, y 12886) 420 bis 422 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 521 (x 27765, y 12888) 420 bis 422 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 673 (x 32881, y 12715) 498 bis 499 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 785 (x 33738, y 12646) 498 bis 502 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     35  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 128 (x 330, y 5025) 454 bis 475 m, 34 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 356 (x 6598, y 1027) 485 bis 504 m, 35 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 612 (x 32792, y 12660) 474 bis 495 m, 52 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 1298 (x 27750, y 12922) 398 bis 408 m, 100 Grad, Dach und Überhang, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 3, Lager 0
+             Feld 1326 (x 33694, y 12631) 495 bis 509 m, 95 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 3, Lager 0
 WIDERSPRUCHSFREI: ja
