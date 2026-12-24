@@ -1,0 +1,10 @@
+Widersprüche im Massiv 96, 26797 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     42  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 5124 (x 9326, y 6259) 4454 bis 4476 m, 31 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 6200 (x 10056, y 6822) 4545 bis 4559 m, 35 Grad, Quergang, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 20545 (x 3449, y 6955) 3831 bis 3893 m, 60 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 25023 (x 4525, y 10190) 4043 bis 4050 m, 45 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 26761 (x 5667, y 7573) 4402 bis 4434 m, 67 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Überschreitung der Pichinchas vom Padre Encantado geht zwischendurch 182 m bergab
+WIDERSPRUCHSFREI: ja

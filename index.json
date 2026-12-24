@@ -551,6 +551,17 @@
  },
  {
   "nr": 96,
+  "ordner": "massiv_96_ecuadorian_andes_rucu_pichincha",
+  "name": "Ecuadorian Andes, Rucu Pichincha",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 26797,
+  "routen": 6,
+  "mb": 7.4,
+  "version": 1
+ },
+ {
+  "nr": 96,
   "ordner": "massiv_96_ecuadorian_andes_sangay",
   "name": "Ecuadorian Andes, Sangay",
   "art": "Massiv",
