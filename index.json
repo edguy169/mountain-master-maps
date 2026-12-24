@@ -715,6 +715,17 @@
   "version": 1
  },
  {
+  "nr": 99,
+  "ordner": "massiv_99_central_tien_shan",
+  "name": "Central Tien Shan",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 274013,
+  "routen": 58,
+  "mb": 49.8,
+  "version": 1
+ },
+ {
   "nr": 100,
   "ordner": "massiv_100_southern_washington_cascades_mount_adams",
   "name": "Southern Washington Cascades, Mount Adams",

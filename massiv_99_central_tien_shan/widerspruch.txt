@@ -1,0 +1,28 @@
+Widersprüche im Massiv 99, 274013 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     10  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 10451 (x 25320, y 20860) 4236 bis 4263 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 29551 (x 11478, y 25285) 5297 bis 5347 m, 53 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 129194 (x 22505, y 29315) 5968 bis 5999 m, 53 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 165485 (x 16678, y 39718) 5100 bis 5165 m, 69 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
+             Feld 258340 (x 17484, y 35303) 6262 bis 6306 m, 70 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS    277  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1965 (x 10543, y 19116) 4195 bis 4202 m, 3 Grad, Verschneidung, Boden Eis, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 1
+             Feld 86416 (x 20665, y 3920) 4371 bis 4396 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 173335 (x 13902, y 12881) 4461 bis 4503 m, 39 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 194997 (x 10050, y 16910) 5056 bis 5102 m, 45 Grad, Eiswand, Boden Firn, Fels 3, Eis 4, Griffe 4, Haken 0, Lager 0
+             Feld 273261 (x 12910, y 16313) 5178 bis 5214 m, 68 Grad, Eiswand, Boden Firn, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Westlicher Teil der Südwand geht zwischendurch 158 m bergab
+HINWEIS        Route Schaschka (Säbel), linke Südwand geht zwischendurch 151 m bergab
+HINWEIS        Route Klassischer Weg über Dikij-Pass und Westgrat geht zwischendurch 155 m bergab
+HINWEIS        Route Überschreitung West nach Ost über Wascha Pschawela geht zwischendurch 155 m bergab
+HINWEIS        Route Ostgrat vom Tschonteren-Pass geht zwischendurch 360 m bergab
+HINWEIS        Route Südwand (Impromptu) geht zwischendurch 675 m bergab
+HINWEIS        Route Südwestwand (Vergessene Welt) geht zwischendurch 526 m bergab
+HINWEIS        Route Ostgrat der Erstbesteiger geht zwischendurch 484 m bergab
+HINWEIS        Route Pfeiler der Nordwand (Schipilow) geht zwischendurch 267 m bergab
+HINWEIS        Route Überschreitung Karlytau und Marmorwand geht zwischendurch 262 m bergab
+HINWEIS        Route Nordwestwand zum Nordostgipfel geht zwischendurch 191 m bergab
+HINWEIS        Route Linke Nordwestwand zum Nordostgipfel geht zwischendurch 191 m bergab
+HINWEIS        Route Von Norden über die Tschapajew-Schulter geht zwischendurch 344 m bergab
+WIDERSPRUCHSFREI: ja
