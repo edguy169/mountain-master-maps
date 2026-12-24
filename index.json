@@ -968,6 +968,17 @@
   "version": 1
  },
  {
+  "nr": 123,
+  "ordner": "massiv_123_eastern_arthur_range",
+  "name": "Eastern Arthur Range",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 19092,
+  "routen": 6,
+  "mb": 7.3,
+  "version": 1
+ },
+ {
   "nr": 127,
   "ordner": "massiv_127_devils_tower",
   "name": "Devils Tower",

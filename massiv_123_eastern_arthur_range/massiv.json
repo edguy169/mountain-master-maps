@@ -1,0 +1,577 @@
+{
+ "format": 1,
+ "nr": 123,
+ "name": "Eastern Arthur Range",
+ "ordner": "massiv_123_eastern_arthur_range",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32755,
+ "ursprung": [
+  447702.5,
+  5218697.5
+ ],
+ "groesse": [
+  19515.0,
+  19585.0
+ ],
+ "zmin": 93.74461364746094,
+ "zmax": 1240.120361328125,
+ "halbkugel": "S",
+ "hauptwind_grad": 279,
+ "baumgrenze": 850,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 5.0,
+  "nx": 3904,
+  "ny": 3918
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 30.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 976,
+    "ny": 980
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1952,
+    "ny": 1959
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3904,
+    "ny": 3918
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.387,
+    "mittel": 0.201,
+    "grob": 0.412
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 16,
+     "ohne_eigene_hoehe": 0.5
+    },
+    {
+     "stufe": 2,
+     "kacheln": 54,
+     "ohne_eigene_hoehe": 0.663
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.098,
+  0.094,
+  0.084
+ ],
+ "stueck": {
+  "nr": "156.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 160.6,
+  "einheiten": 3,
+  "nebengipfel": 14
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    9777.8,
+    10226.0,
+    862.6
+   ],
+   "felder_von": 18611,
+   "felder": 352
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    9295.5,
+    9382.1,
+    785.9
+   ],
+   "felder_von": 18963,
+   "felder": 39
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    7932.7,
+    4425.4,
+    834.1
+   ],
+   "felder_von": 19002,
+   "felder": 46
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    8910.9,
+    5685.5,
+    578.5
+   ],
+   "felder_von": 19048,
+   "felder": 21
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    8919.8,
+    4499.9,
+    495.6
+   ],
+   "felder_von": 19069,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    7982.7,
+    4712.6,
+    890.7
+   ],
+   "felder_von": 19084,
+   "felder": 8
+  }
+ ],
+ "waende": [
+  {
+   "name": "Federation Peak, Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    9777.8,
+    10226.0,
+    862.6
+   ],
+   "blick_grad": 0,
+   "breite": 868,
+   "hoehe": 640,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Ostwand",
+   "wand": "e01a002",
+   "mitte": [
+    7932.7,
+    4425.4,
+    834.1
+   ],
+   "blick_grad": 0,
+   "breite": 236,
+   "hoehe": 232,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  }
+ ],
+ "felder": 19092,
+ "felder_gelaende": 18611,
+ "routen": 6,
+ "bau": {
+  "sekunden": 305,
+  "speicher_mb": 2370,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 10573,
+    "nf": 11054,
+    "nw": 6,
+    "sekunden": 182,
+    "speicher_mb": 2370
+   },
+   {
+    "nr": 2,
+    "n0": 4737,
+    "nf": 4737,
+    "nw": 0,
+    "sekunden": 60,
+    "speicher_mb": 1373
+   },
+   {
+    "nr": 3,
+    "n0": 3301,
+    "nf": 3301,
+    "nw": 0,
+    "sekunden": 58,
+    "speicher_mb": 1082
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
