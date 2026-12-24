@@ -451,6 +451,17 @@
   "version": 1
  },
  {
+  "nr": 94,
+  "ordner": "massiv_94_garhwal_himalaya_panchachuli_ii",
+  "name": "Garhwal Himalaya, Panchachuli II",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 71520,
+  "routen": 6,
+  "mb": 11.0,
+  "version": 1
+ },
+ {
   "nr": 95,
   "ordner": "massiv_95_kangchenjunga",
   "name": "Kangchenjunga und Janak",
