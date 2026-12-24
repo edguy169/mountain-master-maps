@@ -19,7 +19,7 @@
    Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 331 in selbst gefundenen | Löcher: 0 und 0
    Bilder von vorn für selbst gefundene Wände: 709, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 65 %
 8. Weitab große Felder: 5299, im Mittel 9171 m² (alle anderen Felder im Gelände von oben: 504300, im Mittel 3200 m²)
-9. Rand des Stücks 2.2: Randlinie mit 2840 Punkten, geschlossen ja | Randfelder 2920, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 2.1 (noch nicht gebaut, 1686 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+9. Rand des Stücks 2.2: Randlinie mit 2840 Punkten, geschlossen ja | Randfelder 2912, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 2.1 (gebaut, 956 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 146 (mit Namen 13, nach der Höhe benannt 133) | Schartenhöhe zu klein: 0 | ohne Feld: 0
 6. Datenmenge 108.7 MB
 FERTIG: ja
