@@ -363,6 +363,17 @@
   "version": 1
  },
  {
+  "nr": 78,
+  "ordner": "massiv_78_kanadische_rockies_mount_robson",
+  "name": "Kanadische Rockies, Mount Robson",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 28724,
+  "routen": 17,
+  "mb": 6.8,
+  "version": 1
+ },
+ {
   "nr": 95,
   "ordner": "massiv_95_kangchenjunga",
   "name": "Kangchenjunga und Janak",
