@@ -1,0 +1,16 @@
+Widersprüche im Massiv 166, 88369 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 39238 (x 16125, y 9175) 3547 bis 3579 m, 51 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 4, Haken 0, Lager 0
+             Feld 77813 (x 8326, y 16983) 2191 bis 2223 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 5, Haken 0, Lager 0
+HINWEIS     91  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4761 (x 18530, y 4215) 1669 bis 1694 m, 51 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 38546 (x 12463, y 9096) 3137 bis 3182 m, 42 Grad, Rinne, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 56313 (x 15800, y 12120) 3805 bis 3817 m, 42 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 66945 (x 17300, y 15870) 2492 bis 2505 m, 47 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 86553 (x 12447, y 9637) 2718 bis 2770 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 5, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Nordgrat (Nordwestgrat, Weg der Erstbesteiger) geht zwischendurch 215 m bergab
+HINWEIS        Route Nordostgrat geht zwischendurch 325 m bergab
+HINWEIS        Route Südwestsporn des Good Neighbor Peak geht zwischendurch 380 m bergab
+HINWEIS        Route Südsporn des Good Neighbor Peak geht zwischendurch 176 m bergab
+WIDERSPRUCHSFREI: ja

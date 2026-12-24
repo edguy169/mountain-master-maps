@@ -1364,6 +1364,17 @@
   "version": 1
  },
  {
+  "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_vancouver",
+  "name": "Saint Elias Mountains, Mount Vancouver",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 88369,
+  "routen": 8,
+  "mb": 12.3,
+  "version": 1
+ },
+ {
   "nr": 168,
   "ordner": "massiv_168_panmah_muztagh",
   "name": "Panmah Muztagh",
