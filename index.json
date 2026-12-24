@@ -605,6 +605,17 @@
   "version": 1
  },
  {
+  "nr": 100,
+  "ordner": "massiv_100_southern_washington_cascades_mount_rainier",
+  "name": "Southern Washington Cascades, Mount Rainier",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 147334,
+  "routen": 20,
+  "mb": 45.2,
+  "version": 1
+ },
+ {
   "nr": 101,
   "ordner": "massiv_101_manaslu",
   "name": "Manaslu",
