@@ -1331,6 +1331,17 @@
   "version": 1
  },
  {
+  "nr": 208,
+  "ordner": "massiv_208_california_cascades",
+  "name": "California Cascades",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 56074,
+  "routen": 17,
+  "mb": 14.4,
+  "version": 1
+ },
+ {
   "nr": 215,
   "ordner": "massiv_215_trans_alay_range",
   "name": "Trans-Alay Range",
