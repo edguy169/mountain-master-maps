@@ -979,6 +979,17 @@
   "version": 1
  },
  {
+  "nr": 126,
+  "ordner": "massiv_126_tasmanien_frenchmans_cap",
+  "name": "Tasmanien, Frenchmans Cap",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 10853,
+  "routen": 17,
+  "mb": 4.0,
+  "version": 1
+ },
+ {
   "nr": 127,
   "ordner": "massiv_127_devils_tower",
   "name": "Devils Tower",
