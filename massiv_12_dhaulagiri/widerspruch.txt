@@ -1,0 +1,36 @@
+Widersprüche im Massiv 12, 480277 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 34917 (x 26052, y 17990) 5422 bis 5465 m, 19 Grad, Firnhang, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
+             Feld 172845 (x 35497, y 25436) 4871 bis 4895 m, 37 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 305355 (x 8312, y 31988) 3235 bis 3252 m, 36 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 384921 (x 43155, y 19655) 4231 bis 4253 m, 38 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 473849 (x 47601, y 17728) 3326 bis 3362 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    323  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 7925 (x 21820, y 9711) 5157 bis 5211 m, 35 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 136390 (x 33878, y 18086) 5532 bis 5576 m, 41 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 150862 (x 35396, y 22040) 7610 bis 7674 m, 34 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 178424 (x 29107, y 26408) 4682 bis 4731 m, 46 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 478845 (x 31613, y 12463) 6278 bis 6310 m, 79 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Versuch 1953 an der Nordwand, Birnenroute (Schweizer bis 7700 m) geht zwischendurch 155 m bergab
+HINWEIS        Route Von Norden über den Chorten-Grat und die Eisbarriere, Erstbesteigung (Österreicher 1971) geht zwischendurch 232 m bergab
+HINWEIS        Route Von Norden über den Chorten-Grat, Versuch der Österreicher 1963 (bis rund 7010 m) geht zwischendurch 232 m bergab
+HINWEIS        Route Von Norden zum Chorten-Grat, Versuch der Japaner 1965 (bis 5400 m) geht zwischendurch 209 m bergab
+HINWEIS        Route Südgrat, Versuch der Franzosen 1982 (bis 6800 m) geht zwischendurch 195 m bergab
+HINWEIS        Route Von Norden über den Chorten-Grat und die Südwestwand, Erstbesteigung (Deutsche Himalaya-Expedition München, 20. Oktober 1973) geht zwischendurch 323 m bergab
+HINWEIS        Route Westgrat zum Gipfel, zweite Gruppe am 23. Oktober 1973 geht zwischendurch 323 m bergab
+HINWEIS        Route Von Norden über den Chorten-Grat, Versuch der Österreicher 1963 (bis Lager 5 auf 6500 m) geht zwischendurch 232 m bergab
+HINWEIS        Route Von Norden über den Chorten-Grat zum Ostgrat, Versuch der Österreicher 1973 (bis 7250 m) geht zwischendurch 249 m bergab
+HINWEIS        Route Südgrat über den White Peak, Erstbesteigung (Okayama-Universität, 1. Mai 1975) geht zwischendurch 315 m bergab
+HINWEIS        Route Südostgrat über den White Peak mit Fixseilen (Japaner, 9. Oktober 1979) geht zwischendurch 315 m bergab
+HINWEIS        Route Südostgrat über den White Peak, Versuch der Katalanen im Herbst 1987 (bis 7080 m) geht zwischendurch 347 m bergab
+HINWEIS        Route Südroute über Myagdi Matha und den Westsattel, Westgrat (Kamoshika, Herbst 1975, zweite oder dritte bis vierte Besteigung) geht zwischendurch 675 m bergab
+HINWEIS        Route Konaban-Gletscher und Westsattel, Versuch der Österreicher 1969 (fünf Mitglieder und ein Sherpa verschollen) geht zwischendurch 659 m bergab
+HINWEIS        Route Südgrat und Nord-Süd-Grat über Lager 4 (Südkoreaner, 26. September 1988) geht zwischendurch 475 m bergab
+HINWEIS        Route Südwestgrat, neue Route, vierte Besteigung nach der Zählung der Datenbank (Elsässische Expedition, 5. Mai 1976) geht zwischendurch 225 m bergab
+HINWEIS        Route Südostgrat über den Ostgletscher, Versuch der Amerikaner 1969 (Lawinenunglück bei 5335 m) geht zwischendurch 159 m bergab
+HINWEIS        Route Westgrat über den Gratgipfel 7108 m, Erstbesteigung (Osaka, Frühjahr 1975, beide Gipfelleute starben beim Abstieg) geht zwischendurch 351 m bergab
+HINWEIS        Route Überschreitung von Dhaulagiri VI zum Junction Peak und Dhaulagiri IV, Versuch 1970 (Endpunkt Dhaulagiri VI, 7268 m) geht zwischendurch 168 m bergab
+HINWEIS        Route Seitengrat aus dem oberen Kaphe-Becken zum Südgrat, Erstbesteigung (Kansai Mountaineering Club, 17. April 1970) geht zwischendurch 171 m bergab
+HINWEIS        Route Lager 1 bis 6 wie 1970 im Frühjahr, zweite Besteigung (Fukuoka Alpine Club, 1. November 1970) geht zwischendurch 168 m bergab
+WIDERSPRUCHSFREI: ja
