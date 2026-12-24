@@ -341,6 +341,17 @@
   "version": 1
  },
  {
+  "nr": 78,
+  "ordner": "massiv_78_kanadische_rockies_mount_assiniboine",
+  "name": "Kanadische Rockies, Mount Assiniboine",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 17994,
+  "routen": 7,
+  "mb": 6.5,
+  "version": 1
+ },
+ {
   "nr": 95,
   "ordner": "massiv_95_kangchenjunga",
   "name": "Kangchenjunga und Janak",
