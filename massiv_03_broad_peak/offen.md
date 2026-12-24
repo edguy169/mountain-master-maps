@@ -1,0 +1,14 @@
+# Offen und geschätzt, Baltoro, Broad Peak und Gasherbrum
+
+- **Höhen.** NASA 8 m, gerechnet auf 10 m. 32 Prozent der Karte misst die NASA nicht, dort gilt Copernicus mit 30 m, schroffe Wände und Kanten sind da zu weich.
+- **Gipfel gerückt.** Gasherbrum I (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Gasherbrum II (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Broad Peak Central (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Gasherbrum III (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Gasherbrum IV (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Chogolisa I (OpenStreetMap und gemessene Höhen). Chogolisa II (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Baltoro Kangri (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Gasherbrum V (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Gasherbrum VI (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben). Pioneer Peak (auf die höchste Stelle der gemessenen Höhen gerückt, in der Kartenliste lag er daneben).
+- **Nebengipfel angehoben**, weil sie in den Höhen fehlten: Broad Peak Vorgipfel 8028 m, Broad Peak Nordgipfel 7490 m, Gasherbrum II Ost 7772 m.
+- **Wegpunkte.** 59 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
+- **Routen.** 84 Einträge, davon 24 Verweise auf eine andere Route. Stufe A 4, B 24, C 32.
+- **Gestein** als Kreise und Höhen geschätzt, keine geologische Karte.
+- **Lawinen.** Die Anzeige zählt mit dem Faktor 0,5. Annahme: im Karakorum wird im Sommer gestiegen, der Schnee fällt dort zum größten Teil im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt
+- **Eigene Linie daneben**, weil sie im Modell auf einer anderen Route lag: Verbindung zwischen Sattel Gasherbrum II und III und Gipfel Gasherbrum II (Sattelroute).
+- **Mitre Peak** steht jetzt beim Stück 2.2, dort liegt er.
+- **Vorgipfel und Hauptgipfel des Broad Peak.** OpenStreetMap setzt den Hauptgipfel dorthin, wo die Höhen genau zum Vorgipfel passen (8.021 statt 8.028 m). Der Hauptgipfel steht deshalb nach der Kartenliste 440 m weiter südöstlich, dort misst die NASA nicht und er wurde um 81 m angehoben.
+- **Seiten geprüft.** Vier Routen lagen falsch und sind versetzt (Versuch an der Nordostwand des Gasherbrum V, Ostseite des mittleren Broad Peak, Südostgrat des Gasherbrum II und Westcouloir am Broad Peak). Am Gasherbrum VI ist die Nordwestwand nicht belegt, ihre Linie ist geraten.
+- **Zipfel.** 17 Punkte an der Grenze gehören jetzt zu K2, sie waren für ein eigenes Feld zu schmal.

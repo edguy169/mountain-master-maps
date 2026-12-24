@@ -1,0 +1,43 @@
+Widersprüche im Massiv 903, 424081 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 10023 (x 15158, y 23746) 4594 bis 4623 m, 51 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 110067 (x 35557, y 9328) 4303 bis 4341 m, 53 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 136661 (x 32075, y 20600) 5023 bis 5042 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 322890 (x 28146, y 15343) 4976 bis 4997 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 405136 (x 16281, y 40695) 5550 bis 5578 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    328  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 9019 (x 28205, y 23455) 6477 bis 6519 m, 61 Grad, Eiswand, Boden Firn, Fels 4, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 92388 (x 14576, y 15413) 5187 bis 5225 m, 34 Grad, Rinne, Boden Geröll, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 141027 (x 25007, y 21459) 6984 bis 7030 m, 36 Grad, Rinne, Boden Firn, Fels 3, Eis 5, Griffe 4, Haken 0, Lager 0
+             Feld 309324 (x 16013, y 33723) 6582 bis 6606 m, 45 Grad, Fels mit Schnee und Eis, Boden Wald, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 423292 (x 20924, y 7377) 5638 bis 5678 m, 79 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Südostgrat (Amerikanische Route): IHE-Sporn, Plateau, Südostgrat zum Gipfel geht zwischendurch 296 m bergab
+HINWEIS        Route Französischer Sporn 1980: Sporn zum Gipfel von Hidden Süd, Plateau auf Skiern, Südostgrat zum Gipfel geht zwischendurch 354 m bergab
+HINWEIS        Route Kompletter Westgrat (Japanisch-Pakistanische Expedition 1990) vom Gasherbrum-Gletscher zum Gipfel geht zwischendurch 157 m bergab
+HINWEIS        Route Korean Direct: Südwand im Alpinstil, Erstbesteigung 2014 geht zwischendurch 648 m bergab
+HINWEIS        Route Versuch der Franzosen 2012 an Südwand und Südwestgrat, bis 6700 m geht zwischendurch 648 m bergab
+HINWEIS        Route Erstbesteigung des Ostgipfels (Baltoro Kangri V) 1934 durch Teilnehmer der Internationalen Himalaya-Expedition geht zwischendurch 179 m bergab
+HINWEIS        Route Erstbesteigung 1958 durch die Japaner: Eisbruch, Kondus-Sattel, Eisdom, Wechtengrat zum Nordostgipfel geht zwischendurch 191 m bergab
+HINWEIS        Route Zweitbesteigung 1986 über den Nordostgrat durch die Spanier geht zwischendurch 182 m bergab
+HINWEIS        Route Nordwestgrat-Überschreitung: Nordgipfel, Mittelgipfel und Hauptgipfel im Alpinstil geht zwischendurch 202 m bergab
+HINWEIS        Route Westcouloir zum Sattel zwischen Nord- und Mittelgipfel, Überschreitung des Mittelgipfels zum Hauptgipfel geht zwischendurch 202 m bergab
+HINWEIS        Route West-Südwest-Sporn (Carsolio): Plateau, Sporn und Westwand direkt zum Vorgipfel, ohne Umweg über den Sattel geht zwischendurch 300 m bergab
+HINWEIS        Route Nordwestwand (unbegangen): Versuch 2022 von Livingstone und Česen bis 7800 m geht zwischendurch 212 m bergab
+HINWEIS        Route Edge of Entropy: Westgrat im Alpinstil, Abstieg über die Route von 1975 und die Normalroute des Gasherbrum II geht zwischendurch 212 m bergab
+HINWEIS        Route Südwestgrat (Österreichische Normalroute): Eisbrüche, Eissporn, Lager 1 bis 3, Biwak unter der Gipfelpyramide, Ostgrat zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Nordwestwand: Südwestgrat bis Lager 3, Querung zum Sattel Gasherbrum II und III, Nordwestflanke zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Französischer Sporn: Mittelsporn der Südwand, obere Eisterrasse, Couloir, Ostgrat zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Südwestsporn (Carsolio): vom Fuß der Gipfelpyramide über Westgrat und Südwestwandkante direkt zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Westsporn (Lang): linker Rücken der Südwestwand, Linie unsicher geht zwischendurch 593 m bergab
+HINWEIS        Route Honeymoon: vollständige Südwestwand vom Bergschrund über das Couloir unter den Seracs zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Verbindung zwischen Sattel Gasherbrum II und III und Gipfel Gasherbrum II (Sattelroute) geht zwischendurch 593 m bergab
+HINWEIS        Route Ostseite von China über Ost-Nakpo-Gletscher und Nakpo-Sagan-Sattel zum Nordostgrat (Versuch 1999 bis rund 6780 m) geht zwischendurch 368 m bergab
+HINWEIS        Route Südostgrat über Gasherbrum Ost (P 7772) und Verbindungsgrat zum Gipfelkegel, dann Normalroute geht zwischendurch 593 m bergab
+HINWEIS        Route Nordostpfeiler von China: Felspfeiler, Eisaufschwung, Biwak 7000 m, Gipfel und Abstieg über die Normalroute nach Süden geht zwischendurch 1006 m bergab
+HINWEIS        Route Südwestwand (Berg, Bielecki): Normalroute bis 7300 m, nach links in die Wandmitte zum Westsporn, teilweise neue Route geht zwischendurch 593 m bergab
+HINWEIS        Route Erstbesteigungsroute 1975: Normalroute des Gasherbrum II bis 7350 m, Sattel, Couloir in der Südostwand zum Gipfel geht zwischendurch 593 m bergab
+HINWEIS        Route Nordostgrat (Erstbesteigungsroute): Eisbruch, Südgasherbrum-Gletscher, Nordostpass, Nordostgrat mit Schwarzem Turm, Nordgipfel und Verbindungsgrat zum Hauptgipfel geht zwischendurch 231 m bergab
+HINWEIS        Route Versuch 1980: Amerikaner an Südwand und Südgrat (Ostseite laut Wikipedia), bis rund 6900 m geht zwischendurch 174 m bergab
+HINWEIS        Route Erstbesteigung 1975: Kaberi-Gletscher, Eisbruch, Eiswand zum Sattel auf 22.000 Fuß und Westgrat zum Südwestgipfel geht zwischendurch 343 m bergab
+WIDERSPRUCHSFREI: ja

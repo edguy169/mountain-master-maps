@@ -33,6 +33,17 @@
   "version": 1
  },
  {
+  "nr": 3,
+  "ordner": "massiv_03_broad_peak",
+  "name": "Baltoro, Broad Peak und Gasherbrum",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 424081,
+  "routen": 84,
+  "mb": 70.1,
+  "version": 1
+ },
+ {
   "nr": 5,
   "ordner": "massiv_05_mont_blanc",
   "name": "Mont Blanc",
