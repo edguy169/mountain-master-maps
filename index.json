@@ -682,6 +682,17 @@
   "version": 1
  },
  {
+  "nr": 139,
+  "ordner": "massiv_139_castleton_tower",
+  "name": "Castleton Tower",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 317,
+  "routen": 13,
+  "mb": 0.7,
+  "version": 1
+ },
+ {
   "nr": 140,
   "ordner": "massiv_140_fisher_towers_the_titan",
   "name": "Fisher Towers, The Titan",

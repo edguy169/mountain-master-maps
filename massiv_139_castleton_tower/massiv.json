@@ -1,0 +1,216 @@
+{
+ "format": 1,
+ "nr": 139,
+ "name": "Castleton Tower",
+ "ordner": "massiv_139_castleton_tower",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32612,
+ "ursprung": [
+  641000.5,
+  4279799.5
+ ],
+ "groesse": [
+  1399.0,
+  1799.0
+ ],
+ "zmin": 1498.255126953125,
+ "zmax": 2028.38232421875,
+ "halbkugel": "N",
+ "hauptwind_grad": 254,
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 1400,
+  "ny": 1800
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1450.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 2.0,
+    "nx": 700,
+    "ny": 900
+   },
+   {
+    "stufe": 1,
+    "res": 1.0,
+    "nx": 1400,
+    "ny": 1800
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.848
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.72,
+  0.42,
+  0.29
+ ],
+ "stueck": {
+  "nr": "173.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.1,
+  "einheiten": 2,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01castleton"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01castleton",
+   "datei": 0,
+   "ort": [
+    1026.7,
+    446.9,
+    1966.4
+   ],
+   "felder_von": 247,
+   "felder": 70
+  }
+ ],
+ "waende": [
+  {
+   "name": "Castleton Tower",
+   "wand": "e01castleton",
+   "mitte": [
+    1026.7,
+    446.9,
+    1966.4
+   ],
+   "blick_grad": 320,
+   "breite": 145,
+   "hoehe": 124,
+   "s": [
+    0.0,
+    144.8
+   ]
+  }
+ ],
+ "felder": 317,
+ "felder_gelaende": 247,
+ "routen": 13,
+ "bau": {
+  "sekunden": 33,
+  "speicher_mb": 220,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 241,
+    "nf": 311,
+    "nw": 1,
+    "sekunden": 33,
+    "speicher_mb": 220
+   },
+   {
+    "nr": 2,
+    "n0": 6,
+    "nf": 6,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "USGS 3DEP, Laserscan 1 m (UT FEMA FS Flaming Gorge 2020), weit weg vom Fels Copernicus 30 m"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits des Felsens: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Zustieg: Castleton Tower Trail aus OpenStreetMap",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

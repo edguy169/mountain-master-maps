@@ -1,0 +1,30 @@
+[
+{
+"art": "gipfel",
+"name": "Castleton Tower",
+"x": 1030.0,
+"y": 439.0,
+"z": 2030,
+"feld": 306,
+"hoehe_echt": 2030,
+"hoehe_modell": 2029,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "scharte",
+"name": "Grat zwischen Castleton Tower und Rectory",
+"x": 1041.5,
+"y": 407.5,
+"z": 1907,
+"feld": 72,
+"hoehe_echt": 1907,
+"hoehe_modell": 1911,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.summitpost.org/view_object.php?object_id=151527",
+"herkunft": "geschätzt"
+}
+]
