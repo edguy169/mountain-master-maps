@@ -1540,6 +1540,17 @@
   "version": 1
  },
  {
+  "nr": 233,
+  "ordner": "massiv_233_jayawijaya_mountains_puncak_trikora",
+  "name": "Jayawijaya Mountains, Puncak Trikora",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 12509,
+  "routen": 5,
+  "mb": 4.2,
+  "version": 1
+ },
+ {
   "nr": 238,
   "ordner": "massiv_238_namcha_barwa_himal",
   "name": "Namcha Barwa Himal",
