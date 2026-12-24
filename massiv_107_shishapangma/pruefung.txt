@@ -1,0 +1,18 @@
+1. Felder 532117, Punkte im Gelände 32632956, Punkte in Wandnetzen 6520064
+   Stück 137.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Shishapangma             echt  8027 Modell  8027 
+2. Gipfel Yala Peak                echt  5500 Modell  5516 
+2. Gipfel Langtang Lirung          echt  7227 Modell  7239 
+2. Gipfel Dorje Lakpa              echt  6966 Modell  6966 
+3. Routen 24 (belegt 11, teilweise 3, geschätzt 10, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 8, davon fehlerhaft 0
+4. Bekannte Lagerplätze 35, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 344 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 501, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 69 %
+8. Weitab große Felder: 12167, im Mittel 21898 m² (alle anderen Felder im Gelände von oben: 407703, im Mittel 2994 m²)
+9. Rand des Stücks 137.1: Randlinie mit 2302 Punkten, geschlossen ja | Randfelder 3193, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 111 (mit Namen 36, nach der Höhe benannt 75) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 89.4 MB
+FERTIG: ja
