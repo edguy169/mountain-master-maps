@@ -1,0 +1,10 @@
+Widersprüche im Massiv 172, 31992 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     88  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1749 (x 9210, y 5360) 766 bis 777 m, 33 Grad, Felsgrat, Boden Moräne, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 10683 (x 10498, y 8745) 1982 bis 2048 m, 45 Grad, Firngrat, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 13599 (x 8180, y 9667) 622 bis 628 m, 35 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 21410 (x 14598, y 11177) 426 bis 465 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 31731 (x 15488, y 11555) 342 bis 374 m, 75 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route La Odisea de Magallanes (Nordgrat und Nordwand, 2010) geht zwischendurch 173 m bergab
+WIDERSPRUCHSFREI: ja

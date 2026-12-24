@@ -1,0 +1,1086 @@
+{
+ "format": 1,
+ "nr": 172,
+ "name": "Cordillera Darwin, Monte Sarmiento",
+ "ordner": "massiv_172_cordillera_darwin_monte_sarmiento",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32719,
+ "ursprung": [
+  370002.5,
+  3973997.5
+ ],
+ "groesse": [
+  23215.0,
+  17505.0
+ ],
+ "zmin": 0.0,
+ "zmax": 2207.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 269,
+ "baumgrenze": 500,
+ "schneegrenze": 750,
+ "raster": {
+  "res": 5.0,
+  "nx": 4644,
+  "ny": 3502
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": -10.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 581,
+    "ny": 438
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 1161,
+    "ny": 876
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 2322,
+    "ny": 1751
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 4644,
+    "ny": 3502
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.52,
+    "mittel": 0.24,
+    "grob": 0.24
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 20,
+     "ohne_eigene_hoehe": 0.444
+    },
+    {
+     "stufe": 3,
+     "kacheln": 62,
+     "ohne_eigene_hoehe": 0.612
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.238,
+  0.254,
+  0.26
+ ],
+ "stueck": {
+  "nr": "211.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 171.7,
+  "einheiten": 3,
+  "nebengipfel": 10
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016",
+  "e01a017",
+  "e01a018",
+  "e01a019",
+  "e01a020",
+  "e01a021",
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003",
+  "e02a004",
+  "e02a005",
+  "e02a006",
+  "e03a000"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw",
+  "waende/ansichten_02.mmw"
+ ],
+ "ansichten_von": [
+  0,
+  7
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    11440.6,
+    9457.6,
+    1554.5
+   ],
+   "felder_von": 30513,
+   "felder": 192
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    15652.3,
+    10534.5,
+    269.3
+   ],
+   "felder_von": 30705,
+   "felder": 131
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    16494.4,
+    10542.3,
+    194.1
+   ],
+   "felder_von": 30836,
+   "felder": 158
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    15000.2,
+    10566.2,
+    290.2
+   ],
+   "felder_von": 30994,
+   "felder": 94
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    12940.4,
+    9323.5,
+    994.4
+   ],
+   "felder_von": 31088,
+   "felder": 84
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    12772.4,
+    9263.4,
+    1258.5
+   ],
+   "felder_von": 31172,
+   "felder": 56
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    12692.1,
+    10579.1,
+    577.3
+   ],
+   "felder_von": 31228,
+   "felder": 54
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    11239.0,
+    8955.0,
+    1994.9
+   ],
+   "felder_von": 31282,
+   "felder": 31
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    11302.7,
+    11501.7,
+    246.1
+   ],
+   "felder_von": 31313,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    14997.3,
+    7645.9,
+    1066.7
+   ],
+   "felder_von": 31339,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    16683.5,
+    8026.0,
+    878.7
+   ],
+   "felder_von": 31362,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    10355.9,
+    7222.7,
+    1282.8
+   ],
+   "felder_von": 31382,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    17940.7,
+    6284.2,
+    245.1
+   ],
+   "felder_von": 31409,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    10835.9,
+    8735.8,
+    1842.4
+   ],
+   "felder_von": 31429,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    12560.5,
+    9160.4,
+    1328.9
+   ],
+   "felder_von": 31443,
+   "felder": 13
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    11309.6,
+    9932.6,
+    1200.9
+   ],
+   "felder_von": 31456,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    10249.4,
+    8191.5,
+    1725.2
+   ],
+   "felder_von": 31467,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a017",
+   "datei": 0,
+   "ort": [
+    16131.1,
+    10242.4,
+    401.5
+   ],
+   "felder_von": 31482,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a018",
+   "datei": 0,
+   "ort": [
+    11490.0,
+    8511.0,
+    1568.0
+   ],
+   "felder_von": 31494,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a019",
+   "datei": 0,
+   "ort": [
+    10207.8,
+    6551.6,
+    997.7
+   ],
+   "felder_von": 31504,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a020",
+   "datei": 0,
+   "ort": [
+    11696.3,
+    9277.9,
+    1556.8
+   ],
+   "felder_von": 31515,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a021",
+   "datei": 0,
+   "ort": [
+    7228.4,
+    8711.3,
+    157.5
+   ],
+   "felder_von": 31524,
+   "felder": 7
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    16422.5,
+    11385.0,
+    411.1
+   ],
+   "felder_von": 31531,
+   "felder": 154
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    15465.6,
+    11578.8,
+    409.1
+   ],
+   "felder_von": 31685,
+   "felder": 144
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    12111.8,
+    12069.9,
+    445.6
+   ],
+   "felder_von": 31829,
+   "felder": 53
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 1,
+   "ort": [
+    15923.1,
+    11415.1,
+    373.2
+   ],
+   "felder_von": 31882,
+   "felder": 37
+  },
+  {
+   "kurz": "e02a004",
+   "datei": 1,
+   "ort": [
+    14934.6,
+    11795.0,
+    525.6
+   ],
+   "felder_von": 31919,
+   "felder": 26
+  },
+  {
+   "kurz": "e02a005",
+   "datei": 1,
+   "ort": [
+    19575.1,
+    12803.0,
+    448.6
+   ],
+   "felder_von": 31945,
+   "felder": 22
+  },
+  {
+   "kurz": "e02a006",
+   "datei": 1,
+   "ort": [
+    19830.1,
+    11353.0,
+    438.3
+   ],
+   "felder_von": 31967,
+   "felder": 12
+  },
+  {
+   "kurz": "e03a000",
+   "datei": 2,
+   "ort": [
+    7173.0,
+    8719.0,
+    160.6
+   ],
+   "felder_von": 31979,
+   "felder": 13
+  }
+ ],
+ "waende": [
+  {
+   "name": "Monte Sarmiento, Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    11440.6,
+    9457.6,
+    1554.5
+   ],
+   "blick_grad": 0,
+   "breite": 532,
+   "hoehe": 496,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Südostwand",
+   "wand": "e01a001",
+   "mitte": [
+    15652.3,
+    10534.5,
+    269.3
+   ],
+   "blick_grad": 0,
+   "breite": 596,
+   "hoehe": 476,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Südwand",
+   "wand": "e01a002",
+   "mitte": [
+    16494.4,
+    10542.3,
+    194.1
+   ],
+   "blick_grad": 0,
+   "breite": 672,
+   "hoehe": 312,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Südwand 2",
+   "wand": "e01a003",
+   "mitte": [
+    15000.2,
+    10566.2,
+    290.2
+   ],
+   "blick_grad": 0,
+   "breite": 464,
+   "hoehe": 404,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Monte Sarmiento, Ostwand",
+   "wand": "e01a004",
+   "mitte": [
+    12940.4,
+    9323.5,
+    994.4
+   ],
+   "blick_grad": 0,
+   "breite": 380,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Monte Sarmiento, Nordostwand",
+   "wand": "e01a005",
+   "mitte": [
+    12772.4,
+    9263.4,
+    1258.5
+   ],
+   "blick_grad": 0,
+   "breite": 268,
+   "hoehe": 248,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  },
+  {
+   "name": "Monte Sarmiento, Südostwand 2",
+   "wand": "e01a006",
+   "mitte": [
+    12692.1,
+    10579.1,
+    577.3
+   ],
+   "blick_grad": 0,
+   "breite": 352,
+   "hoehe": 232,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 6
+  },
+  {
+   "name": "Nordwand 3",
+   "wand": "e02a000",
+   "mitte": [
+    16422.5,
+    11385.0,
+    411.1
+   ],
+   "blick_grad": 0,
+   "breite": 548,
+   "hoehe": 488,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 7
+  },
+  {
+   "name": "Nordwestwand 2",
+   "wand": "e02a001",
+   "mitte": [
+    15465.6,
+    11578.8,
+    409.1
+   ],
+   "blick_grad": 0,
+   "breite": 536,
+   "hoehe": 368,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 8
+  },
+  {
+   "name": "Nordwestwand 3",
+   "wand": "e02a002",
+   "mitte": [
+    12111.8,
+    12069.9,
+    445.6
+   ],
+   "blick_grad": 0,
+   "breite": 256,
+   "hoehe": 252,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 9
+  }
+ ],
+ "felder": 31992,
+ "felder_gelaende": 30513,
+ "routen": 11,
+ "bau": {
+  "sekunden": 265,
+  "speicher_mb": 1463,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 19501,
+    "nf": 20519,
+    "nw": 22,
+    "sekunden": 173,
+    "speicher_mb": 1463
+   },
+   {
+    "nr": 2,
+    "n0": 8468,
+    "nf": 8916,
+    "nw": 7,
+    "sekunden": 57,
+    "speicher_mb": 585
+   },
+   {
+    "nr": 3,
+    "n0": 2544,
+    "nf": 2557,
+    "nw": 1,
+    "sekunden": 23,
+    "speicher_mb": 351
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

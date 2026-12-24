@@ -1001,6 +1001,17 @@
   "version": 1
  },
  {
+  "nr": 172,
+  "ordner": "massiv_172_cordillera_darwin_monte_sarmiento",
+  "name": "Cordillera Darwin, Monte Sarmiento",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 31992,
+  "routen": 11,
+  "mb": 8.6,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
