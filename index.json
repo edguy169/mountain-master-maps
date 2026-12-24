@@ -209,6 +209,17 @@
   "version": 1
  },
  {
+  "nr": 18,
+  "ordner": "massiv_18_kaisergebirge",
+  "name": "Kaisergebirge",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 84419,
+  "routen": 92,
+  "mb": 22.1,
+  "version": 1
+ },
+ {
   "nr": 20,
   "ordner": "massiv_20_allgaeuer_und_lechtaler_alpen",
   "name": "Allgäuer und Lechtaler Alpen",
