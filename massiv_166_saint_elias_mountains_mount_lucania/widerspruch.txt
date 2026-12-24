@@ -1,0 +1,21 @@
+Widersprüche im Massiv 166, 176757 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 44859 (x 25370, y 36690) 2949 bis 2960 m, 37 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 110433 (x 27762, y 25627) 2215 bis 2251 m, 51 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 149675 (x 6780, y 9180) 3989 bis 4005 m, 51 Grad, Firngrat, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+HINWEIS     82  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 7439 (x 12346, y 31373) 3043 bis 3065 m, 41 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 41834 (x 5344, y 36257) 2169 bis 2240 m, 60 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 76470 (x 11237, y 15582) 3376 bis 3454 m, 60 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 137657 (x 4120, y 4325) 2092 bis 2102 m, 28 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 175747 (x 6848, y 10307) 3622 bis 3650 m, 75 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Weg der Erstbesteiger über Walsh-Gletscher und Steele-Sattel geht zwischendurch 270 m bergab
+HINWEIS        Route Westgrat vom Chitina-Gletscher geht zwischendurch 177 m bergab
+HINWEIS        Route Übergang vom Steele: Südostgrat, Südflanke, Sattel, Nordwand geht zwischendurch 806 m bergab
+HINWEIS        Route Südwestgrat vom Steele-Lucania-Sattel geht zwischendurch 694 m bergab
+HINWEIS        Route Ostsüdostgrat vom Mount Walsh her geht zwischendurch 404 m bergab
+HINWEIS        Route Ostgrat (Weg der Erstbesteiger) geht zwischendurch 159 m bergab
+HINWEIS        Route Nordgrat vom Mount Macaulay her geht zwischendurch 696 m bergab
+HINWEIS        Route Nordwestgrat über den Nordgipfel geht zwischendurch 176 m bergab
+WIDERSPRUCHSFREI: ja

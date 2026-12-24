@@ -1112,6 +1112,17 @@
  },
  {
   "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_lucania",
+  "name": "Saint Elias Mountains, Mount Lucania",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 176757,
+  "routen": 25,
+  "mb": 23.9,
+  "version": 1
+ },
+ {
+  "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_saint_elias",
   "name": "Saint Elias Mountains, Mount Saint Elias",
   "art": "Massiv",
