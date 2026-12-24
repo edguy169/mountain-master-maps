@@ -1056,6 +1056,17 @@
   "version": 1
  },
  {
+  "nr": 116,
+  "ordner": "massiv_116_apennin",
+  "name": "Apennin",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 20226,
+  "routen": 8,
+  "mb": 6.9,
+  "version": 1
+ },
+ {
   "nr": 119,
   "ordner": "massiv_119_sierra_nevada",
   "name": "Sierra Nevada",

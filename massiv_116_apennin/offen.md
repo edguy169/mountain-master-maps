@@ -1,0 +1,36 @@
+# Offen und geschätzt: Stück 150.1, Apennin
+
+Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 35 eingebauten Fehlern gefunden
+
+| Was | Wert |
+|---|---|
+| Fläche | 68,6 km² |
+| Felder | 20.226, davon 18.712 im Gelände |
+| Routen | 6 mit eigener Linie, dazu 2 Verweise |
+| Nebengipfel | 6 |
+| Datenmenge | 7,1 MB |
+
+## Routen je Berg
+
+| Berg | Routen |
+|---|---|
+| Corno Grande | 6 |
+
+## Gefahren, Anteil der Felder mit Stufe 0 / 1 / 2 / 3
+
+| | |
+|---|---|
+| Lawinen | 84,0 % / 12,3 % / 2,9 % / 0,8 % |
+| Steinschlag | 74,8 % / 12,9 % / 7,8 % / 4,5 % |
+| Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
+| Spalten auf Gletscher | 74,1 % / 0,0 % / 25,9 % / 0,0 % |
+
+## Geschätzt oder vereinfacht
+
+- **Höhen.** HR-DTM-5m, CNR IRPI (5 m) 100 %.
+- **Gipfel gerückt.** Corno Grande (auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste).
+- **Wegpunkte.** 0 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
+- Annahme. Die Grenze rechnet das Programm als Ring um den Corno Grande, 69 km² statt 113 km² in der Liste. Corno Piccolo, Campo Imperatore und Prati di Tivo liegen darin. Im Süden und Osten läuft die Grenze stellenweise über Rücken statt durch ein Tal (höchster Punkt 2261 m).
+- Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 139 m verschoben), die Lagen bleiben geschätzt. Der Gipfel ist 15 m auf die höchste Stelle gerückt.
+- Annahme. Das Rifugio Franchetti liegt 203 m neben der Landkarte, das bleibt so (kein Fehler laut Prüfung).
+- Annahme. Gestein Dolomit, brüchig (Stufe 2) nach der Recherche. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt.
