@@ -485,6 +485,17 @@
  },
  {
   "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_fairweather",
+  "name": "Saint Elias Mountains, Mount Fairweather",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 78385,
+  "routen": 16,
+  "mb": 21.9,
+  "version": 1
+ },
+ {
+  "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_saint_elias",
   "name": "Saint Elias Mountains, Mount Saint Elias",
   "art": "Massiv",
