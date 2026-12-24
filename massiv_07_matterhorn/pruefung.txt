@@ -1,0 +1,58 @@
+1. Felder 726132, Punkte im Gelände 130531824, Punkte in Wandnetzen 6316848
+   Stück 3.4 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Dufourspitze (Monte Rosa) echt  4634 Modell  4632 
+2. Gipfel Nordend (Monte Rosa)     echt  4608 Modell  4606 
+2. Gipfel Zumsteinspitze (Monte Rosa) echt  4563 Modell  4563 
+2. Gipfel Signalkuppe / Punta Gnifetti echt  4554 Modell  4556 
+2. Gipfel Parrotspitze             echt  4434 Modell  4430 
+2. Gipfel Ludwigshöhe              echt  4341 Modell  4336 
+2. Gipfel Schwarzhorn (Corno Nero) echt  4321 Modell  4313 
+2. Gipfel Vincent Pyramid          echt  4215 Modell  4208 
+2. Gipfel Punta Giordani           echt  4046 Modell  4041 
+2. Gipfel Dom                      echt  4546 Modell  4543 
+2. Gipfel Täschhorn                echt  4491 Modell  4490 
+2. Gipfel Nadelhorn                echt  4327 Modell  4323 
+2. Gipfel Lenzspitze               echt  4294 Modell  4291 
+2. Gipfel Stecknadelhorn           echt  4240 Modell  4238 
+2. Gipfel Hohberghorn              echt  4218 Modell  4216 
+2. Gipfel Dürrenhorn / Dirruhorn   echt  4035 Modell  4032 
+2. Gipfel Breithorn                echt  4160 Modell  4157 
+2. Gipfel Breithorn Mittelgipfel   echt  4154 Modell  4152 
+2. Gipfel Östliches Breithorn      echt  4139 Modell  4136 
+2. Gipfel Breithorn, Gendarm       echt  4106 Modell  4105 
+2. Gipfel Breithorn, Roccia Nera   echt  4075 Modell  4067 
+2. Gipfel Grand Cornier            echt  3962 Modell  3960 
+2. Gipfel La Ruinette              echt  3875 Modell  3874 
+2. Gipfel Mont Blanc de Cheilon    echt  3870 Modell  3868 
+2. Gipfel Pigne d'Arolla           echt  3787 Modell  3779 
+2. Gipfel L'Évêque                 echt  3716 Modell  3715 
+2. Gipfel Mont Collon              echt  3637 Modell  3635 
+2. Gipfel Dent d'Hérens            echt  4173 Modell  4172 
+2. Gipfel Dent Blanche             echt  4357 Modell  4355 
+2. Gipfel Aiguille de la Tsa       echt  3668 Modell  3665 
+2. Gipfel Strahlhorn               echt  4190 Modell  4188 
+2. Gipfel Matterhorn               echt  4478 Modell  4476 
+2. Gipfel Ober Gabelhorn           echt  4063 Modell  4061 
+2. Gipfel Liskamm                  echt  4532 Modell  4530 
+2. Gipfel Liskamm Westgipfel       echt  4479 Modell  4476 
+2. Gipfel Castor                   echt  4225 Modell  4221 
+2. Gipfel Pollux                   echt  4092 Modell  4086 
+2. Gipfel Zinalrothorn             echt  4221 Modell  4220 
+2. Gipfel Besso                    echt  3667 Modell  3665 
+2. Gipfel Alphubel                 echt  4206 Modell  4202 
+2. Gipfel Allalinhorn              echt  4027 Modell  4026 
+2. Gipfel Weisshorn                echt  4505 Modell  4503 
+2. Gipfel Bishorn                  echt  4151 Modell  4149 
+2. Gipfel Rimpfischhorn            echt  4199 Modell  4197 
+3. Routen 170 (belegt 28, teilweise 85, geschätzt 57, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 81, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 190 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 498, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 70 %
+8. Weitab große Felder: 5288, im Mittel 17169 m² (alle anderen Felder im Gelände von oben: 608699, im Mittel 2978 m²)
+9. Rand des Stücks 3.4: Randlinie mit 2134 Punkten, geschlossen ja | Randfelder 4248, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 3.1 (gebaut, 513 Felder), 3.5 (gebaut, 587 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 304 (mit Namen 293, nach der Höhe benannt 11) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 182.9 MB
+FERTIG: ja
