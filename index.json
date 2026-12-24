@@ -1034,6 +1034,17 @@
   "version": 1
  },
  {
+  "nr": 142,
+  "ordner": "massiv_142_adersbach_und_teplitz",
+  "name": "Adersbach und Teplitz",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 748,
+  "routen": 12,
+  "mb": 1.3,
+  "version": 1
+ },
+ {
   "nr": 143,
   "ordner": "massiv_143_arapiles_und_grampians_taipan_wall",
   "name": "Arapiles und Grampians, Taipan Wall",
