@@ -1,0 +1,72 @@
+[
+{
+"art": "gipfel",
+"name": "Heiliger Geist",
+"x": 846.0,
+"y": 945.0,
+"z": 590,
+"feld": 67,
+"hoehe_echt": 590,
+"hoehe_modell": 588,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Pixari",
+"x": 454.0,
+"y": 1685.0,
+"z": 510,
+"feld": 354,
+"hoehe_echt": 510,
+"hoehe_modell": 511,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Alyssos",
+"x": 1126.0,
+"y": 1651.0,
+"z": 515,
+"feld": 521,
+"hoehe_echt": 515,
+"hoehe_modell": 511,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Kelch",
+"x": 345.0,
+"y": 294.0,
+"z": 512,
+"feld": 1148,
+"hoehe_echt": 512,
+"hoehe_modell": 512,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Spindel (Adrachti)",
+"x": 778.0,
+"y": 1666.0,
+"z": 468,
+"feld": 1156,
+"hoehe_echt": 468,
+"hoehe_modell": 468,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+}
+]

@@ -1199,6 +1199,17 @@
   "version": 1
  },
  {
+  "nr": 134,
+  "ordner": "massiv_134_meteora",
+  "name": "Meteora",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 1157,
+  "routen": 13,
+  "mb": 1.1,
+  "version": 1
+ },
+ {
   "nr": 136,
   "ordner": "massiv_136_mount_piddington",
   "name": "Mount Piddington",

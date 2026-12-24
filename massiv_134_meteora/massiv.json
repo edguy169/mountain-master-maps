@@ -1,0 +1,443 @@
+{
+ "format": 1,
+ "nr": 134,
+ "name": "Meteora",
+ "ordner": "massiv_134_meteora",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32634,
+ "ursprung": [
+  552900.5,
+  4397799.5
+ ],
+ "groesse": [
+  1599.0,
+  2399.0
+ ],
+ "zmin": 266.2203674316406,
+ "zmax": 590.2102661132812,
+ "halbkugel": "N",
+ "hauptwind_grad": 79,
+ "baumgrenze": 2000,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 1600,
+  "ny": 2400
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 220.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 4.0,
+    "nx": 400,
+    "ny": 600
+   },
+   {
+    "stufe": 1,
+    "res": 2.0,
+    "nx": 800,
+    "ny": 1200
+   },
+   {
+    "stufe": 2,
+    "res": 1.0,
+    "nx": 1600,
+    "ny": 2400
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 5,
+     "ohne_eigene_hoehe": 0.766
+    },
+    {
+     "stufe": 2,
+     "kacheln": 13,
+     "ohne_eigene_hoehe": 0.64
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.6,
+  0.55,
+  0.48
+ ],
+ "stueck": {
+  "nr": "168.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.5,
+  "einheiten": 9,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01heiliger_geist",
+  "e02pixari",
+  "e03alyssos",
+  "e04kelch",
+  "e05spindel"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw",
+  "waende/netze_05.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01heiliger_geist",
+   "datei": 0,
+   "ort": [
+    736.1,
+    1004.3,
+    468.4
+   ],
+   "felder_von": 768,
+   "felder": 213
+  },
+  {
+   "kurz": "e02pixari",
+   "datei": 1,
+   "ort": [
+    439.2,
+    1657.0,
+    428.4
+   ],
+   "felder_von": 981,
+   "felder": 68
+  },
+  {
+   "kurz": "e03alyssos",
+   "datei": 2,
+   "ort": [
+    1161.9,
+    1662.3,
+    424.9
+   ],
+   "felder_von": 1049,
+   "felder": 52
+  },
+  {
+   "kurz": "e04kelch",
+   "datei": 3,
+   "ort": [
+    344.1,
+    293.9,
+    454.5
+   ],
+   "felder_von": 1101,
+   "felder": 48
+  },
+  {
+   "kurz": "e05spindel",
+   "datei": 4,
+   "ort": [
+    778.8,
+    1665.2,
+    447.4
+   ],
+   "felder_von": 1149,
+   "felder": 8
+  }
+ ],
+ "waende": [
+  {
+   "name": "Heiliger Geist",
+   "wand": "e01heiliger_geist",
+   "mitte": [
+    736.1,
+    1004.3,
+    468.4
+   ],
+   "blick_grad": 237,
+   "breite": 924,
+   "hoehe": 254,
+   "s": [
+    0.0,
+    924.3
+   ]
+  },
+  {
+   "name": "Pixari",
+   "wand": "e02pixari",
+   "mitte": [
+    439.2,
+    1657.0,
+    428.4
+   ],
+   "blick_grad": 162,
+   "breite": 362,
+   "hoehe": 178,
+   "s": [
+    0.0,
+    362.0
+   ]
+  },
+  {
+   "name": "Alyssos",
+   "wand": "e03alyssos",
+   "mitte": [
+    1161.9,
+    1662.3,
+    424.9
+   ],
+   "blick_grad": 269,
+   "breite": 242,
+   "hoehe": 186,
+   "s": [
+    0.0,
+    242.0
+   ]
+  },
+  {
+   "name": "Kelch",
+   "wand": "e04kelch",
+   "mitte": [
+    344.2,
+    293.8,
+    454.5
+   ],
+   "blick_grad": 127,
+   "breite": 151,
+   "hoehe": 130,
+   "s": [
+    0.0,
+    150.6
+   ]
+  },
+  {
+   "name": "Spindel (Adrachti)",
+   "wand": "e05spindel",
+   "mitte": [
+    778.9,
+    1665.2,
+    447.4
+   ],
+   "blick_grad": 33,
+   "breite": 47,
+   "hoehe": 41,
+   "s": [
+    0.0,
+    47.2
+   ]
+  }
+ ],
+ "felder": 1157,
+ "felder_gelaende": 768,
+ "routen": 13,
+ "bau": {
+  "sekunden": 42,
+  "speicher_mb": 240,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 245,
+    "nf": 458,
+    "nw": 1,
+    "sekunden": 14,
+    "speicher_mb": 240
+   },
+   {
+    "nr": 2,
+    "n0": 191,
+    "nf": 259,
+    "nw": 1,
+    "sekunden": 10,
+    "speicher_mb": 217
+   },
+   {
+    "nr": 3,
+    "n0": 199,
+    "nf": 251,
+    "nw": 1,
+    "sekunden": 11,
+    "speicher_mb": 209
+   },
+   {
+    "nr": 4,
+    "n0": 73,
+    "nf": 121,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 176
+   },
+   {
+    "nr": 5,
+    "n0": 39,
+    "nf": 47,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 225
+   },
+   {
+    "nr": 6,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 7,
+    "n0": 1,
+    "nf": 1,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 8,
+    "n0": 6,
+    "nf": 6,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus DEM GLO-30 (30 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
