@@ -1,0 +1,101 @@
+Widersprüche im Massiv 5, 552135 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    271  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 157 (x 19935, y 17285) 1479 bis 1487 m, 48 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 124959 (x 30604, y 11323) 2903 bis 2919 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 240766 (x 39648, y 13893) 1638 bis 1651 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 341797 (x 30077, y 21677) 2981 bis 3007 m, 60 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 545785 (x 32161, y 14957) 3086 bis 3122 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    730  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1730 (x 20252, y 18684) 1809 bis 1864 m, 35 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 93864 (x 22820, y 6907) 1691 bis 1716 m, 59 Grad, Platte, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 383280 (x 26436, y 26476) 3313 bis 3366 m, 43 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 484467 (x 16267, y 29460) 4474 bis 4518 m, 76 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 548879 (x 27135, y 15609) 3238 bis 3274 m, 74 Grad, Randkluft, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Überschreitung vom Col du Diable bis Corne du Diable (Arête du Diable) geht zwischendurch 151 m bergab
+HINWEIS        Route Überschreitung vom Col du Diable bis Pointe Carmen (Arête du Diable) geht zwischendurch 151 m bergab
+HINWEIS        Route Überschreitung vom Col du Diable bis Pointe Chaubert (Arête du Diable) geht zwischendurch 151 m bergab
+HINWEIS        Route Überschreitung vom Col du Diable bis Pointe Médiane (Arête du Diable) geht zwischendurch 151 m bergab
+HINWEIS        Route Überschreitung der Aiguilles du Diable bis zur Isolée geht zwischendurch 151 m bergab
+HINWEIS        Route Peuterey-Integral, Fortsetzung vom Gipfel der Aiguille Noire zum Gipfel der Aiguille Blanche geht zwischendurch 341 m bergab
+HINWEIS        Route Nordwestwand von der Tête-Rousse-Hütte geht zwischendurch 154 m bergab
+HINWEIS        Route Westwand, Magnone-Route (Petit Dru) geht zwischendurch 316 m bergab
+HINWEIS        Route Südwestpfeiler, Bonatti-Route (Petit Dru) geht zwischendurch 316 m bergab
+HINWEIS        Route American Direct (Westwand, Petit Dru) geht zwischendurch 316 m bergab
+HINWEIS        Route American Direttissima (Westwand, Petit Dru) geht zwischendurch 316 m bergab
+HINWEIS        Route Westwand, Destivelle-Route (Petit Dru) geht zwischendurch 316 m bergab
+HINWEIS        Route Versuch 1962 an der Westwand (Direkte, Beginn der American Direct) geht zwischendurch 316 m bergab
+HINWEIS        Route Midi-Plan-Überschreitung (Gipfel Aiguille du Midi zur Aiguille du Plan) geht zwischendurch 418 m bergab
+HINWEIS        Route Südwand, Rébuffat-Baquet geht zwischendurch 263 m bergab
+HINWEIS        Route Südwand, Contamine geht zwischendurch 263 m bergab
+HINWEIS        Route Midi-Plan-Überschreitung (von der Bergstation Aiguille du Midi zum Gipfel) geht zwischendurch 418 m bergab
+HINWEIS        Route Ryan-Lochmatter, Ostgrat (von der Refuge de l’Envers des Aiguilles) geht zwischendurch 165 m bergab
+HINWEIS        Route Rochefort-Grat und Westgrat bis zur Pointe Walker (Überschreitung) geht zwischendurch 196 m bergab
+HINWEIS        Route Voie des Suisses (Südwand, Swiss Route) geht zwischendurch 167 m bergab
+HINWEIS        Route Bonatti-Ghigo (Ostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Versuch 1950 an der Ostwand (Bonatti, Barzaghi) geht zwischendurch 167 m bergab
+HINWEIS        Route O Sole Mio (Südsüdwestpfeiler) geht zwischendurch 167 m bergab
+HINWEIS        Route Voyage selon Gulliver (Südwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Elixir d’Astaroth (Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Directe des Capucins (Ostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Triple Directe (nur Name) geht zwischendurch 167 m bergab
+HINWEIS        Route Sourire de l’été (Südwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Via Lecco (Ragni-Route, Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Voie Petit (Ostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Tabou (nur Name, Chandelle du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Week-End in Transylvania (nur Name, Trident du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Bonne Éthique (nur Name, Trident du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Écho des Alpages (Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route L’Or du Temps (Südwand, Start an der Bonatti-Route) geht zwischendurch 167 m bergab
+HINWEIS        Route Po-Eticomania (Ostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Alta Tension (nur Name) geht zwischendurch 167 m bergab
+HINWEIS        Route Eau et Gaz à tous les étages (Ostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Fragrant Délire (Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route De fil en aiguille (Südwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Peuterey-Integral (Südgrat Aiguille Noire, Dames Anglaises, Aiguille Blanche, Eccles-Couloir) geht zwischendurch 375 m bergab
+HINWEIS        Route Trois Monts (drei Mont Blanc, Tacul, Maudit, Mont Blanc) geht zwischendurch 199 m bergab
+HINWEIS        Route Brenva-Sporn (Eperon de la Brenva) geht zwischendurch 189 m bergab
+HINWEIS        Route Sentinelle Rouge (Brenva-Wand) geht zwischendurch 189 m bergab
+HINWEIS        Route Route Major (Brenva-Wand) geht zwischendurch 189 m bergab
+HINWEIS        Route Peuterey-Integral (Aiguille Noire, Aiguille Blanche, Peuterey-Grat) geht zwischendurch 341 m bergab
+HINWEIS        Route Brouillard-Grat (Arête du Brouillard) geht zwischendurch 160 m bergab
+HINWEIS        Route Grand Pilier d Angle, Bonatti-Gobbi (Nordostwand und Sporn) geht zwischendurch 317 m bergab
+HINWEIS        Route Brenva-Wand, La Poire geht zwischendurch 218 m bergab
+HINWEIS        Route Brenva-Wand, Mummery-Rippe (Costola Mummery) geht zwischendurch 211 m bergab
+HINWEIS        Route Kuffner-Grat (Südostgrat, Frontier Ridge) vom Col de la Fourche über die Pointe de l'Androsace und die Nordostschulter geht zwischendurch 167 m bergab
+HINWEIS        Route Südgrat von der Corridor-Route: von den Grands Mulets über Grand Plateau und Corridor zum Col de la Brenva und zum Gipfel (Erstbesteigung 1878) geht zwischendurch 168 m bergab
+HINWEIS        Route Brouillard-Grat ab dem Col Emile Rey, bis zum Gipfel (1911) geht zwischendurch 157 m bergab
+HINWEIS        Route Normalweg über Col d'Entrèves und Col Freshfield zum Südostgrat geht zwischendurch 151 m bergab
+HINWEIS        Route Überschreitung Valsorey, Grafeneire, Tsessette von der Cabane de Valsorey geht zwischendurch 260 m bergab
+HINWEIS        Route Überschreitung West nach Ost, Valsorey, Hauptgipfel und Tsessette geht zwischendurch 230 m bergab
+HINWEIS        Route Normalweg vom Refuge du Couvercle über den Talèfre-Gletscher und den Col de Triolet geht zwischendurch 178 m bergab
+HINWEIS        Route Nordwand, Croz-Sporn (Peters und Meier) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Walker-Sporn (Cassin-Route) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Le Linceul (rechter Einstieg) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Colton-MacIntyre geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand der Pointe Croz, Bonatti-Vaucher geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Petit MacIntyre (links des Linceul) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Directissime de la Pointe Walker geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Japanerrinne (Zentralrinne) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Gousseault-Desmaison geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Directe de l'Amitié geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Rolling Stones geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, No Siesta geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Extreme Dream (Variante des MacIntyre-Starts) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Manitua (Schild links des Croz-Sporns) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Hugues d'en Haut geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Directe à la Pointe Walker (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Monomania (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Alexis (rechte Rinne des oberen Eisfelds) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Eldorado (Babanov) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Slowenenroute (Croz-Sporn, untere Rinne) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, A Leï geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Combinaison Polonaise (nach der Polnischen Route) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Yugoslavenroute (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand der Pointe Hélène, La Belle Hélène geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Heidi (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Directe à la Pointe Marguerite geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand der Pointe Marguerite, Couzy-Desmaison geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Basique (Pointe Whymper) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwestgrat vom Col du Chardonnet (Whymper-Route) geht zwischendurch 213 m bergab
+WIDERSPRUCHSFREI: ja

@@ -11,6 +11,17 @@
   "version": 1
  },
  {
+  "nr": 5,
+  "ordner": "massiv_05_mont_blanc",
+  "name": "Mont Blanc",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 552135,
+  "routen": 469,
+  "mb": 146.1,
+  "version": 1
+ },
+ {
   "nr": 6,
   "ordner": "massiv_06_eiger_moench_jungfrau",
   "name": "Eiger, Mönch und Jungfrau",
