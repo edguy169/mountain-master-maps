@@ -1,0 +1,28 @@
+Widersprüche im Massiv 88, 454466 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     28  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1794 (x 24090, y 30082) 5057 bis 5112 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 156977 (x 6580, y 26202) 2846 bis 2872 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 220031 (x 11032, y 16537) 4547 bis 4617 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 285161 (x 12070, y 6346) 4657 bis 4701 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 436636 (x 25484, y 17526) 4720 bis 4753 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    167  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4178 (x 24181, y 31449) 5803 bis 5854 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 276253 (x 11180, y 5150) 3966 bis 3980 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 413758 (x 28498, y 28542) 5821 bis 5878 m, 43 Grad, Leichter Fels, Boden Firn, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 416165 (x 29345, y 29205) 5687 bis 5731 m, 63 Grad, Rinne, Boden Fels, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 453433 (x 29158, y 29123) 5886 bis 5922 m, 65 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 6, Eis 6, Griffe 3, Haken 1, Lager 0
+HINWEIS        Route Nordwestwand, nordamerikanische Route 1954 geht zwischendurch 159 m bergab
+HINWEIS        Route Westnordwestwand, Schweizer Route geht zwischendurch 159 m bergab
+HINWEIS        Route Westnordwestwand, mexikanische Route geht zwischendurch 159 m bergab
+HINWEIS        Route Nordwestwand, amerikanisch britische Route geht zwischendurch 159 m bergab
+HINWEIS        Route Westnordwestwand, direkte Variante (Heald) geht zwischendurch 159 m bergab
+HINWEIS        Route Nordwand, nordamerikanische Route 1971 geht zwischendurch 159 m bergab
+HINWEIS        Route Nordwand, große Verschneidung (Slowenen) geht zwischendurch 159 m bergab
+HINWEIS        Route Nordwestwand am Rand der Nordwand (Solo) geht zwischendurch 159 m bergab
+HINWEIS        Route Südwestgrat geht zwischendurch 188 m bergab
+HINWEIS        Route Nordnordostwand, Turbera geht zwischendurch 528 m bergab
+HINWEIS        Route Südwand links (Slowenen) geht zwischendurch 504 m bergab
+HINWEIS        Route Zentralpfeiler der Südwand (Bullock und Powell) geht zwischendurch 504 m bergab
+HINWEIS        Route Dream House (Südsporn und Südostgrat) geht zwischendurch 504 m bergab
+WIDERSPRUCHSFREI: ja

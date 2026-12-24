@@ -385,6 +385,17 @@
   "version": 1
  },
  {
+  "nr": 88,
+  "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
+  "name": "Cordillera Blanca, Huascarán Sur",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 454466,
+  "routen": 162,
+  "mb": 48.6,
+  "version": 1
+ },
+ {
   "nr": 95,
   "ordner": "massiv_95_kangchenjunga",
   "name": "Kangchenjunga und Janak",

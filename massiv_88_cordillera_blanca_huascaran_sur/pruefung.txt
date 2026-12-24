@@ -1,0 +1,24 @@
+1. Felder 454466, Punkte im Gelände 33422463, Punkte in Wandnetzen 758665
+   Stück 95.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Huandoy                  echt  6395 Modell  6395 
+2. Gipfel Huascarán Sur            echt  6768 Modell  6768 
+2. Gipfel Artesonraju              echt  6025 Modell  6025 
+2. Gipfel Santa Cruz               echt  6259 Modell  6259 
+2. Gipfel Chopicalqui              echt  6354 Modell  6354 
+2. Gipfel Taulliraju               echt  5830 Modell  5830 
+2. Gipfel Chacraraju               echt  6112 Modell  6112 
+2. Gipfel Pisco                    echt  5752 Modell  5752 
+2. Gipfel Quitaraju                echt  6036 Modell  6036 
+2. Gipfel Alpamayo                 echt  5947 Modell  5947 
+3. Routen 140 (belegt 10, teilweise 77, geschätzt 53, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 22, davon fehlerhaft 0
+4. Bekannte Lagerplätze 19, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 35 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 76, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 63 %
+8. Weitab große Felder: 24477, im Mittel 15922 m² (alle anderen Felder im Gelände von oben: 417380, im Mittel 3008 m²)
+9. Rand des Stücks 95.1: Randlinie mit 1861 Punkten, geschlossen ja | Randfelder 3094, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 57 (mit Namen 15, nach der Höhe benannt 42) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 50.5 MB
+FERTIG: ja
