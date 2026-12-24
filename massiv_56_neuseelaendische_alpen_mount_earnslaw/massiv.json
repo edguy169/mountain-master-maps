@@ -1,0 +1,1576 @@
+{
+ "format": 1,
+ "nr": 56,
+ "name": "Neuseeländische Alpen, Mount Earnslaw",
+ "ordner": "massiv_56_neuseelaendische_alpen_mount_earnslaw",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32759,
+ "ursprung": [
+  285902.5,
+  5062297.5
+ ],
+ "groesse": [
+  15045.0,
+  14245.0
+ ],
+ "zmin": 381.98907470703125,
+ "zmax": 2825.070556640625,
+ "halbkugel": "S",
+ "hauptwind_grad": 268,
+ "baumgrenze": 1100,
+ "schneegrenze": 2100,
+ "raster": {
+  "res": 5.0,
+  "nx": 3010,
+  "ny": 2850
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 360.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 753,
+    "ny": 713
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1505,
+    "ny": 1425
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3010,
+    "ny": 2850
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.755,
+    "mittel": 0.143,
+    "grob": 0.102
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 9,
+     "ohne_eigene_hoehe": 0.274
+    },
+    {
+     "stufe": 2,
+     "kacheln": 33,
+     "ohne_eigene_hoehe": 0.428
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2020 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.315,
+  0.318,
+  0.294
+ ],
+ "stueck": {
+  "nr": "52.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 67.9,
+  "einheiten": 1,
+  "nebengipfel": 5
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016",
+  "e01a017",
+  "e01a018",
+  "e01a019",
+  "e01a020",
+  "e01a021",
+  "e01a022",
+  "e01a023",
+  "e01a024",
+  "e01a025",
+  "e01a026",
+  "e01a027",
+  "e01a028",
+  "e01a029",
+  "e01a030",
+  "e01a031",
+  "e01a032",
+  "e01a033",
+  "e01a034",
+  "e01a035",
+  "e01a036",
+  "e01a037",
+  "e01a038",
+  "e01a039",
+  "e01a040",
+  "e01a041",
+  "e01a042",
+  "e01a043",
+  "e01a044",
+  "e01a045",
+  "e01a046",
+  "e01a047",
+  "e01a048",
+  "e01a049",
+  "e01a050",
+  "e01a051",
+  "e01a052",
+  "e01a053",
+  "e01a054",
+  "e01a055",
+  "e01a056",
+  "e01a057",
+  "e01a058",
+  "e01a059",
+  "e01a060",
+  "e01a061",
+  "e01a062",
+  "e01a063",
+  "e01a064",
+  "e01a065",
+  "e01a066",
+  "e01a067",
+  "e01a068",
+  "e01a069",
+  "e01a070",
+  "e01a071",
+  "e01a072",
+  "e01a073",
+  "e01a074",
+  "e01a075",
+  "e01a076",
+  "e01a077",
+  "e01a078",
+  "e01a079",
+  "e01a080"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    7773.5,
+    10213.6,
+    1469.5
+   ],
+   "felder_von": 21536,
+   "felder": 419
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    7676.5,
+    11299.2,
+    1289.9
+   ],
+   "felder_von": 21955,
+   "felder": 253
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    7124.0,
+    11822.4,
+    1465.6
+   ],
+   "felder_von": 22208,
+   "felder": 119
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    8884.6,
+    8280.2,
+    1366.6
+   ],
+   "felder_von": 22327,
+   "felder": 128
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    9789.4,
+    7602.1,
+    2008.1
+   ],
+   "felder_von": 22455,
+   "felder": 100
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    10561.2,
+    2434.9,
+    1304.3
+   ],
+   "felder_von": 22555,
+   "felder": 95
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    10878.1,
+    5914.8,
+    1213.7
+   ],
+   "felder_von": 22650,
+   "felder": 72
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    7390.2,
+    7514.5,
+    2379.5
+   ],
+   "felder_von": 22722,
+   "felder": 74
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    7196.7,
+    5458.0,
+    1892.5
+   ],
+   "felder_von": 22796,
+   "felder": 69
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    6879.9,
+    5442.9,
+    1926.9
+   ],
+   "felder_von": 22865,
+   "felder": 44
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    6609.7,
+    7135.6,
+    2066.5
+   ],
+   "felder_von": 22909,
+   "felder": 31
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    7719.1,
+    6792.0,
+    2608.8
+   ],
+   "felder_von": 22940,
+   "felder": 52
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    6624.3,
+    11030.2,
+    2183.3
+   ],
+   "felder_von": 22992,
+   "felder": 51
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    8095.2,
+    9087.5,
+    1290.7
+   ],
+   "felder_von": 23043,
+   "felder": 43
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    11499.3,
+    2444.5,
+    1138.8
+   ],
+   "felder_von": 23086,
+   "felder": 40
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    8202.7,
+    8846.9,
+    1271.7
+   ],
+   "felder_von": 23126,
+   "felder": 44
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    6715.1,
+    5959.5,
+    2321.8
+   ],
+   "felder_von": 23170,
+   "felder": 34
+  },
+  {
+   "kurz": "e01a017",
+   "datei": 0,
+   "ort": [
+    6979.8,
+    5639.6,
+    2096.8
+   ],
+   "felder_von": 23204,
+   "felder": 29
+  },
+  {
+   "kurz": "e01a018",
+   "datei": 0,
+   "ort": [
+    6898.2,
+    11068.8,
+    2150.0
+   ],
+   "felder_von": 23233,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a019",
+   "datei": 0,
+   "ort": [
+    10110.7,
+    8265.1,
+    1863.0
+   ],
+   "felder_von": 23260,
+   "felder": 32
+  },
+  {
+   "kurz": "e01a020",
+   "datei": 0,
+   "ort": [
+    8473.9,
+    8679.9,
+    1148.9
+   ],
+   "felder_von": 23292,
+   "felder": 38
+  },
+  {
+   "kurz": "e01a021",
+   "datei": 0,
+   "ort": [
+    7073.5,
+    10925.1,
+    1984.7
+   ],
+   "felder_von": 23330,
+   "felder": 32
+  },
+  {
+   "kurz": "e01a022",
+   "datei": 0,
+   "ort": [
+    5486.6,
+    6648.4,
+    1632.5
+   ],
+   "felder_von": 23362,
+   "felder": 29
+  },
+  {
+   "kurz": "e01a023",
+   "datei": 0,
+   "ort": [
+    5245.2,
+    4416.2,
+    1375.4
+   ],
+   "felder_von": 23391,
+   "felder": 28
+  },
+  {
+   "kurz": "e01a024",
+   "datei": 0,
+   "ort": [
+    6656.4,
+    5501.6,
+    2004.6
+   ],
+   "felder_von": 23419,
+   "felder": 29
+  },
+  {
+   "kurz": "e01a025",
+   "datei": 0,
+   "ort": [
+    7855.5,
+    9134.2,
+    1551.1
+   ],
+   "felder_von": 23448,
+   "felder": 30
+  },
+  {
+   "kurz": "e01a026",
+   "datei": 0,
+   "ort": [
+    6335.6,
+    9434.2,
+    2171.0
+   ],
+   "felder_von": 23478,
+   "felder": 22
+  },
+  {
+   "kurz": "e01a027",
+   "datei": 0,
+   "ort": [
+    10820.0,
+    2656.9,
+    1470.3
+   ],
+   "felder_von": 23500,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a028",
+   "datei": 0,
+   "ort": [
+    5723.6,
+    4767.5,
+    1745.4
+   ],
+   "felder_von": 23523,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a029",
+   "datei": 0,
+   "ort": [
+    3504.1,
+    7617.9,
+    729.7
+   ],
+   "felder_von": 23546,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a030",
+   "datei": 0,
+   "ort": [
+    6428.5,
+    7671.5,
+    2171.1
+   ],
+   "felder_von": 23572,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a031",
+   "datei": 0,
+   "ort": [
+    9460.1,
+    4450.2,
+    2117.0
+   ],
+   "felder_von": 23596,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a032",
+   "datei": 0,
+   "ort": [
+    5820.5,
+    6239.6,
+    1769.4
+   ],
+   "felder_von": 23620,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a033",
+   "datei": 0,
+   "ort": [
+    6226.0,
+    10459.0,
+    2181.9
+   ],
+   "felder_von": 23639,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a034",
+   "datei": 0,
+   "ort": [
+    7407.4,
+    6782.9,
+    2613.7
+   ],
+   "felder_von": 23659,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a035",
+   "datei": 0,
+   "ort": [
+    6686.7,
+    8288.0,
+    2396.8
+   ],
+   "felder_von": 23674,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a036",
+   "datei": 0,
+   "ort": [
+    7254.6,
+    6842.7,
+    2610.8
+   ],
+   "felder_von": 23693,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a037",
+   "datei": 0,
+   "ort": [
+    8128.1,
+    10613.0,
+    1037.4
+   ],
+   "felder_von": 23709,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a038",
+   "datei": 0,
+   "ort": [
+    6340.1,
+    10688.6,
+    2256.3
+   ],
+   "felder_von": 23727,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a039",
+   "datei": 0,
+   "ort": [
+    10067.9,
+    4393.1,
+    1884.3
+   ],
+   "felder_von": 23742,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a040",
+   "datei": 0,
+   "ort": [
+    6435.5,
+    10809.1,
+    2247.9
+   ],
+   "felder_von": 23761,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a041",
+   "datei": 0,
+   "ort": [
+    6847.5,
+    7237.1,
+    2289.0
+   ],
+   "felder_von": 23779,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a042",
+   "datei": 0,
+   "ort": [
+    9276.4,
+    8357.1,
+    1441.6
+   ],
+   "felder_von": 23794,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a043",
+   "datei": 0,
+   "ort": [
+    7385.2,
+    11397.0,
+    1639.5
+   ],
+   "felder_von": 23808,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a044",
+   "datei": 0,
+   "ort": [
+    7758.0,
+    9449.3,
+    1539.1
+   ],
+   "felder_von": 23823,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a045",
+   "datei": 0,
+   "ort": [
+    8086.9,
+    5251.0,
+    2046.0
+   ],
+   "felder_von": 23838,
+   "felder": 17
+  },
+  {
+   "kurz": "e01a046",
+   "datei": 0,
+   "ort": [
+    8486.4,
+    8300.7,
+    1456.9
+   ],
+   "felder_von": 23855,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a047",
+   "datei": 0,
+   "ort": [
+    11427.2,
+    3014.1,
+    1148.8
+   ],
+   "felder_von": 23869,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a048",
+   "datei": 0,
+   "ort": [
+    6711.8,
+    11289.0,
+    1934.1
+   ],
+   "felder_von": 23883,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a049",
+   "datei": 0,
+   "ort": [
+    6574.7,
+    5356.8,
+    1859.1
+   ],
+   "felder_von": 23895,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a050",
+   "datei": 0,
+   "ort": [
+    9153.3,
+    8317.8,
+    1373.0
+   ],
+   "felder_von": 23909,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a051",
+   "datei": 0,
+   "ort": [
+    6260.4,
+    10199.1,
+    2099.1
+   ],
+   "felder_von": 23921,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a052",
+   "datei": 0,
+   "ort": [
+    11116.4,
+    6693.2,
+    1150.9
+   ],
+   "felder_von": 23935,
+   "felder": 13
+  },
+  {
+   "kurz": "e01a053",
+   "datei": 0,
+   "ort": [
+    7170.3,
+    7655.4,
+    2359.0
+   ],
+   "felder_von": 23948,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a054",
+   "datei": 0,
+   "ort": [
+    7208.2,
+    7304.9,
+    2624.5
+   ],
+   "felder_von": 23963,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a055",
+   "datei": 0,
+   "ort": [
+    4341.9,
+    7781.3,
+    1247.6
+   ],
+   "felder_von": 23973,
+   "felder": 13
+  },
+  {
+   "kurz": "e01a056",
+   "datei": 0,
+   "ort": [
+    7540.1,
+    5979.2,
+    1945.2
+   ],
+   "felder_von": 23986,
+   "felder": 13
+  },
+  {
+   "kurz": "e01a057",
+   "datei": 0,
+   "ort": [
+    7860.2,
+    5363.1,
+    1854.7
+   ],
+   "felder_von": 23999,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a058",
+   "datei": 0,
+   "ort": [
+    6448.4,
+    7351.2,
+    1948.2
+   ],
+   "felder_von": 24010,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a059",
+   "datei": 0,
+   "ort": [
+    6287.1,
+    7309.0,
+    1842.2
+   ],
+   "felder_von": 24020,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a060",
+   "datei": 0,
+   "ort": [
+    10672.1,
+    6194.1,
+    1275.5
+   ],
+   "felder_von": 24031,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a061",
+   "datei": 0,
+   "ort": [
+    6389.1,
+    9095.8,
+    2151.4
+   ],
+   "felder_von": 24045,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a062",
+   "datei": 0,
+   "ort": [
+    5688.7,
+    8973.6,
+    1565.4
+   ],
+   "felder_von": 24060,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a063",
+   "datei": 0,
+   "ort": [
+    6216.6,
+    9606.9,
+    2166.8
+   ],
+   "felder_von": 24068,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a064",
+   "datei": 0,
+   "ort": [
+    6206.8,
+    9799.0,
+    2154.5
+   ],
+   "felder_von": 24079,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a065",
+   "datei": 0,
+   "ort": [
+    5984.8,
+    7434.5,
+    1767.7
+   ],
+   "felder_von": 24090,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a066",
+   "datei": 0,
+   "ort": [
+    6182.5,
+    10013.6,
+    2047.0
+   ],
+   "felder_von": 24100,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a067",
+   "datei": 0,
+   "ort": [
+    5426.9,
+    5779.0,
+    1424.8
+   ],
+   "felder_von": 24111,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a068",
+   "datei": 0,
+   "ort": [
+    11150.7,
+    2442.9,
+    1248.1
+   ],
+   "felder_von": 24122,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a069",
+   "datei": 0,
+   "ort": [
+    6084.8,
+    10306.9,
+    1953.9
+   ],
+   "felder_von": 24131,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a070",
+   "datei": 0,
+   "ort": [
+    9191.0,
+    4608.8,
+    2061.4
+   ],
+   "felder_von": 24139,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a071",
+   "datei": 0,
+   "ort": [
+    6684.2,
+    5762.4,
+    2351.6
+   ],
+   "felder_von": 24147,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a072",
+   "datei": 0,
+   "ort": [
+    10628.6,
+    6126.1,
+    1325.5
+   ],
+   "felder_von": 24154,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a073",
+   "datei": 0,
+   "ort": [
+    8185.7,
+    4182.6,
+    2079.4
+   ],
+   "felder_von": 24161,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a074",
+   "datei": 0,
+   "ort": [
+    10366.4,
+    7863.1,
+    1645.0
+   ],
+   "felder_von": 24173,
+   "felder": 6
+  },
+  {
+   "kurz": "e01a075",
+   "datei": 0,
+   "ort": [
+    6192.9,
+    5947.9,
+    2046.5
+   ],
+   "felder_von": 24179,
+   "felder": 6
+  },
+  {
+   "kurz": "e01a076",
+   "datei": 0,
+   "ort": [
+    7055.6,
+    6910.7,
+    2353.5
+   ],
+   "felder_von": 24185,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a077",
+   "datei": 0,
+   "ort": [
+    11574.5,
+    2328.0,
+    957.8
+   ],
+   "felder_von": 24192,
+   "felder": 5
+  },
+  {
+   "kurz": "e01a078",
+   "datei": 0,
+   "ort": [
+    7790.7,
+    9284.2,
+    1593.6
+   ],
+   "felder_von": 24197,
+   "felder": 5
+  },
+  {
+   "kurz": "e01a079",
+   "datei": 0,
+   "ort": [
+    6739.2,
+    7146.4,
+    2154.0
+   ],
+   "felder_von": 24202,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a080",
+   "datei": 0,
+   "ort": [
+    6911.7,
+    5575.8,
+    2070.7
+   ],
+   "felder_von": 24218,
+   "felder": 8
+  }
+ ],
+ "waende": [
+  {
+   "name": "Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    7773.5,
+    10213.6,
+    1469.5
+   ],
+   "blick_grad": 0,
+   "breite": 1708,
+   "hoehe": 852,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Ostwand",
+   "wand": "e01a001",
+   "mitte": [
+    7676.5,
+    11299.2,
+    1289.9
+   ],
+   "blick_grad": 0,
+   "breite": 1276,
+   "hoehe": 548,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Südwand",
+   "wand": "e01a002",
+   "mitte": [
+    7124.0,
+    11822.4,
+    1465.6
+   ],
+   "blick_grad": 0,
+   "breite": 464,
+   "hoehe": 328,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Mount Earnslaw, Südwand",
+   "wand": "e01a003",
+   "mitte": [
+    8884.6,
+    8280.2,
+    1366.6
+   ],
+   "blick_grad": 0,
+   "breite": 548,
+   "hoehe": 360,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Mount Earnslaw, Nordostwand",
+   "wand": "e01a004",
+   "mitte": [
+    9789.4,
+    7602.1,
+    2008.1
+   ],
+   "blick_grad": 0,
+   "breite": 540,
+   "hoehe": 420,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Nordostwand",
+   "wand": "e01a005",
+   "mitte": [
+    10561.2,
+    2434.9,
+    1304.3
+   ],
+   "blick_grad": 0,
+   "breite": 504,
+   "hoehe": 260,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  },
+  {
+   "name": "Mount Earnslaw, Südostwand",
+   "wand": "e01a006",
+   "mitte": [
+    10878.1,
+    5914.8,
+    1213.7
+   ],
+   "blick_grad": 0,
+   "breite": 460,
+   "hoehe": 232,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 6
+  },
+  {
+   "name": "Mount Earnslaw, Südostwand 2",
+   "wand": "e01a007",
+   "mitte": [
+    7390.2,
+    7514.5,
+    2379.5
+   ],
+   "blick_grad": 0,
+   "breite": 396,
+   "hoehe": 252,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 7
+  },
+  {
+   "name": "Mount Earnslaw, Nordwand",
+   "wand": "e01a008",
+   "mitte": [
+    7196.7,
+    5458.0,
+    1892.5
+   ],
+   "blick_grad": 0,
+   "breite": 396,
+   "hoehe": 252,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 8
+  },
+  {
+   "name": "Mount Earnslaw, Nordostwand 2",
+   "wand": "e01a009",
+   "mitte": [
+    6879.9,
+    5442.9,
+    1926.9
+   ],
+   "blick_grad": 0,
+   "breite": 288,
+   "hoehe": 288,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 9
+  },
+  {
+   "name": "Mount Earnslaw, Nordwand 2",
+   "wand": "e01a011",
+   "mitte": [
+    7719.1,
+    6792.0,
+    2608.8
+   ],
+   "blick_grad": 0,
+   "breite": 332,
+   "hoehe": 228,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 10
+  },
+  {
+   "name": "Südwestwand",
+   "wand": "e01a012",
+   "mitte": [
+    6624.3,
+    11030.2,
+    2183.3
+   ],
+   "blick_grad": 0,
+   "breite": 280,
+   "hoehe": 204,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 11
+  },
+  {
+   "name": "Südostwand 2",
+   "wand": "e01a013",
+   "mitte": [
+    8095.2,
+    9087.5,
+    1290.7
+   ],
+   "blick_grad": 0,
+   "breite": 284,
+   "hoehe": 188,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 12
+  },
+  {
+   "name": "Ostwand 2",
+   "wand": "e01a014",
+   "mitte": [
+    11499.3,
+    2444.5,
+    1138.8
+   ],
+   "blick_grad": 0,
+   "breite": 264,
+   "hoehe": 244,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 13
+  },
+  {
+   "name": "Mount Earnslaw, Ostwand",
+   "wand": "e01a015",
+   "mitte": [
+    8202.7,
+    8846.9,
+    1271.7
+   ],
+   "blick_grad": 0,
+   "breite": 320,
+   "hoehe": 192,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 14
+  }
+ ],
+ "felder": 24226,
+ "felder_gelaende": 21536,
+ "routen": 13,
+ "bau": {
+  "sekunden": 206,
+  "speicher_mb": 769,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 21536,
+    "nf": 24226,
+    "nw": 81,
+    "sekunden": 201,
+    "speicher_mb": 769
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: LINZ, New Zealand LiDAR 1m DEM, CC BY 4.0",
+  "Höhen: LINZ und Geographx, New Zealand Contour-Interpolated 8m DEM, CC BY 4.0",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

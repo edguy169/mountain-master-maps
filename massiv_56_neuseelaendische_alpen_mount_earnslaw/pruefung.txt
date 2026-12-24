@@ -1,0 +1,15 @@
+1. Felder 24226, Punkte im Gelände 12105774, Punkte in Wandnetzen 159518
+   Stück 52.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Mount Earnslaw           echt  2830 Modell  2825 
+3. Routen 11 (belegt 4, teilweise 6, geschätzt 1, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 2, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 1 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 15, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 64 %
+8. Weitab große Felder: 1013, im Mittel 19718 m² (alle anderen Felder im Gelände von oben: 20523, im Mittel 3039 m²)
+9. Rand des Stücks 52.1: Randlinie mit 302 Punkten, geschlossen ja | Randfelder 484, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 5 (mit Namen 5, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 7.5 MB
+FERTIG: ja

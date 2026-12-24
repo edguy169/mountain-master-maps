@@ -419,6 +419,17 @@
  },
  {
   "nr": 56,
+  "ordner": "massiv_56_neuseelaendische_alpen_mount_earnslaw",
+  "name": "Neuseeländische Alpen, Mount Earnslaw",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24226,
+  "routen": 13,
+  "mb": 7.3,
+  "version": 1
+ },
+ {
+  "nr": 56,
   "ordner": "massiv_56_neuseelaendische_alpen_mount_whitcombe",
   "name": "Neuseeländische Alpen, Mount Whitcombe",
   "art": "Massiv",
