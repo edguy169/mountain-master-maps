@@ -704,6 +704,17 @@
   "version": 1
  },
  {
+  "nr": 165,
+  "ordner": "massiv_165_pamir_alai",
+  "name": "Pamir-Alai",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 135201,
+  "routen": 39,
+  "mb": 30.2,
+  "version": 1
+ },
+ {
   "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_fairweather",
   "name": "Saint Elias Mountains, Mount Fairweather",
