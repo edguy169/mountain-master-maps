@@ -1320,6 +1320,17 @@
   "version": 1
  },
  {
+  "nr": 177,
+  "ordner": "massiv_177_lord_howe_island",
+  "name": "Lord Howe Island",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 855,
+  "routen": 7,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_nevado_de_toluca",
   "name": "Central Mexican Volcanoes, Nevado de Toluca",

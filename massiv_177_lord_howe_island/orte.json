@@ -1,0 +1,31 @@
+[
+{
+"art": "gipfel",
+"name": "Ball's Pyramid",
+"x": 3840.0,
+"y": 3490.0,
+"z": 562,
+"feld": 172,
+"hoehe_echt": 562,
+"hoehe_modell": 562,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "lager",
+"name": "Lagerplatz in den Felsen am Meer",
+"x": 4206.2,
+"y": 3810.3,
+"z": 6,
+"feld": 246,
+"hoehe_echt": 6,
+"hoehe_modell": 12,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://www.brydenallen.com/first-ascent-of-balls-pyramid/",
+"herkunft": "geschätzt"
+}
+]
