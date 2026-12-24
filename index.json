@@ -473,6 +473,17 @@
   "version": 1
  },
  {
+  "nr": 66,
+  "ordner": "massiv_66_snowdonia",
+  "name": "Snowdonia",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 38897,
+  "routen": 22,
+  "mb": 12.9,
+  "version": 1
+ },
+ {
   "nr": 68,
   "ordner": "massiv_68_hohe_tatra",
   "name": "Hohe Tatra",
