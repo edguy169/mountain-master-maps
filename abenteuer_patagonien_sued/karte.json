@@ -6,36 +6,36 @@
  "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
  "name": "Über das Südliche Eisfeld in Patagonien",
  "art": "Abenteuer",
- "version": 1,
+ "version": 2,
  "netz": {
-  "proj4": "+proj=laea +lat_0=-49.87 +lon_0=-73.44 +datum=WGS84 +units=m",
+  "proj4": "+proj=laea +lat_0=-50.56 +lon_0=-73.34 +datum=WGS84 +units=m",
   "norden": "oben",
   "beschreibung": "flächentreu um die Mitte der Route"
  },
  "ursprung": [
-  -64000.0,
-  256000.0
+  -38400.0,
+  32000.0
  ],
  "raster": {
-  "res": 500.0,
-  "nx": 321,
-  "ny": 1025
+  "res": 100.0,
+  "nx": 833,
+  "ny": 641
  },
  "groesse": [
-  160000.0,
-  512000.0
+  83200.0,
+  64000.0
  ],
- "streifen_m": 50000,
- "zmin": -1.7,
- "zmax": 3462.3,
+ "streifen_m": 20000,
+ "zmin": -1.8,
+ "zmax": 2840.4,
  "gelaende": {
   "datei": "gelaende.mma",
   "kachel": 64,
-  "kacheln": 58
+  "kacheln": 94
  },
  "route": "route.json",
- "laenge_km": 400.0,
- "punkte": 238913,
+ "laenge_km": 48.0,
+ "punkte": 386497,
  "verzeichnis": {
   "boden": [
    "Schnee",
@@ -100,7 +100,7 @@
   {
    "was": "Höhen",
    "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
-   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+   "genau": "90 m, gemittelt auf 100 m, Höhe über dem Meer"
   },
   {
    "was": "Untergrund",
@@ -111,140 +111,111 @@
    "name": "GeoNames (CC BY 4.0), Natural Earth"
   },
   {
-   "was": "Wege und einzelne Lagen",
-   "name": "OpenStreetMap (ODbL)"
-  },
-  {
    "was": "Spalten",
    "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
-   "anteil": 0.347
+   "anteil": 0.278
   }
  ],
  "bau": {
   "km_nach_linie": true,
-  "sekunden": 25.8,
-  "speicher_mb": 411,
-  "hoehenkacheln": 17,
+  "sekunden": 20.1,
+  "speicher_mb": 734,
+  "hoehenkacheln": 2,
   "teile": [
    {
-    "von": "Front Glaciar Jorge Montt",
-    "bis": "Aufstieg auf den Nordteil",
-    "km": 31.4,
-    "linie_km": 31.89,
-    "luft_km": 31.17
+    "von": "Strand im Fiordo Calvo, Lager 1",
+    "bis": "Lager 2 am unteren Calvo-Gletscher",
+    "km": 1.3,
+    "linie_km": 1.29,
+    "luft_km": 1.22
    },
    {
-    "von": "Aufstieg auf den Nordteil",
-    "bis": "Unterer Nordteil",
-    "km": 43.2,
-    "linie_km": 43.88,
-    "luft_km": 43.43
+    "von": "Lager 2 am unteren Calvo-Gletscher",
+    "bis": "Depotlager auf 2400 Fuß, frei von Eistürmen",
+    "km": 3.7,
+    "linie_km": 3.74,
+    "luft_km": 3.69
    },
    {
-    "von": "Unterer Nordteil",
-    "bis": "Ende der Spaltenzone",
-    "km": 41.3,
-    "linie_km": 41.9,
-    "luft_km": 38.05
+    "von": "Depotlager auf 2400 Fuß, frei von Eistürmen",
+    "bis": "Lager 5 im Firn",
+    "km": 3.5,
+    "linie_km": 3.42,
+    "luft_km": 3.31
    },
    {
-    "von": "Ende der Spaltenzone",
-    "bis": "Nordrand Falla Reichert",
-    "km": 132.4,
-    "linie_km": 134.48,
-    "luft_km": 124.22
+    "von": "Lager 5 im Firn",
+    "bis": "Lager 6",
+    "km": 3.9,
+    "linie_km": 3.94,
+    "luft_km": 3.9
    },
    {
-    "von": "Nordrand Falla Reichert",
-    "bis": "Südrand Falla Reichert, Kartenlage unsicher",
-    "km": 11.1,
-    "linie_km": 11.22,
-    "luft_km": 9.34
+    "von": "Lager 6",
+    "bis": "Lager 7, ab etwa 5000 Fuß harter Schnee",
+    "km": 4.5,
+    "linie_km": 4.49,
+    "luft_km": 4.32
    },
    {
-    "von": "Südrand Falla Reichert, Kartenlage unsicher",
-    "bis": "Depotbereich südlich der Falla",
-    "km": 14.0,
-    "linie_km": 14.23,
-    "luft_km": 9.85
+    "von": "Lager 7, ab etwa 5000 Fuß harter Schnee",
+    "bis": "Calvo-Pass bei Lager 10, Wasserscheide und Grenze Chile/Argentinien",
+    "km": 5.5,
+    "linie_km": 5.45,
+    "luft_km": 5.41
    },
    {
-    "von": "Depotbereich südlich der Falla",
-    "bis": "Zentralplateau",
-    "km": 19.2,
-    "linie_km": 19.53,
-    "luft_km": 18.65
+    "von": "Calvo-Pass bei Lager 10, Wasserscheide und Grenze Chile/Argentinien",
+    "bis": "Querung des Südarms des Bismarck-Gletschers (Perito Moreno)",
+    "km": 9.9,
+    "linie_km": 9.85,
+    "luft_km": 7.89
    },
    {
-    "von": "Zentralplateau",
-    "bis": "Südplateau",
-    "km": 48.3,
-    "linie_km": 48.98,
-    "luft_km": 43.61
+    "von": "Querung des Südarms des Bismarck-Gletschers (Perito Moreno)",
+    "bis": "Lager 11 auf Fels am Gletscherrand",
+    "km": 2.3,
+    "linie_km": 2.34,
+    "luft_km": 2.3
    },
    {
-    "von": "Südplateau",
-    "bis": "Unterer Glaciar Balmaceda",
-    "km": 47.5,
-    "linie_km": 48.22,
-    "luft_km": 43.58
-   },
-   {
-    "von": "Unterer Glaciar Balmaceda",
-    "bis": "Ufer Seno de la Última Esperanza",
-    "km": 11.6,
-    "linie_km": 11.8,
-    "luft_km": 11.8
+    "von": "Lager 11 auf Fels am Gletscherrand",
+    "bis": "Ufer Brazo Rico an der Gletscherfront",
+    "km": 13.4,
+    "linie_km": 13.35,
+    "luft_km": 11.89
    }
   ],
   "spalten": [
    {
-    "abschnitt": "Einstieg Glaciar Jorge Montt",
+    "abschnitt": "Eisfall des Calvo-Gletschers",
     "stufe": 2,
-    "anteil_vorher": 0.2428,
-    "anteil": 0.3139
+    "anteil_vorher": 0.8581,
+    "anteil": 0.9074
    },
    {
-    "abschnitt": "Unterer Nordteil des Eisfelds",
+    "abschnitt": "Firnbecken bis zum harten Schnee",
     "stufe": 2,
-    "anteil_vorher": 0.0098,
-    "anteil": 0.1502
+    "anteil_vorher": 0.6188,
+    "anteil": 0.6205
    },
    {
-    "abschnitt": "Zerrissenes Eis mit Spaltensuche",
+    "abschnitt": "Oberes Eisfeld bis zum Calvo-Pass",
     "stufe": 2,
-    "anteil_vorher": 0.0838,
-    "anteil": 0.1562
+    "anteil_vorher": 0.7415,
+    "anteil": 0.7415
    },
    {
-    "abschnitt": "Anmarsch zur Falla Reichert",
+    "abschnitt": "Höherer Arm des Bismarck-Gletschers bis Lager 11",
     "stufe": 2,
-    "anteil_vorher": 0.1864,
-    "anteil": 0.2415
+    "anteil_vorher": 0.6633,
+    "anteil": 0.7261
    },
    {
-    "abschnitt": "Querung der Falla Reichert",
+    "abschnitt": "Gletscherrand am Bismarck-Gletscher",
     "stufe": 2,
-    "anteil_vorher": 0.6019,
-    "anteil": 0.6708
-   },
-   {
-    "abschnitt": "Depot und Weg nach Süden",
-    "stufe": 2,
-    "anteil_vorher": 0.3477,
-    "anteil": 0.3801
-   },
-   {
-    "abschnitt": "Zentralplateau",
-    "stufe": 2,
-    "anteil_vorher": 0.4372,
-    "anteil": 0.4542
-   },
-   {
-    "abschnitt": "Ausstieg über Glaciar Balmaceda",
-    "stufe": 2,
-    "anteil_vorher": 0.4004,
-    "anteil": 0.4957
+    "anteil_vorher": 0.634,
+    "anteil": 0.7482
    }
   ],
   "spur": {
