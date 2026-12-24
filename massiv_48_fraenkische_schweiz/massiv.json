@@ -1,0 +1,1044 @@
+{
+ "format": 1,
+ "nr": 48,
+ "name": "Fränkische Schweiz",
+ "ordner": "massiv_48_fraenkische_schweiz",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 25832,
+ "ursprung": [
+  655101.0,
+  5513999.0
+ ],
+ "groesse": [
+  33998.0,
+  13898.0
+ ],
+ "zmin": 302.3324890136719,
+ "zmax": 577.260009765625,
+ "halbkugel": "N",
+ "hauptwind_grad": 250,
+ "baumgrenze": 1500,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 2.0,
+  "nx": 17000,
+  "ny": 6950
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 260.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 64.0,
+    "nx": 532,
+    "ny": 218
+   },
+   {
+    "stufe": 1,
+    "res": 32.0,
+    "nx": 1063,
+    "ny": 435
+   },
+   {
+    "stufe": 2,
+    "res": 16.0,
+    "nx": 2125,
+    "ny": 869
+   },
+   {
+    "stufe": 3,
+    "res": 8.0,
+    "nx": 4250,
+    "ny": 1738
+   },
+   {
+    "stufe": 4,
+    "res": 4.0,
+    "nx": 8500,
+    "ny": 3475
+   },
+   {
+    "stufe": 5,
+    "res": 2.0,
+    "nx": 17000,
+    "ny": 6950
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "4": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     14,
+     6
+    ],
+    [
+     15,
+     6
+    ],
+    [
+     16,
+     6
+    ]
+   ],
+   "5": [
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     14,
+     5
+    ],
+    [
+     14,
+     6
+    ],
+    [
+     15,
+     6
+    ],
+    [
+     19,
+     6
+    ],
+    [
+     15,
+     7
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     18,
+     7
+    ],
+    [
+     19,
+     7
+    ],
+    [
+     20,
+     7
+    ],
+    [
+     21,
+     7
+    ],
+    [
+     21,
+     8
+    ],
+    [
+     22,
+     8
+    ],
+    [
+     23,
+     8
+    ],
+    [
+     23,
+     9
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     24,
+     10
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     11
+    ],
+    [
+     25,
+     12
+    ],
+    [
+     26,
+     12
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     28,
+     12
+    ],
+    [
+     29,
+     12
+    ],
+    [
+     30,
+     12
+    ],
+    [
+     31,
+     12
+    ],
+    [
+     32,
+     12
+    ],
+    [
+     33,
+     12
+    ],
+    [
+     27,
+     13
+    ],
+    [
+     28,
+     13
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.991,
+    "mittel": 0.009,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 3,
+     "kacheln": 13,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 4,
+     "kacheln": 25,
+     "ohne_eigene_hoehe": 0.918
+    },
+    {
+     "stufe": 5,
+     "kacheln": 56,
+     "ohne_eigene_hoehe": 0.975
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 4,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.66,
+  0.65,
+  0.61
+ ],
+ "stueck": {
+  "nr": "39.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.8,
+  "einheiten": 33,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01rodenstein",
+  "e02roethelfels",
+  "e02roethelfels_links",
+  "e03weissenstein",
+  "e04waldkopf",
+  "e05turm"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw",
+  "waende/netze_05.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01rodenstein",
+   "datei": 0,
+   "ort": [
+    340.9,
+    4951.1,
+    499.0
+   ],
+   "felder_von": 810,
+   "felder": 52
+  },
+  {
+   "kurz": "e02roethelfels",
+   "datei": 1,
+   "ort": [
+    6783.0,
+    1032.2,
+    523.2
+   ],
+   "felder_von": 862,
+   "felder": 123
+  },
+  {
+   "kurz": "e02roethelfels_links",
+   "datei": 1,
+   "ort": [
+    6528.0,
+    966.0,
+    514.7
+   ],
+   "felder_von": 985,
+   "felder": 30
+  },
+  {
+   "kurz": "e03weissenstein",
+   "datei": 2,
+   "ort": [
+    27724.0,
+    12914.9,
+    409.0
+   ],
+   "felder_von": 1015,
+   "felder": 17
+  },
+  {
+   "kurz": "e04waldkopf",
+   "datei": 3,
+   "ort": [
+    32809.0,
+    12712.9,
+    493.6
+   ],
+   "felder_von": 1032,
+   "felder": 5
+  },
+  {
+   "kurz": "e05turm",
+   "datei": 4,
+   "ort": [
+    33691.7,
+    12633.7,
+    498.3
+   ],
+   "felder_von": 1037,
+   "felder": 8
+  }
+ ],
+ "waende": [
+  {
+   "name": "Rodenstein",
+   "wand": "e01rodenstein",
+   "mitte": [
+    340.9,
+    4951.1,
+    499.0
+   ],
+   "blick_grad": 64,
+   "breite": 168,
+   "hoehe": 34,
+   "s": [
+    4.0,
+    172.0
+   ]
+  },
+  {
+   "name": "Röthelfels",
+   "wand": "e02roethelfels",
+   "mitte": [
+    6783.0,
+    1032.2,
+    523.2
+   ],
+   "blick_grad": 359,
+   "breite": 346,
+   "hoehe": 47,
+   "s": [
+    45.5,
+    391.0
+   ]
+  },
+  {
+   "name": "Röthelfels, linker Teil",
+   "wand": "e02roethelfels_links",
+   "mitte": [
+    6528.0,
+    966.0,
+    514.7
+   ],
+   "blick_grad": 17,
+   "breite": 104,
+   "hoehe": 35,
+   "s": [
+    0.0,
+    104.5
+   ]
+  },
+  {
+   "name": "Weißenstein",
+   "wand": "e03weissenstein",
+   "mitte": [
+    27724.0,
+    12914.9,
+    409.0
+   ],
+   "blick_grad": 17,
+   "breite": 83,
+   "hoehe": 22,
+   "s": [
+    0.0,
+    83.0
+   ]
+  },
+  {
+   "name": "Waldkopf",
+   "wand": "e04waldkopf",
+   "mitte": [
+    32809.0,
+    12712.9,
+    493.6
+   ],
+   "blick_grad": 78,
+   "breite": 37,
+   "hoehe": 17,
+   "s": [
+    5.5,
+    42.5
+   ]
+  },
+  {
+   "name": "Krottenseer Turm",
+   "wand": "e05turm",
+   "mitte": [
+    33691.7,
+    12633.7,
+    498.3
+   ],
+   "blick_grad": 140,
+   "breite": 47,
+   "hoehe": 22,
+   "s": [
+    0.0,
+    46.8
+   ]
+  }
+ ],
+ "felder": 1045,
+ "felder_gelaende": 810,
+ "routen": 46,
+ "bau": {
+  "sekunden": 92,
+  "speicher_mb": 188,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 114,
+    "nf": 166,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 182
+   },
+   {
+    "nr": 2,
+    "n0": 220,
+    "nf": 373,
+    "nw": 2,
+    "sekunden": 27,
+    "speicher_mb": 188
+   },
+   {
+    "nr": 3,
+    "n0": 73,
+    "nf": 90,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 177
+   },
+   {
+    "nr": 4,
+    "n0": 80,
+    "nf": 85,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 177
+   },
+   {
+    "nr": 5,
+    "n0": 84,
+    "nf": 92,
+    "nw": 1,
+    "sekunden": 0,
+    "speicher_mb": 178
+   },
+   {
+    "nr": 6,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 7,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 8,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 10,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 11,
+    "n0": 8,
+    "nf": 8,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 12,
+    "n0": 2,
+    "nf": 2,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 13,
+    "n0": 11,
+    "nf": 11,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 14,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 15,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 16,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 17,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 18,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 19,
+    "n0": 11,
+    "nf": 11,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 20,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 21,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 22,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 23,
+    "n0": 11,
+    "nf": 11,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 24,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 25,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 26,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 27,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 28,
+    "n0": 4,
+    "nf": 4,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 29,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 30,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 31,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 32,
+    "n0": 2,
+    "nf": 2,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 33,
+    "n0": 4,
+    "nf": 4,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Bayern DGM1, Laserscan 1 m (Bayerische Vermessungsverwaltung), weit weg von den Felsen Copernicus 30 m"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: Bayerische Vermessungsverwaltung, www.geodaten.bayern.de (DGM1, CC BY 4.0)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
