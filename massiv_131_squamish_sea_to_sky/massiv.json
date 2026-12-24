@@ -1,0 +1,869 @@
+{
+ "format": 1,
+ "nr": 131,
+ "name": "Squamish / Sea-to-Sky",
+ "ordner": "massiv_131_squamish_sea_to_sky",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32610,
+ "ursprung": [
+  483902.0,
+  5508298.0
+ ],
+ "groesse": [
+  11044.0,
+  9084.0
+ ],
+ "zmin": -28.26421546936035,
+ "zmax": 1625.241455078125,
+ "halbkugel": "N",
+ "hauptwind_grad": 186,
+ "baumgrenze": 1600,
+ "schneegrenze": 2200,
+ "raster": {
+  "res": 4.0,
+  "nx": 2762,
+  "ny": 2272
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": -40.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 16.0,
+    "nx": 691,
+    "ny": 568
+   },
+   {
+    "stufe": 1,
+    "res": 8.0,
+    "nx": 1381,
+    "ny": 1136
+   },
+   {
+    "stufe": 2,
+    "res": 4.0,
+    "nx": 2762,
+    "ny": 2272
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.563,
+    "mittel": 0.227,
+    "grob": 0.211
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 8,
+     "ohne_eigene_hoehe": 0.327
+    },
+    {
+     "stufe": 2,
+     "kacheln": 26,
+     "ohne_eigene_hoehe": 0.586
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 8.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.104,
+  0.098,
+  0.088
+ ],
+ "stueck": {
+  "nr": "165.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 19.2,
+  "einheiten": 1,
+  "nebengipfel": 6
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016",
+  "e01a017",
+  "e01a018",
+  "e01a019",
+  "e01a020",
+  "e01a021",
+  "e01a022",
+  "e01a023",
+  "e01a024",
+  "e01a025",
+  "e01a026",
+  "e01a027",
+  "e01a028",
+  "e01a029",
+  "e01a030",
+  "e01a031",
+  "e01a032",
+  "e01a033",
+  "e01a034",
+  "e01a035",
+  "e01a036",
+  "e01a037"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    6132.4,
+    4370.3,
+    344.1
+   ],
+   "felder_von": 7461,
+   "felder": 283
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    5472.9,
+    5019.4,
+    340.2
+   ],
+   "felder_von": 7744,
+   "felder": 325
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    7374.6,
+    3365.4,
+    359.6
+   ],
+   "felder_von": 8069,
+   "felder": 171
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    6296.7,
+    5661.8,
+    617.6
+   ],
+   "felder_von": 8240,
+   "felder": 33
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    7981.9,
+    2846.4,
+    406.9
+   ],
+   "felder_von": 8273,
+   "felder": 49
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    6471.9,
+    4328.6,
+    484.0
+   ],
+   "felder_von": 8322,
+   "felder": 41
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    6627.4,
+    4256.2,
+    390.3
+   ],
+   "felder_von": 8363,
+   "felder": 61
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    6860.1,
+    5328.0,
+    605.5
+   ],
+   "felder_von": 8424,
+   "felder": 21
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    5124.2,
+    5779.0,
+    181.5
+   ],
+   "felder_von": 8445,
+   "felder": 30
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    5662.9,
+    5043.2,
+    534.4
+   ],
+   "felder_von": 8475,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    6373.5,
+    4756.2,
+    567.5
+   ],
+   "felder_von": 8494,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    6568.1,
+    5508.0,
+    634.4
+   ],
+   "felder_von": 8521,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    7102.1,
+    3922.7,
+    388.6
+   ],
+   "felder_von": 8545,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    4824.4,
+    4951.3,
+    38.8
+   ],
+   "felder_von": 8561,
+   "felder": 17
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    8294.4,
+    2845.0,
+    471.8
+   ],
+   "felder_von": 8578,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    6202.7,
+    4384.5,
+    394.2
+   ],
+   "felder_von": 8596,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    5655.3,
+    5932.4,
+    533.7
+   ],
+   "felder_von": 8615,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a017",
+   "datei": 0,
+   "ort": [
+    6112.4,
+    4581.2,
+    590.9
+   ],
+   "felder_von": 8627,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a018",
+   "datei": 0,
+   "ort": [
+    8127.4,
+    2663.5,
+    231.1
+   ],
+   "felder_von": 8635,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a019",
+   "datei": 0,
+   "ort": [
+    7950.0,
+    2760.0,
+    315.1
+   ],
+   "felder_von": 8644,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a020",
+   "datei": 0,
+   "ort": [
+    6556.7,
+    4282.3,
+    352.4
+   ],
+   "felder_von": 8651,
+   "felder": 3
+  },
+  {
+   "kurz": "e01a021",
+   "datei": 0,
+   "ort": [
+    6358.3,
+    4504.8,
+    636.6
+   ],
+   "felder_von": 8654,
+   "felder": 6
+  },
+  {
+   "kurz": "e01a022",
+   "datei": 0,
+   "ort": [
+    4736.2,
+    6997.8,
+    474.9
+   ],
+   "felder_von": 8660,
+   "felder": 3
+  },
+  {
+   "kurz": "e01a023",
+   "datei": 0,
+   "ort": [
+    6225.3,
+    4440.6,
+    492.5
+   ],
+   "felder_von": 8663,
+   "felder": 83
+  },
+  {
+   "kurz": "e01a024",
+   "datei": 0,
+   "ort": [
+    6600.4,
+    5634.6,
+    780.1
+   ],
+   "felder_von": 8746,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a025",
+   "datei": 0,
+   "ort": [
+    6715.2,
+    5394.2,
+    593.1
+   ],
+   "felder_von": 8761,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a026",
+   "datei": 0,
+   "ort": [
+    5769.3,
+    4793.4,
+    524.5
+   ],
+   "felder_von": 8776,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a027",
+   "datei": 0,
+   "ort": [
+    5680.8,
+    4468.7,
+    190.4
+   ],
+   "felder_von": 8792,
+   "felder": 21
+  },
+  {
+   "kurz": "e01a028",
+   "datei": 0,
+   "ort": [
+    5796.7,
+    4579.6,
+    393.6
+   ],
+   "felder_von": 8813,
+   "felder": 6
+  },
+  {
+   "kurz": "e01a029",
+   "datei": 0,
+   "ort": [
+    5713.2,
+    4620.3,
+    311.1
+   ],
+   "felder_von": 8819,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a030",
+   "datei": 0,
+   "ort": [
+    6147.0,
+    4496.3,
+    506.0
+   ],
+   "felder_von": 8827,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a031",
+   "datei": 0,
+   "ort": [
+    6258.3,
+    4308.5,
+    291.7
+   ],
+   "felder_von": 8838,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a032",
+   "datei": 0,
+   "ort": [
+    5727.3,
+    4790.8,
+    498.4
+   ],
+   "felder_von": 8846,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a033",
+   "datei": 0,
+   "ort": [
+    6435.1,
+    4450.7,
+    588.2
+   ],
+   "felder_von": 8855,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a034",
+   "datei": 0,
+   "ort": [
+    5916.1,
+    4403.4,
+    218.4
+   ],
+   "felder_von": 8869,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a035",
+   "datei": 0,
+   "ort": [
+    6375.2,
+    4465.8,
+    602.0
+   ],
+   "felder_von": 8877,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a036",
+   "datei": 0,
+   "ort": [
+    6429.9,
+    5652.8,
+    692.8
+   ],
+   "felder_von": 8881,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a037",
+   "datei": 0,
+   "ort": [
+    5759.0,
+    4676.4,
+    367.1
+   ],
+   "felder_von": 8888,
+   "felder": 5
+  }
+ ],
+ "waende": [
+  {
+   "name": "Stawamus Chief, Nordwand",
+   "wand": "e01a000",
+   "mitte": [
+    6132.4,
+    4370.3,
+    344.1
+   ],
+   "blick_grad": 0,
+   "breite": 952,
+   "hoehe": 504,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Stawamus Chief, Nordwestwand",
+   "wand": "e01a001",
+   "mitte": [
+    5472.9,
+    5019.4,
+    340.2
+   ],
+   "blick_grad": 0,
+   "breite": 1228,
+   "hoehe": 536,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Stawamus Chief, Nordwestwand 2",
+   "wand": "e01a002",
+   "mitte": [
+    7374.6,
+    3365.4,
+    359.6
+   ],
+   "blick_grad": 0,
+   "breite": 824,
+   "hoehe": 340,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Stawamus Chief, Nordwestwand 4",
+   "wand": "e01a004",
+   "mitte": [
+    7981.9,
+    2846.4,
+    406.9
+   ],
+   "blick_grad": 0,
+   "breite": 392,
+   "hoehe": 232,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Stawamus Chief, Nordwand 2",
+   "wand": "e01a006",
+   "mitte": [
+    6627.4,
+    4256.2,
+    390.3
+   ],
+   "blick_grad": 0,
+   "breite": 392,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Stawamus Chief, Nordwestwand 11",
+   "wand": "e01a023",
+   "mitte": [
+    6225.3,
+    4440.6,
+    492.5
+   ],
+   "blick_grad": 0,
+   "breite": 372,
+   "hoehe": 384,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  }
+ ],
+ "felder": 8893,
+ "felder_gelaende": 7461,
+ "routen": 13,
+ "bau": {
+  "sekunden": 85,
+  "speicher_mb": 1328,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 7461,
+    "nf": 8893,
+    "nw": 38,
+    "sekunden": 82,
+    "speicher_mb": 1328
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

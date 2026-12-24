@@ -1155,6 +1155,17 @@
   "version": 1
  },
  {
+  "nr": 131,
+  "ordner": "massiv_131_squamish_sea_to_sky",
+  "name": "Squamish / Sea-to-Sky",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 8893,
+  "routen": 13,
+  "mb": 4.4,
+  "version": 1
+ },
+ {
   "nr": 132,
   "ordner": "massiv_132_tahquitz",
   "name": "Tahquitz",

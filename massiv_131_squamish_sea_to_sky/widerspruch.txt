@@ -1,0 +1,16 @@
+Widersprüche im Massiv 131, 8893 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     30  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 750 (x 7948, y 2980) 533 bis 540 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 2610 (x 7223, y 4154) 401 bis 420 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 4562 (x 5082, y 5308) 65 bis 83 m, 42 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 6506 (x 5801, y 6228) 680 bis 696 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 7457 (x 5564, y 7008) 659 bis 664 m, 47 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     88  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 444 (x 8674, y 2832) 193 bis 223 m, 45 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 3177 (x 5479, y 4535) 125 bis 182 m, 45 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 5552 (x 5548, y 5812) 393 bis 397 m, 44 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 7885 (x 5469, y 4974) 290 bis 342 m, 85 Grad, Quergang, Boden Fels, Fels 7, Eis 0, Griffe 1, Haken 1, Lager 0
+             Feld 8786 (x 5745, y 4830) 514 bis 554 m, 55 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 1
+HINWEIS        Route Squamish Buttress (South Arete) geht zwischendurch 175 m bergab
+WIDERSPRUCHSFREI: ja
