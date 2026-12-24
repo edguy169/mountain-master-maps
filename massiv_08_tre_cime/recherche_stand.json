@@ -1,0 +1,632 @@
+{
+"ATTEMPT_MONTE_CIVETTA_1924_015": {
+"kopf": "774d4cabeb17e4a1",
+"linie": "e2d448737525945d",
+"werte": "c16bf44c9e109879"
+},
+"ATTEMPT_TRE_CIME_DI_LAVAREDO_1932_014": {
+"kopf": "73911ed1ce27f4d4",
+"linie": "521913b7de8ac65a",
+"werte": "9e52c3093d3e947c"
+},
+"MM_NEU_ANTELAO_ABSTIEG": {
+"kopf": "5085f130fb755c6b",
+"linie": "a5bcab52337506b8",
+"werte": "141c40fdee952b73"
+},
+"MM_NEU_ANTELAO_LEICHTESTER_WEG": {
+"kopf": "2deeb1b0203d62e4",
+"linie": "a5bcab52337506b8",
+"werte": "141c40fdee952b73"
+},
+"MM_NEU_CIMA_SCOTONI_ABSTIEG": {
+"kopf": "3e25d7235a0a1239",
+"linie": "98294be776951ff2",
+"werte": "9d53f8c4c6188133"
+},
+"MM_NEU_CIMA_SCOTONI_AGOGE_2012": {
+"kopf": "5e4031587298efaf",
+"linie": "25770042d2e0301f",
+"werte": "aae82c0ae0825501"
+},
+"MM_NEU_CIMA_SCOTONI_HYPERSCOTONI_1984": {
+"kopf": "ac546693781195a4",
+"linie": "2fcb10470152f7e6",
+"werte": "bbaf74b82b3e71ee"
+},
+"MM_NEU_CIMA_SCOTONI_LEICHTESTER_WEG": {
+"kopf": "336d5cf669dbffaa",
+"linie": "b80375b66cf8e821",
+"werte": "9d53f8c4c6188133"
+},
+"MM_NEU_CINQUE_TORRI_ABSTIEG": {
+"kopf": "d054b824226ec500",
+"linie": "80bf107967fa3e72",
+"werte": "d9be6494a5e54715"
+},
+"MM_NEU_CINQUE_TORRI_BARANCIO_NORDWESTKANTE_1934": {
+"kopf": "c99a45296bbd8ad0",
+"linie": "40fc72dcf2acd40d",
+"werte": "35a9986690a8eded"
+},
+"MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG": {
+"kopf": "9e6dd715d0859e31",
+"linie": "577027b260fed7dc",
+"werte": "d9be6494a5e54715"
+},
+"MM_NEU_CINQUE_TORRI_VIA_DELLE_GUIDE_1930": {
+"kopf": "058935e6f3b677b0",
+"linie": "5c840e07ca775f66",
+"werte": "cad5b381947b65f6"
+},
+"MM_NEU_CINQUE_TORRI_VIA_FINLANDIA_1959": {
+"kopf": "504d7ef67e5be626",
+"linie": "a4d3a63e4e8c9f9a",
+"werte": "47574c1bbb96f3fa"
+},
+"MM_NEU_CINQUE_TORRI_VIA_MIRIAM_1927": {
+"kopf": "44a820cbfd021385",
+"linie": "8c2a203bca41c2ba",
+"werte": "a5eb601f2699a8ff"
+},
+"MM_NEU_MONTE_CIVETTA_ABSTIEG": {
+"kopf": "30bf586f4168647b",
+"linie": "bbabebe56ebdd98a",
+"werte": "a611f48502b3d420"
+},
+"MM_NEU_MONTE_CIVETTA_LEICHTESTER_WEG": {
+"kopf": "897005c9ae4ba5ea",
+"linie": "2db4bb70b4fe6205",
+"werte": "a611f48502b3d420"
+},
+"MM_NEU_MONTE_CRISTALLO_ABSTIEG": {
+"kopf": "3a1349c46b8e072a",
+"linie": "4899276017ee3726",
+"werte": "aa9ef55ce9ece0e9"
+},
+"MM_NEU_MONTE_CRISTALLO_LEICHTESTER_WEG": {
+"kopf": "0350596cbb346cd1",
+"linie": "4899276017ee3726",
+"werte": "aa9ef55ce9ece0e9"
+},
+"MM_NEU_MONTE_PELMO_ABSTIEG": {
+"kopf": "fa8b83e74e9afbb7",
+"linie": "9b7ebb92745eae84",
+"werte": "6d0fba025aaea86e"
+},
+"MM_NEU_MONTE_PELMO_LEICHTESTER_WEG": {
+"kopf": "93864e1ad55d8358",
+"linie": "9b7ebb92745eae84",
+"werte": "6d0fba025aaea86e"
+},
+"MM_NEU_SORAPISS_ABSTIEG": {
+"kopf": "660909a5c0cb7d77",
+"linie": "22dddba7a8168643",
+"werte": "f65ee38759d58d27"
+},
+"MM_NEU_SORAPISS_LEICHTESTER_WEG": {
+"kopf": "e1b7152e3734978f",
+"linie": "22dddba7a8168643",
+"werte": "f65ee38759d58d27"
+},
+"MM_NEU_TOFANA_DI_MEZZO_ABSTIEG": {
+"kopf": "9d299c0370ef520f",
+"linie": "1ab77057bd7ed22d",
+"werte": "488ad47860c8fed0"
+},
+"MM_NEU_TOFANA_DI_MEZZO_LEICHTESTER_WEG": {
+"kopf": "9eb95490286f836b",
+"linie": "1ab77057bd7ed22d",
+"werte": "488ad47860c8fed0"
+},
+"MM_NEU_TOFANA_DI_ROZES_ABSTIEG": {
+"kopf": "dec3d17f754bbbd5",
+"linie": "2c28504e53c9c9da",
+"werte": "5e8815277929e545"
+},
+"MM_NEU_TOFANA_DI_ROZES_LEICHTESTER_WEG": {
+"kopf": "e8b55bc848b947e3",
+"linie": "2c28504e53c9c9da",
+"werte": "5e8815277929e545"
+},
+"MM_NEU_TORRE_TRIESTE_ABSTIEG": {
+"kopf": "dfce9be2b444944d",
+"linie": "2d0396013ac34163",
+"werte": "1b74083ec770c961"
+},
+"MM_NEU_TORRE_TRIESTE_LEICHTESTER_WEG": {
+"kopf": "8f2f529577169084",
+"linie": "ea19f868459ad96a",
+"werte": "1b74083ec770c961"
+},
+"MM_NEU_TRE_CIME_DI_LAVAREDO_ABSTIEG": {
+"kopf": "6ea2b4de41b5f369",
+"linie": "4c6a9419f22959ea",
+"werte": "9920cfe98ff1e4bf"
+},
+"MM_NEU_TRE_CIME_DI_LAVAREDO_LEICHTESTER_WEG": {
+"kopf": "6965ff0df3e39b29",
+"linie": "4c6a9419f22959ea",
+"werte": "9920cfe98ff1e4bf"
+},
+"ROUTE_ANTELAO_NORMAL_ROUTE_VIA_LA_BALA_AND_LE_LASTE": {
+"kopf": "9c5e17c91e87ad8f",
+"linie": "68283f5df8b24c69",
+"werte": "141c40fdee952b73"
+},
+"ROUTE_ANTELAO_NORTH_RIDGE": {
+"kopf": "cfd706bc9fb4bc15",
+"linie": "a50f22728ddc0650",
+"werte": "df73999a20f4f5b5"
+},
+"ROUTE_CIMA_SCOTONI_LACEDELLI_ROUTE": {
+"kopf": "121bda587b58af0d",
+"linie": "7f5821a7433fce66",
+"werte": "7996c8ab8821a54f"
+},
+"ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_FACHIRI": {
+"kopf": "a44a77a8e55cd662",
+"linie": "dd11a7e2d72c1681",
+"werte": "8fc88feecaad29ae"
+},
+"ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_SKOTONATA_GALATIKA": {
+"kopf": "2283ab2e62e9bb54",
+"linie": "b1f0a41d4c0ea60e",
+"werte": "53e030637c3a932e"
+},
+"ROUTE_CINQUE_TORRI_CINQUE_TORRI_CLASSIC_TOWER_CLIMBING_CIRCUIT": {
+"kopf": "e6b0fc4b7d4b59c3",
+"linie": "0e01100bc462bdcc",
+"werte": "d2db144fcde66e16"
+},
+"ROUTE_MONTE_CIVETTA_CAPTAIN_SKYHOOK": {
+"kopf": "507a0f3db4883fd5",
+"linie": "38fc7f00b913bb52",
+"werte": "0e24e1590445c9bd"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_ANDRICH_FA": {
+"kopf": "609968f922d136f7",
+"linie": "6dda992719a943f7",
+"werte": "09dffada58f483be"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_COMICI_BENEDETTI": {
+"kopf": "a561608761d59daf",
+"linie": "b38c472cbf3b95da",
+"werte": "2e2c8c7821fdff2f"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_DIRECT_MARTINI_LEONI_TRANQUILLINI": {
+"kopf": "2ecb316d45fe0885",
+"linie": "891379dbf8103c21",
+"werte": "f5f8852578c18b11"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_G_NTHER_MESSNER_GED_CHTNISWEG": {
+"kopf": "bd0ce52012a9e96e",
+"linie": "53f9251bf38646a9",
+"werte": "09dffada58f483be"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PHILIPP_FLAMM": {
+"kopf": "50852b1348100ec1",
+"linie": "d99f4c2cbff76ac5",
+"werte": "8409c426382e7dc2"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PIUSSI_SORGATO_MAZEAUD": {
+"kopf": "75918ded6752d7ba",
+"linie": "608d62a16502984b",
+"werte": "f05c76ccd0ee2eeb"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_SOLLEDER_LETTENBAUER": {
+"kopf": "3339e6438c5ae5ec",
+"linie": "6124ec8a8370a6a0",
+"werte": "bc747cd216db0457"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_AGORDINI": {
+"kopf": "269c7c98eb119215",
+"linie": "c346a1d1488fe250",
+"werte": "7e1bc9681fe457bd"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_INGLESI": {
+"kopf": "e833bccfb8d78fed",
+"linie": "567f31ec77063074",
+"werte": "ce20051abca6a532"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEGLI_ITALIANI": {
+"kopf": "fd39d67e8f2e1811",
+"linie": "8c086c790355a370",
+"werte": "ae87bad0f184b761"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_DEI_TEDESCHI_HAUPT_LOMPEL": {
+"kopf": "ef7eac349587e054",
+"linie": "2f7b0469c8e53d2b",
+"werte": "62c55588455c3bce"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_VIA_STEWART": {
+"kopf": "0f8a81aaacaafe1d",
+"linie": "c4ef40cc2f94eb33",
+"werte": "b59398ba50068619"
+},
+"ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_WEG_DER_FREUNDE": {
+"kopf": "6619e0891ec905fd",
+"linie": "e16ffe765e0d4a83",
+"werte": "7c27bb851effd0d5"
+},
+"ROUTE_MONTE_CIVETTA_PICCOLA_CIVETTA_NORTH_FACE_ARGENTO_VIVO": {
+"kopf": "f76226be1e53d9ce",
+"linie": "8509ec83f8db72f7",
+"werte": "aaa10bba4f81791d"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_ASTE_SUSATTI": {
+"kopf": "daf48aed5d6ae654",
+"linie": "34c7c8cc389c86f6",
+"werte": "d6292cf01463cfdd"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_BEBAK_FERENSKI_KOWALEWSKI": {
+"kopf": "f8da03dbcda24ac7",
+"linie": "03c45ea598cf8176",
+"werte": "f8442222f65fbd0d"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_CIVETTA_CAPITANI_DI_VENTURA": {
+"kopf": "695d88be650ef401",
+"linie": "2eb400e2301fc76a",
+"werte": "8da11ff8d3e805d7"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_TISSI_COLONNE_DERCOLE": {
+"kopf": "0fb2bcea52cd1173",
+"linie": "c238dbf475bc1e43",
+"werte": "54dc912e319fb28d"
+},
+"ROUTE_MONTE_CIVETTA_PUNTA_TISSI_KEIN_REST_VON_SEHNSUCHT": {
+"kopf": "1e72fd21ecb1992b",
+"linie": "fe84d63ecdf1af90",
+"werte": "ff1543b8d338984e"
+},
+"ROUTE_MONTE_CRISTALLO_SOUTHEAST_FACE_SOUTH_RIDGE_NORMAL_ROUTE": {
+"kopf": "241d0ade8adf4625",
+"linie": "4d4152e45c341c15",
+"werte": "aa9ef55ce9ece0e9"
+},
+"ROUTE_MONTE_PELMO_BALL_LEDGE_VIA_NORMALE": {
+"kopf": "eabd8cd22790e36e",
+"linie": "fd098c1074458f69",
+"werte": "6d0fba025aaea86e"
+},
+"ROUTE_MONTE_PELMO_NORTHWEST_RIDGE_CASARA_VISENTIN": {
+"kopf": "a448ae5978af2e71",
+"linie": "50bb78fe7f359ad7",
+"werte": "d293a0538ecfbd90"
+},
+"ROUTE_MONTE_PELMO_NORTH_FACE_NORTH_SPUR_SIMON_ROSSI": {
+"kopf": "3b68dda2bebe6e82",
+"linie": "22d649494569a374",
+"werte": "20d8b6373a5ed309"
+},
+"ROUTE_MONTE_PELMO_NORTH_FACE_PELMOON": {
+"kopf": "65a9bee14369a49d",
+"linie": "a854d23dad11b0e3",
+"werte": "b4d63a0332445125"
+},
+"ROUTE_MONTE_PELMO_SOUTHWEST_FACE_DIRETTA_SUD_OVEST": {
+"kopf": "4a56edf9d9bb7afe",
+"linie": "7ff51ca390826431",
+"werte": "40e917ef099ca742"
+},
+"ROUTE_SORAPISS_MUELLER_ROUTE": {
+"kopf": "6b6a8d7d66adb5d8",
+"linie": "69dfe6850d70c699",
+"werte": "678e41c4c117d673"
+},
+"ROUTE_SORAPISS_NORMAL_ROUTE": {
+"kopf": "6a1b05d0dd329ef8",
+"linie": "7f77fa3f1e9762cc",
+"werte": "f65ee38759d58d27"
+},
+"ROUTE_TOFANA_DI_MEZZO_DIBONA_DIRETTISSIMA": {
+"kopf": "accc6b96a29588bf",
+"linie": "8e4bbaafbadeabd5",
+"werte": "f0b3e21085cbbe8f"
+},
+"ROUTE_TOFANA_DI_MEZZO_FALCONE_E_BORSELLINO_EAST_FACE": {
+"kopf": "b36afcb3c0764389",
+"linie": "0f03d5668020a3a1",
+"werte": "ae6b61e10bca3c12"
+},
+"ROUTE_TOFANA_DI_MEZZO_FORMENTON_LAMON_TRAVERSE_FROM_TOFANA_DI_DENTRO": {
+"kopf": "758f9d9b226b0fcd",
+"linie": "36d9e0e5e50efe27",
+"werte": "13f733db65165d1b"
+},
+"ROUTE_TOFANA_DI_MEZZO_HISTORIC_NORMAL_ROUTE_FROM_RIFUGIO_GIUSSANI": {
+"kopf": "2ecfdab3900aaa7f",
+"linie": "7cfb72e72d62dc0c",
+"werte": "488ad47860c8fed0"
+},
+"ROUTE_TOFANA_DI_MEZZO_LA_STORIA_E_FINITA_EAST_FACE": {
+"kopf": "9f3f2fa2b338c939",
+"linie": "b6f9559298aac2b3",
+"werte": "e1f9fd5784961b60"
+},
+"ROUTE_TOFANA_DI_MEZZO_OLIVIERI_AGLIO_PUNTA_ANNA_VIA_FERRATA": {
+"kopf": "8aff87481302ed15",
+"linie": "7fa04827a0f43ad7",
+"werte": "43ccb8dc07c97c4c"
+},
+"ROUTE_TOFANA_DI_MEZZO_VIA_DEGLI_SCOIATTOLI_EAST_FACE": {
+"kopf": "a9987917f5ff7e12",
+"linie": "a97fe1f1634e0a4e",
+"werte": "bd09fecd1794afc1"
+},
+"ROUTE_TOFANA_DI_ROZES_COSTANTINI_APOLLONIO": {
+"kopf": "0309ebf963b79c88",
+"linie": "071d1e1db563b229",
+"werte": "ca6f5bd30c91d4c3"
+},
+"ROUTE_TOFANA_DI_ROZES_COSTANTINI_GHEDINA": {
+"kopf": "1d1bc489b3fac5e0",
+"linie": "46b61d1a0c413a7f",
+"werte": "ed846cd337f5ae6c"
+},
+"ROUTE_TOFANA_DI_ROZES_EY_DE_NET": {
+"kopf": "ad6828d05228c6d7",
+"linie": "b722a87d5b51dbee",
+"werte": "fbe222b3c5894e3c"
+},
+"ROUTE_TOFANA_DI_ROZES_GIOVANNI_LIPELLA_VIA_FERRATA": {
+"kopf": "f471bfaa6c419262",
+"linie": "dee281352082ce1a",
+"werte": "081f69d4cb49ba07"
+},
+"ROUTE_TOFANA_DI_ROZES_NEVER_GIVE_UP": {
+"kopf": "c545fd746f3308c5",
+"linie": "1f2832b8b2a8255d",
+"werte": "a93a98ea10696315"
+},
+"ROUTE_TOFANA_DI_ROZES_NORTHEAST_FLANK_NORMAL_ROUTE": {
+"kopf": "81831e127177957e",
+"linie": "906a5311ab43a327",
+"werte": "5e8815277929e545"
+},
+"ROUTE_TOFANA_DI_ROZES_PAOLO_VI": {
+"kopf": "e6913b960cd80534",
+"linie": "fda41c242c1b2f42",
+"werte": "ea24fb592ee689a8"
+},
+"ROUTE_TOFANA_DI_ROZES_PRIMO_SPIGOLO": {
+"kopf": "5ad7aaf8e7cc8e20",
+"linie": "8546358e571aa1ac",
+"werte": "1062ed0af2f337b8"
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_A_40_ANNI_DELLA_CIMA": {
+"kopf": "87457fb16f3f77a4",
+"linie": "5e0f5f93899580ca",
+"werte": "c80ece2e2e176e37"
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_COMPAGNI_DI_MERENDA": {
+"kopf": "a1a0792ee6a30cde",
+"linie": "65d387db15a29b1f",
+"werte": "f96c09cc0894b9d6"
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_DIMAI_EOETVOES": {
+"kopf": "40b875062e98ca4e",
+"linie": "bb734b26cf2591d3",
+"werte": "c13458f92fadf2df"
+},
+"ROUTE_TOFANA_DI_ROZES_SOUTH_FACE_LA_LUX": {
+"kopf": "412f16877a88cb1a",
+"linie": "968e57acc87b6ae4",
+"werte": "0d410599da230665"
+},
+"ROUTE_TORRE_TRIESTE_CARLESSOSANDRI_SOUTH_FACE": {
+"kopf": "f128b56e5f9b7cb6",
+"linie": "4fcfd4fa0ad6556a",
+"werte": "5a04c84d1c76ec09"
+},
+"ROUTE_TORRE_TRIESTE_CASSINRATTI_SOUTHEAST_EDGE": {
+"kopf": "43e4699286f4df3b",
+"linie": "93ed276904969971",
+"werte": "ace93ca07422f023"
+},
+"ROUTE_TORRE_TRIESTE_CASTIGLIONIKAHN_SOUTH_FACE": {
+"kopf": "7c2e042677a2817a",
+"linie": "3adafe5a8aebdf27",
+"werte": "3db06bbb0637efd2"
+},
+"ROUTE_TORRE_TRIESTE_DELLOROGIUDICILONGONI": {
+"kopf": "c375976bb1775c64",
+"linie": "0b711cf24f1f820d",
+"werte": "d126a3c5262a3eb1"
+},
+"ROUTE_TORRE_TRIESTE_EAST_FACE_DONNAFUGATA": {
+"kopf": "f7a0580bbb784662",
+"linie": "58d3e60562a4d354",
+"werte": "8e0e26fbe0ea4af0"
+},
+"ROUTE_TORRE_TRIESTE_PIUSSIREDAELLI_DIRETTISSIMA": {
+"kopf": "a3d1edc06d65f520",
+"linie": "d8383f6d147c7c45",
+"werte": "ac9b59cd4f085444"
+},
+"ROUTE_TORRE_TRIESTE_SOUTHWEST_FACE_PATRICK_BERHAULT": {
+"kopf": "25d202fa7866e285",
+"linie": "cc916534efdcd9b6",
+"werte": "8a1dd1f4907318df"
+},
+"ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTHWEST_EDGE": {
+"kopf": "0117eb367ba80e87",
+"linie": "bde60e68a6cefeb5",
+"werte": "c091e6600dd64d8b"
+},
+"ROUTE_TORRE_TRIESTE_TISSIANDRICH_SOUTH_FACE": {
+"kopf": "2260b0962ac1c8a8",
+"linie": "146c09826c37f933",
+"werte": "33fc0a37570c9e07"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_AU_MILIEU_DE_NULLE_PART": {
+"kopf": "0bc26f79c726e118",
+"linie": "66f08b596a260ca7",
+"werte": "49fde875730def18"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_BAUR_ROOF": {
+"kopf": "5051d185b36785c1",
+"linie": "786b1a992da43675",
+"werte": "f227cb4262023c9a"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_DIBONA_EDGE": {
+"kopf": "4936133cf7c36c21",
+"linie": "6ef6e9fd9aaa3352",
+"werte": "2f4461f9d400799b"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_D_LFER_ROUTE": {
+"kopf": "02103a8ace396923",
+"linie": "2c70fd163da45735",
+"werte": "7ce6d65cfe5167d7"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE": {
+"kopf": "62d49203a74b444a",
+"linie": "464e79edda9970cc",
+"werte": "9920cfe98ff1e4bf"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_CAMILLOTTO_PELLISSIER": {
+"kopf": "17ff9cfef6b19e65",
+"linie": "69be1aaaf2b82072",
+"werte": "179253bc3478cf49"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI": {
+"kopf": "50e0c2e3e1adba57",
+"linie": "4519b24bbc65e0bf",
+"werte": "c5b8b04151736a7a"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_VIA_DEGLI_SPAGNOLI": {
+"kopf": "9499c8723df7b214",
+"linie": "66752705b11fea8e",
+"werte": "26967b72c37b41b5"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_AKUT": {
+"kopf": "989b6792ad888d9c",
+"linie": "36c786c8d504d450",
+"werte": "9741b815560aaf69"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_ALPENLIEBE": {
+"kopf": "aacad5d0e262a960",
+"linie": "a5467a3e3fe77fee",
+"werte": "ac7542f3fcb06636"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_BELLAVISTA": {
+"kopf": "f2ec26896231b63f",
+"linie": "01e535768a82720b",
+"werte": "48d6680b42e406f0"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE": {
+"kopf": "9978e075de94ebd5",
+"linie": "f75daf3c4626d7e5",
+"werte": "cfb502071b0f3b31"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER": {
+"kopf": "d833bb58ab7194e3",
+"linie": "cb77bead8fc81d17",
+"werte": "a9aa735356b464ec"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_NORTH_FACE_CASSIN_RATTI": {
+"kopf": "6e15ee49af4eaf85",
+"linie": "b0896af13220ce67",
+"werte": "3886710111e1fe24"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_PAN_AROMA": {
+"kopf": "1c3a157b82d82fab",
+"linie": "b0b0772263e46bd8",
+"werte": "e690ea822d53bd12"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_SPIGOLO_DEGLI_SCOIATTOLI": {
+"kopf": "4ea466991aa4705f",
+"linie": "63a3dd539673e02b",
+"werte": "0047362f86bcfd77"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_ITALIANI": {
+"kopf": "0a570cd424bdc73f",
+"linie": "e68a2fbc9103691e",
+"werte": "a1bb2ab67ff20f21"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_SVIZZERI": {
+"kopf": "9f8ce21e39a416df",
+"linie": "fb760582344f8665",
+"werte": "e81ba5d74fcbf8aa"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_GUIDES_ROUTE": {
+"kopf": "88f2d581587d2731",
+"linie": "1bb2106726ec80f1",
+"werte": "096198324858a3e8"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLA_YELLOW_EDGE": {
+"kopf": "ae3278898823299f",
+"linie": "346cab4b15529c09",
+"werte": "6f8111c47cf33dd1"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_CASSIN_ROUTE": {
+"kopf": "a17ae091fc217a75",
+"linie": "a816ef87ae1c0408",
+"werte": "fe180bb4a081c812"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE": {
+"kopf": "23a18203d616fafe",
+"linie": "c88dadc692dc79e0",
+"werte": "59fe3ba869e6366e"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_CLAUDIO_BARBIER_MEMORIAL_ROUTE": {
+"kopf": "a9e96989be7c025d",
+"linie": "952e3626c822b424",
+"werte": "31e7610aa7a94b44"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_DAS_PHANTOM_DER_ZINNE": {
+"kopf": "f6fef41ff1edf81b",
+"linie": "02854435438ce0f2",
+"werte": "ae784b677e069fe6"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_FOREVER_YOUNG_MAROS_CERVIENKA_MEMORIAL_ROUTE": {
+"kopf": "7754de7e3423fcc1",
+"linie": "2de69ce085bee599",
+"werte": "e6ec5b62255f03bd"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_ISO_2000": {
+"kopf": "c3f52ce26f21a58d",
+"linie": "4d8cbb163493fdd6",
+"werte": "b86e9cd022e2aab9"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_LE_VOCI_DEL_CORO": {
+"kopf": "d6cf07cf852f9cb3",
+"linie": "fb3e58c6ebc5e68f",
+"werte": "d16d70618ec9f0cc"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_MOC_MISLI": {
+"kopf": "63e0a6f0816274d7",
+"linie": "d879e1826e31a6a4",
+"werte": "6e4def3eb84c156e"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_PROJECT_FEAR": {
+"kopf": "0a2556b313d6fdaa",
+"linie": "5f18d67702f95e4f",
+"werte": "ce8091d63a893d52"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_ROBINSON_CRUSOE": {
+"kopf": "950ee7049434b6ae",
+"linie": "77002ef2ad340d12",
+"werte": "346605eeee9221a4"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_SPACE_VERTIGO": {
+"kopf": "f2510f9abbc763e1",
+"linie": "fe2b09483cd37202",
+"werte": "b93fe11865a9012a"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_SPECCHIO_DI_MONICA": {
+"kopf": "75ba23f37323ce2b",
+"linie": "9e04fe78ae454db9",
+"werte": "e768f2cd5c920a3f"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_VRATA_MODROSTI": {
+"kopf": "88f6d4bcd83231d1",
+"linie": "55dad0059a5d97ef",
+"werte": "c84b4f8f8377697f"
+},
+"ROUTE_TRE_CIME_DI_LAVAREDO_YELLOWSTONE": {
+"kopf": "6e7076128b253948",
+"linie": "ff3e0ba7c43441b2",
+"werte": "d097f5ead7a0f899"
+}
+}

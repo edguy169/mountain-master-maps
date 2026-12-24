@@ -1,0 +1,19 @@
+Widersprüche im Massiv 8, 612230 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    365  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 867 (x 15034, y 16632) 1892 bis 1918 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 175609 (x 22227, y 28071) 1854 bis 1897 m, 61 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 262112 (x 7582, y 21995) 1837 bis 1847 m, 47 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 340731 (x 33040, y 12807) 2191 bis 2213 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 604950 (x 18230, y 46318) 2274 bis 2282 m, 39 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    168  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 7705 (x 16330, y 18652) 1712 bis 1735 m, 61 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 109301 (x 16227, y 41039) 3024 bis 3068 m, 68 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
+             Feld 342111 (x 34353, y 13218) 2949 bis 2964 m, 50 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 1, Lager 0
+             Feld 483946 (x 16410, y 40648) 2894 bis 2918 m, 54 Grad, Steiles und dünnes Eis, Boden Fels, Fels 4, Eis 5, Griffe 4, Haken 0, Lager 1
+             Feld 602733 (x 16032, y 26206) 2246 bis 2282 m, 84 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Traverse über die Tofana di Dentro zur Tofana di Mezzo, Klettersteige Formenton und Lamon geht zwischendurch 165 m bergab
+HINWEIS        Route Argento Vivo durch die Nordwand der Piccola Civetta geht zwischendurch 180 m bergab
+HINWEIS        Route Leichtester Weg, Normalweg über die Ostseite und den Sentiero Tivàn geht zwischendurch 171 m bergab
+HINWEIS        Route Leichtester Weg, Normalweg über die Forcella Cozzi und den Cozzi-Kamin geht zwischendurch 166 m bergab
+WIDERSPRUCHSFREI: ja

@@ -55,6 +55,17 @@
   "version": 1
  },
  {
+  "nr": 8,
+  "ordner": "massiv_08_tre_cime",
+  "name": "Dolomiten, Tre Cime di Lavaredo",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 612230,
+  "routen": 126,
+  "mb": 163.2,
+  "version": 1
+ },
+ {
   "nr": 9,
   "ordner": "massiv_09_yosemite",
   "name": "Yosemite-Tal",
