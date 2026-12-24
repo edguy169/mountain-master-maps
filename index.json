@@ -1595,6 +1595,17 @@
   "version": 1
  },
  {
+  "nr": 191,
+  "ordner": "massiv_191_rwenzori",
+  "name": "Rwenzori",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 88209,
+  "routen": 45,
+  "mb": 20.8,
+  "version": 1
+ },
+ {
   "nr": 193,
   "ordner": "massiv_193_western_kokshaal_too",
   "name": "Western Kokshaal-Too",

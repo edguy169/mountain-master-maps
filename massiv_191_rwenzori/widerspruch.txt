@@ -1,0 +1,18 @@
+Widersprüche im Massiv 191, 88209 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 45144 (x 13586, y 20761) 3773 bis 3819 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 48021 (x 10270, y 21615) 4031 bis 4059 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 49635 (x 3856, y 22109) 2688 bis 2721 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    156  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 639 (x 5917, y 9500) 2811 bis 2828 m, 45 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 14215 (x 8964, y 13504) 4527 bis 4559 m, 31 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 16593 (x 9208, y 14064) 4456 bis 4482 m, 32 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 74666 (x 11225, y 8432) 4593 bis 4626 m, 37 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 87849 (x 3928, y 20560) 2594 bis 2642 m, 68 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Kraepelin-Spitze und Westgrat (Belgier 1932) geht zwischendurch 733 m bergab
+HINWEIS        Route Sella Peak vom Freshfield-Pass geht zwischendurch 158 m bergab
+HINWEIS        Route Westgrat vom Freshfield-Pass über Stairs Peak geht zwischendurch 161 m bergab
+HINWEIS        Route Weismann Peak (Humphreys und Oliver) geht zwischendurch 160 m bergab
+HINWEIS        Route Von Süden über den Kilembe-Weg geht zwischendurch 561 m bergab
+WIDERSPRUCHSFREI: ja
