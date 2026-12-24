@@ -1309,6 +1309,17 @@
   "version": 1
  },
  {
+  "nr": 176,
+  "ordner": "massiv_176_sudirman_range",
+  "name": "Sudirman Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 29358,
+  "routen": 16,
+  "mb": 7.3,
+  "version": 1
+ },
+ {
   "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_nevado_de_toluca",
   "name": "Central Mexican Volcanoes, Nevado de Toluca",
