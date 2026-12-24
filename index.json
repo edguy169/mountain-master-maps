@@ -946,6 +946,17 @@
   "version": 1
  },
  {
+  "nr": 153,
+  "ordner": "massiv_153_krakauer_jura",
+  "name": "Krakauer Jura",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 351,
+  "routen": 12,
+  "mb": 0.8,
+  "version": 1
+ },
+ {
   "nr": 163,
   "ordner": "massiv_163_cordillera_huayhuash",
   "name": "Cordillera Huayhuash",

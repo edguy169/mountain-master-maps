@@ -1,0 +1,44 @@
+[
+{
+"art": "gipfel",
+"name": "Turnia Kukuczki",
+"x": 342.0,
+"y": 432.0,
+"z": 397,
+"feld": 318,
+"hoehe_echt": 397,
+"hoehe_modell": 396,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Turnia nad Kaskadami",
+"x": 3484.0,
+"y": 5204.0,
+"z": 449,
+"feld": 333,
+"hoehe_echt": 449,
+"hoehe_modell": 449,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Skała z Mysim Trawersem",
+"x": 3513.0,
+"y": 5221.0,
+"z": 449,
+"feld": 346,
+"hoehe_echt": 449,
+"hoehe_modell": 449,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+}
+]
