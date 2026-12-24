@@ -34,17 +34,6 @@
  },
  {
   "nr": 6,
-  "ordner": "massiv_06_eiger_moench_jungfrau",
-  "name": "Eiger, Mönch und Jungfrau",
-  "art": "Massiv",
-  "welle": 1,
-  "felder": 753495,
-  "routen": 212,
-  "mb": 182.5,
-  "version": 1
- },
- {
-  "nr": 6,
   "ordner": "massiv_06_bluemlisalp",
   "name": "Blüemlisalp, Balmhorn und Wildstrubel",
   "art": "Massiv",
@@ -53,6 +42,17 @@
   "routen": 38,
   "mb": 115.2,
   "version": 2
+ },
+ {
+  "nr": 6,
+  "ordner": "massiv_06_eiger_moench_jungfrau",
+  "name": "Eiger, Mönch und Jungfrau",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 753495,
+  "routen": 212,
+  "mb": 182.5,
+  "version": 1
  },
  {
   "nr": 9,
@@ -75,6 +75,28 @@
   "routen": 343,
   "mb": 28.5,
   "version": 2
+ },
+ {
+  "nr": 14,
+  "ordner": "massiv_14_deborah",
+  "name": "Alaska Range, Mount Deborah",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 264595,
+  "routen": 27,
+  "mb": 36.3,
+  "version": 1
+ },
+ {
+  "nr": 14,
+  "ordner": "massiv_14_russell",
+  "name": "Alaska Range, Mount Russell",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 77310,
+  "routen": 7,
+  "mb": 10.1,
+  "version": 1
  },
  {
   "nr": 15,
@@ -297,18 +319,6 @@
  },
  {
   "nr": 259,
-  "ordner": "abenteuer_groenland_quer",
-  "name": "Quer durch Grönland",
-  "art": "Abenteuer",
-  "welle": 4,
-  "felder": 0,
-  "routen": 1,
-  "mb": 0.74,
-  "version": 1,
-  "laenge_km": 560.0
- },
- {
-  "nr": 259,
   "ordner": "abenteuer_groenland_laengs",
   "name": "Längs durch Grönland",
   "art": "Abenteuer",
@@ -318,6 +328,18 @@
   "mb": 2.28,
   "version": 1,
   "laenge_km": 2450.0
+ },
+ {
+  "nr": 259,
+  "ordner": "abenteuer_groenland_quer",
+  "name": "Quer durch Grönland",
+  "art": "Abenteuer",
+  "welle": 4,
+  "felder": 0,
+  "routen": 1,
+  "mb": 0.74,
+  "version": 1,
+  "laenge_km": 560.0
  },
  {
   "nr": 260,
