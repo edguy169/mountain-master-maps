@@ -1,0 +1,58 @@
+[
+{
+"art": "gipfel",
+"name": "Falkenwand",
+"x": 542.0,
+"y": 280.0,
+"z": 548,
+"feld": 164,
+"hoehe_echt": 548,
+"hoehe_modell": 550,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "huette",
+"name": "Bergwachthütte über der Falkenwand",
+"x": 565.2,
+"y": 279.1,
+"z": 547,
+"feld": 164,
+"hoehe_echt": 547,
+"hoehe_modell": 546,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.outdoor-magazin.com/klettern/klettern-im-battert-fast-wie-im-gebirge/",
+"herkunft": "geschätzt"
+},
+{
+"art": "markant",
+"name": "Falkenwand Wandfuß",
+"x": 554.5,
+"y": 305.5,
+"z": 495,
+"feld": 309,
+"hoehe_echt": 495,
+"hoehe_modell": 495,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251560509",
+"herkunft": "geschätzt"
+},
+{
+"art": "markant",
+"name": "Badener Wand",
+"x": 293.5,
+"y": 292.4,
+"z": 545,
+"feld": 246,
+"hoehe_echt": 545,
+"hoehe_modell": 544,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/en/climbing/germany/schwarzwald/area/251539938",
+"herkunft": "geschätzt"
+}
+]

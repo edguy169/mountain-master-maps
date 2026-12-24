@@ -716,6 +716,17 @@
  },
  {
   "nr": 147,
+  "ordner": "massiv_147_battert",
+  "name": "Battert",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 493,
+  "routen": 12,
+  "mb": 0.5,
+  "version": 1
+ },
+ {
+  "nr": 147,
   "ordner": "massiv_147_donautal",
   "name": "Donautal",
   "art": "Klettergarten",
