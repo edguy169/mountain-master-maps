@@ -1,0 +1,204 @@
+{
+ "format": 1,
+ "nr": 259,
+ "ordner": "abenteuer_groenland_quer",
+ "kurz": "groenland_quer",
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING",
+ "name": "Quer durch Grönland",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=64.37 +lon_0=-46.27 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -384000.0,
+  128000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1537,
+  "ny": 513
+ },
+ "groesse": [
+  768000.0,
+  256000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": -0.2,
+ "zmax": 2823.8,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 161
+ },
+ "route": "route.json",
+ "laenge_km": 560.0,
+ "punkte": 661505,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Flüsse",
+   "name": "Natural Earth"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.64
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 60.4,
+  "speicher_mb": 420,
+  "hoehenkacheln": 46,
+  "teile": [
+   {
+    "von": "Umivik, Ostküste",
+    "bis": "Randeis oberhalb Umivik",
+    "km": 40.0,
+    "linie_km": 39.95,
+    "luft_km": 37.68
+   },
+   {
+    "von": "Randeis oberhalb Umivik",
+    "bis": "Aufstieg zum Plateau",
+    "km": 105.0,
+    "linie_km": 111.22,
+    "luft_km": 103.31
+   },
+   {
+    "von": "Aufstieg zum Plateau",
+    "bis": "Scheitel des Inlandeises",
+    "km": 95.0,
+    "linie_km": 96.75,
+    "luft_km": 96.75
+   },
+   {
+    "von": "Scheitel des Inlandeises",
+    "bis": "Westliches Plateau",
+    "km": 95.0,
+    "linie_km": 97.64,
+    "luft_km": 97.64
+   },
+   {
+    "von": "Westliches Plateau",
+    "bis": "Westlicher Eisrand",
+    "km": 110.0,
+    "linie_km": 114.7,
+    "luft_km": 111.17
+   },
+   {
+    "von": "Westlicher Eisrand",
+    "bis": "Austmannadalen, Fjordende Ameralik",
+    "km": 35.0,
+    "linie_km": 26.93,
+    "luft_km": 25.59
+   },
+   {
+    "von": "Austmannadalen, Fjordende Ameralik",
+    "bis": "Nuuk (Godthåb)",
+    "km": 80.0,
+    "linie_km": 79.11,
+    "luft_km": 70.18
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Eisbruch der Ostküste",
+    "stufe": 2,
+    "anteil_vorher": 0.4053,
+    "anteil": 0.5187
+   },
+   {
+    "abschnitt": "Aufstieg zum Plateau",
+    "stufe": 1,
+    "anteil_vorher": 0.0926,
+    "anteil": 0.1221
+   },
+   {
+    "abschnitt": "Abstieg nach Westen",
+    "stufe": 2,
+    "anteil_vorher": 0.2316,
+    "anteil": 0.2795
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

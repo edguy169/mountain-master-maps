@@ -1,0 +1,200 @@
+{
+ "format": 1,
+ "nr": 259,
+ "ordner": "abenteuer_groenland_laengs",
+ "kurz": "groenland_laengs",
+ "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING",
+ "name": "Längs durch Grönland",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=stere +lat_0=90 +lat_ts=70.30 +lon_0=-47.41 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "polar"
+ },
+ "ursprung": [
+  -448000.0,
+  -992000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1729,
+  "ny": 4609
+ },
+ "groesse": [
+  864000.0,
+  2304000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": 0.0,
+ "zmax": 3228.9,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 580
+ },
+ "route": "route.json",
+ "laenge_km": 2450.0,
+ "punkte": 2382657,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.882
+  }
+ ],
+ "bau": {
+  "km_nach_linie": true,
+  "sekunden": 268.1,
+  "speicher_mb": 775,
+  "hoehenkacheln": 226,
+  "teile": [
+   {
+    "von": "Südrand bei Narsarsuaq",
+    "bis": "Südliches Inlandeis",
+    "km": 286.3,
+    "linie_km": 280.89,
+    "luft_km": 260.59
+   },
+   {
+    "von": "Südliches Inlandeis",
+    "bis": "Höhe von DYE-2",
+    "km": 339.5,
+    "linie_km": 333.06,
+    "luft_km": 333.02
+   },
+   {
+    "von": "Höhe von DYE-2",
+    "bis": "Zentrales Inlandeis West",
+    "km": 379.1,
+    "linie_km": 371.98,
+    "luft_km": 371.96
+   },
+   {
+    "von": "Zentrales Inlandeis West",
+    "bis": "Scheitel bei Summit",
+    "km": 382.3,
+    "linie_km": 375.05,
+    "luft_km": 373.4
+   },
+   {
+    "von": "Scheitel bei Summit",
+    "bis": "Nördliches Zentralplateau",
+    "km": 355.2,
+    "linie_km": 348.52,
+    "luft_km": 348.52
+   },
+   {
+    "von": "Nördliches Zentralplateau",
+    "bis": "Nordwestliches Inlandeis",
+    "km": 422.7,
+    "linie_km": 414.74,
+    "luft_km": 410.69
+   },
+   {
+    "von": "Nordwestliches Inlandeis",
+    "bis": "Humboldtgletscher, Nordrand",
+    "km": 284.9,
+    "linie_km": 279.52,
+    "luft_km": 279.52
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Aufstieg vom Südrand",
+    "stufe": 2,
+    "anteil_vorher": 0.2015,
+    "anteil": 0.3349
+   },
+   {
+    "abschnitt": "Südliches Inlandeis",
+    "stufe": 2,
+    "anteil_vorher": 0.0033,
+    "anteil": 0.15
+   },
+   {
+    "abschnitt": "Humboldtgletscher",
+    "stufe": 2,
+    "anteil_vorher": 0.0991,
+    "anteil": 0.1958
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Prüfung Abenteuer suedgeorgien, Version 1
+Gelände: 75 Kacheln, 307200 Zellen zu 100 m, -1 bis 2489 m hoch, steilste Stelle 73 Grad, Spalten keine/wenige/viele/sehr viele 272686/27877/6637/0
+Linie: 376 Punkte, 41 km, steilste Stelle 29.8 Grad, 1192 m hinauf, 1221 m hinunter, Spalten an 15 Punkten
+Wegpunkte: 7, größter Höhenunterschied zur Recherche 0 m, berichtigt 5
+Gefahren: Spalten in 4, Steiles Gelände in 3, Wind und Sturm in 2, Keine Sicht in 2, Nässe und Regen in 1, Lawinen und Wechten in 1, Tiere in 1 von 6 Abschnitten
+Stationen 2, Orte 2, Rekorde 2, 0.31 MB
+FERTIG: ja

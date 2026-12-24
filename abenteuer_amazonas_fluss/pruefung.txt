@@ -1,0 +1,7 @@
+Prüfung Abenteuer amazonas_fluss, Version 1
+Gelände: 541 Kacheln, 2215936 Zellen zu 500 m, -0 bis 6201 m hoch, steilste Stelle 51 Grad, Spalten keine/wenige/viele/sehr viele 2215936/0/0/0
+Linie: 10646 Punkte, 6400 km, steilste Stelle 36.4 Grad, 489 m hinauf, 5552 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 9, größter Höhenunterschied zur Recherche 7 m, berichtigt 5
+Gefahren: Wildwasser und Wellen in 5, Überfälle, Krieg, Militär in 3, Wind und Sturm in 2, Kälte in 1, Höhe in 1, Hitze in 1, Steiles Gelände in 1, Steinschlag und loser Schutt in 1, Krankheiten in 1 von 6 Abschnitten
+Stationen 0, Orte 16, Rekorde 1, 3.56 MB
+FERTIG: ja

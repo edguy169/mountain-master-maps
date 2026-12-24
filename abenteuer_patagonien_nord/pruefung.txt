@@ -1,0 +1,8 @@
+Prüfung Abenteuer patagonien_nord, Version 1
+Gelände: 181 Kacheln, 741376 Zellen zu 100 m, -4 bis 4015 m hoch, steilste Stelle 81 Grad, Spalten keine/wenige/viele/sehr viele 531098/131004/59958/19316
+Linie: 1406 Punkte, 140 km, steilste Stelle 28.6 Grad, 2833 m hinauf, 2792 m hinunter, Spalten an 329 Punkten
+Wegpunkte: 7, größter Höhenunterschied zur Recherche 0 m, berichtigt 7
+Gefahren: Spalten in 5, Wind und Sturm in 3, Keine Sicht in 3, Eisbruch und Eisschlag in 2, Nässe und Regen in 1, Tiefer oder nasser Schnee in 1, Flüsse und Hochwasser in 1, Steinschlag und loser Schutt in 1 von 6 Abschnitten
+HINWEIS 1 Rekorde ohne bekanntes Jahr
+Stationen 0, Orte 1, Rekorde 3, 1.19 MB
+FERTIG: ja

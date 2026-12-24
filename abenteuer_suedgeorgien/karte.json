@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "nr": 265,
+ "ordner": "abenteuer_suedgeorgien",
+ "kurz": "suedgeorgien",
+ "ziel": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
+ "name": "Auf Shackletons Weg über Südgeorgien",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=-54.14 +lon_0=-36.97 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -38400.0,
+  19200.0
+ ],
+ "raster": {
+  "res": 100.0,
+  "nx": 897,
+  "ny": 513
+ },
+ "groesse": [
+  89600.0,
+  51200.0
+ ],
+ "streifen_m": 15000,
+ "zmin": -1.0,
+ "zmax": 2489.0,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 75
+ },
+ "route": "route.json",
+ "laenge_km": 41,
+ "punkte": 308609,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 100 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.0
+  }
+ ],
+ "bau": {
+  "km_nach_linie": true,
+  "sekunden": 4.9,
+  "speicher_mb": 823,
+  "hoehenkacheln": 3,
+  "teile": [
+   {
+    "von": "Peggotty Bluff, King Haakon Bay",
+    "bis": "Shackleton Gap und Aufstieg",
+    "km": 2.8,
+    "linie_km": 2.54,
+    "luft_km": 2.46
+   },
+   {
+    "von": "Shackleton Gap und Aufstieg",
+    "bis": "Trident-Grat",
+    "km": 8.6,
+    "linie_km": 7.79,
+    "luft_km": 7.68
+   },
+   {
+    "von": "Trident-Grat",
+    "bis": "Crean-Gletscher",
+    "km": 5.9,
+    "linie_km": 5.38,
+    "luft_km": 5.36
+   },
+   {
+    "von": "Crean-Gletscher",
+    "bis": "Fortuna-Gletscher",
+    "km": 5.4,
+    "linie_km": 4.92,
+    "luft_km": 4.92
+   },
+   {
+    "von": "Fortuna-Gletscher",
+    "bis": "Fortuna Bay",
+    "km": 10.5,
+    "linie_km": 9.59,
+    "luft_km": 9.22
+   },
+   {
+    "von": "Fortuna Bay",
+    "bis": "Walfangstation Stromness",
+    "km": 7.8,
+    "linie_km": 7.07,
+    "luft_km": 5.92
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "King Haakon Bay zum Gap",
+    "stufe": 2,
+    "anteil_vorher": 0.0756,
+    "anteil": 0.2235
+   },
+   {
+    "abschnitt": "Aufstieg zum Trident-Grat",
+    "stufe": 2,
+    "anteil_vorher": 0.1182,
+    "anteil": 0.1763
+   },
+   {
+    "abschnitt": "Abstieg auf den Crean-Gletscher",
+    "stufe": 2,
+    "anteil_vorher": 0.353,
+    "anteil": 0.3568
+   },
+   {
+    "abschnitt": "Crean- und Fortuna-Gletscher",
+    "stufe": 2,
+    "anteil_vorher": 0.0413,
+    "anteil": 0.1562
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Prüfung Abenteuer taklamakan, Version 1
+Gelände: 252 Kacheln, 1032192 Zellen zu 500 m, 787 bis 4408 m hoch, steilste Stelle 44 Grad, Spalten keine/wenige/viele/sehr viele 1032192/0/0/0
+Linie: 1868 Punkte, 1255 km, steilste Stelle 6.6 Grad, 633 m hinauf, 1009 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 6, größter Höhenunterschied zur Recherche 27 m, berichtigt 2
+Gefahren: Kein Wasser in 4, Sandsturm in 3, Weicher Sand, Dünen, Morast in 2, Verirren in 1, Kälte in 1, Hitze in 1 von 4 Abschnitten
+Stationen 0, Orte 20, Rekorde 2, 1.41 MB
+FERTIG: ja

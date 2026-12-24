@@ -1,0 +1,7 @@
+Prüfung Abenteuer groenland_quer, Version 1
+Gelände: 161 Kacheln, 659456 Zellen zu 500 m, -0 bis 2824 m hoch, steilste Stelle 57 Grad, Spalten keine/wenige/viele/sehr viele 614923/25959/11539/7035
+Linie: 1137 Punkte, 560 km, steilste Stelle 26.6 Grad, 4592 m hinauf, 4626 m hinunter, Spalten an 77 Punkten
+Wegpunkte: 8, größter Höhenunterschied zur Recherche 30 m, berichtigt 6
+Gefahren: Spalten in 3, Wind und Sturm in 3, Kälte in 3, Flüsse und Hochwasser in 2, Offenes Wasser und dünnes Eis in 1, Windrippen in 1, Keine Sicht in 1, Tiefer oder nasser Schnee in 1, Höhe in 1, Weicher Sand, Dünen, Morast in 1, Wildwasser und Wellen in 1 von 6 Abschnitten
+Stationen 1, Orte 0, Rekorde 2, 0.74 MB
+FERTIG: ja

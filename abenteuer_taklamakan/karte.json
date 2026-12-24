@@ -1,0 +1,162 @@
+{
+ "format": 1,
+ "nr": 268,
+ "ordner": "abenteuer_taklamakan",
+ "kurz": "taklamakan",
+ "ziel": "ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING",
+ "name": "Durch die Taklamakan",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=38.92 +lon_0=83.05 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -576000.0,
+  192000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 2241,
+  "ny": 705
+ },
+ "groesse": [
+  1120000.0,
+  352000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": 786.6,
+ "zmax": 4407.5,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 252
+ },
+ "route": "route.json",
+ "laenge_km": 1255.0,
+ "punkte": 1035265,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 8.2,
+  "speicher_mb": 530,
+  "hoehenkacheln": 43,
+  "teile": [
+   {
+    "von": "Merket, Westrand",
+    "bis": "Mazar Tagh am Hotan-Fluss",
+    "km": 420.0,
+    "linie_km": 285.51,
+    "luft_km": 284.79
+   },
+   {
+    "von": "Mazar Tagh am Hotan-Fluss",
+    "bis": "Tal des Keriya-Flusses",
+    "km": 140.0,
+    "linie_km": 91.35,
+    "luft_km": 91.35
+   },
+   {
+    "von": "Tal des Keriya-Flusses",
+    "bis": "Mitte der Wüste bei Tazhong",
+    "km": 220.0,
+    "linie_km": 158.37,
+    "luft_km": 158.37
+   },
+   {
+    "von": "Mitte der Wüste bei Tazhong",
+    "bis": "Östliches Dünenmeer",
+    "km": 250.0,
+    "linie_km": 204.49,
+    "luft_km": 204.49
+   },
+   {
+    "von": "Östliches Dünenmeer",
+    "bis": "Luobuzhuang, Ostrand",
+    "km": 225.0,
+    "linie_km": 192.87,
+    "luft_km": 191.06
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

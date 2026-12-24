@@ -1,0 +1,187 @@
+{
+ "format": 1,
+ "nr": 257,
+ "ordner": "abenteuer_amazonas_fluss",
+ "kurz": "amazonas_fluss",
+ "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION",
+ "name": "Den Amazonas hinunter von der Quelle bis zum Meer",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=-8.11 +lon_0=-68.58 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -832000.0,
+  928000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 6593,
+  "ny": 3841
+ },
+ "groesse": [
+  3296000.0,
+  1920000.0
+ ],
+ "streifen_m": 40000,
+ "zmin": -0.2,
+ "zmax": 6200.6,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 541
+ },
+ "route": "route.json",
+ "laenge_km": 6400.0,
+ "punkte": 2228417,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Flüsse",
+   "name": "Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 57.1,
+  "speicher_mb": 2062,
+  "hoehenkacheln": 166,
+  "teile": [
+   {
+    "von": "Quelle am Nevado Mismi (Carhuasanta)",
+    "bis": "Oberer Apurímac",
+    "km": 200.0,
+    "linie_km": 121.87,
+    "luft_km": 114.39
+   },
+   {
+    "von": "Oberer Apurímac",
+    "bis": "San Francisco am Apurímac",
+    "km": 550.0,
+    "linie_km": 388.04,
+    "luft_km": 326.7
+   },
+   {
+    "von": "San Francisco am Apurímac",
+    "bis": "Atalaya, Beginn des Ucayali",
+    "km": 550.0,
+    "linie_km": 333.83,
+    "luft_km": 209.78
+   },
+   {
+    "von": "Atalaya, Beginn des Ucayali",
+    "bis": "Pucallpa",
+    "km": 400.0,
+    "linie_km": 331.64,
+    "luft_km": 273.66
+   },
+   {
+    "von": "Pucallpa",
+    "bis": "Nauta, Zusammenfluss mit dem Marañón",
+    "km": 940.0,
+    "linie_km": 661.74,
+    "luft_km": 440.69
+   },
+   {
+    "von": "Nauta, Zusammenfluss mit dem Marañón",
+    "bis": "Leticia",
+    "km": 560.0,
+    "linie_km": 571.73,
+    "luft_km": 405.4
+   },
+   {
+    "von": "Leticia",
+    "bis": "Manaus",
+    "km": 1600.0,
+    "linie_km": 1345.6,
+    "luft_km": 1108.85
+   },
+   {
+    "von": "Manaus",
+    "bis": "Atlantik bei Belém",
+    "km": 1600.0,
+    "linie_km": 1565.65,
+    "luft_km": 1363.85
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

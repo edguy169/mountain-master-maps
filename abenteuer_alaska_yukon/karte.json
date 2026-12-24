@@ -1,0 +1,219 @@
+{
+ "format": 1,
+ "nr": 254,
+ "ordner": "abenteuer_alaska_yukon",
+ "kurz": "alaska_yukon",
+ "ziel": "ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE",
+ "name": "Von Alaska in den Yukon",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=60.37 +lon_0=-139.64 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -128000.0,
+  160000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 513,
+  "ny": 641
+ },
+ "groesse": [
+  256000.0,
+  320000.0
+ ],
+ "streifen_m": 60000,
+ "zmin": -0.0,
+ "zmax": 5861.2,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 47
+ },
+ "route": "route.json",
+ "laenge_km": 241.4,
+ "punkte": 193665,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.926
+  }
+ ],
+ "bau": {
+  "km_nach_linie": true,
+  "sekunden": 22.0,
+  "speicher_mb": 350,
+  "hoehenkacheln": 12,
+  "teile": [
+   {
+    "von": "Pazifikküste südlich des Malaspina",
+    "bis": "Rand des Malaspina-Gletschers",
+    "km": 19.6,
+    "linie_km": 18.11,
+    "luft_km": 18.03
+   },
+   {
+    "von": "Rand des Malaspina-Gletschers",
+    "bis": "Unterer Seward-Gletscher",
+    "km": 29.0,
+    "linie_km": 26.84,
+    "luft_km": 26.07
+   },
+   {
+    "von": "Unterer Seward-Gletscher",
+    "bis": "Oberer Seward-Gletscher",
+    "km": 42.1,
+    "linie_km": 38.88,
+    "luft_km": 33.81
+   },
+   {
+    "von": "Oberer Seward-Gletscher",
+    "bis": "Anstieg zur Wasserscheide",
+    "km": 27.3,
+    "linie_km": 25.2,
+    "luft_km": 22.55
+   },
+   {
+    "von": "Anstieg zur Wasserscheide",
+    "bis": "Glacier Divide",
+    "km": 27.7,
+    "linie_km": 25.61,
+    "luft_km": 22.33
+   },
+   {
+    "von": "Glacier Divide",
+    "bis": "Oberer Kaskawulsh",
+    "km": 29.0,
+    "linie_km": 26.84,
+    "luft_km": 25.66
+   },
+   {
+    "von": "Oberer Kaskawulsh",
+    "bis": "Zunge des Kaskawulsh",
+    "km": 42.7,
+    "linie_km": 39.46,
+    "luft_km": 33.88
+   },
+   {
+    "von": "Zunge des Kaskawulsh",
+    "bis": "Südende des Kluane Lake",
+    "km": 24.0,
+    "linie_km": 22.17,
+    "luft_km": 19.7
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Malaspina",
+    "stufe": 2,
+    "anteil_vorher": 0.1089,
+    "anteil": 0.2139
+   },
+   {
+    "abschnitt": "Aufstieg am Seward",
+    "stufe": 2,
+    "anteil_vorher": 0.7101,
+    "anteil": 0.7669
+   },
+   {
+    "abschnitt": "Oberer Seward",
+    "stufe": 2,
+    "anteil_vorher": 0.6104,
+    "anteil": 0.6765
+   },
+   {
+    "abschnitt": "Zum Kaskawulsh",
+    "stufe": 2,
+    "anteil_vorher": 0.4721,
+    "anteil": 0.5524
+   },
+   {
+    "abschnitt": "Kaskawulsh hinunter",
+    "stufe": 2,
+    "anteil_vorher": 0.7756,
+    "anteil": 0.9021
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Prüfung Abenteuer amazonas_fuss, Version 1
+Gelände: 473 Kacheln, 1937408 Zellen zu 500 m, 0 bis 4798 m hoch, steilste Stelle 50 Grad, Spalten keine/wenige/viele/sehr viele 1937408/0/0/0
+Linie: 8870 Punkte, 6200 km, steilste Stelle 17.6 Grad, 6241 m hinauf, 6852 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 8, größter Höhenunterschied zur Recherche 14 m, berichtigt 2
+Gefahren: Flüsse und Hochwasser in 5, Tiere in 4, Weicher Sand, Dünen, Morast in 3, Krankheiten in 3, Hitze in 1, Steiles Gelände in 1, Überfälle, Krieg, Militär in 1 von 5 Abschnitten
+Stationen 0, Orte 13, Rekorde 1, 3.04 MB
+FERTIG: ja

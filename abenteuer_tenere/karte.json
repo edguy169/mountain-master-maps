@@ -1,0 +1,148 @@
+{
+ "format": 1,
+ "nr": 270,
+ "ordner": "abenteuer_tenere",
+ "kurz": "tenere",
+ "ziel": "ADV_AFRICA_TENERE_TENERE_CROSSING",
+ "name": "Durch die Ténéré",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=17.83 +lon_0=10.64 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -384000.0,
+  224000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1473,
+  "ny": 897
+ },
+ "groesse": [
+  736000.0,
+  448000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": 348.0,
+ "zmax": 1937.9,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 168
+ },
+ "route": "route.json",
+ "laenge_km": 610.0,
+ "punkte": 690497,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 6.3,
+  "speicher_mb": 503,
+  "hoehenkacheln": 24,
+  "teile": [
+   {
+    "von": "Agadez",
+    "bis": "Arbre du Ténéré",
+    "km": 250.0,
+    "linie_km": 238.68,
+    "luft_km": 238.21
+   },
+   {
+    "von": "Arbre du Ténéré",
+    "bis": "Fachi",
+    "km": 200.0,
+    "linie_km": 163.61,
+    "luft_km": 163.61
+   },
+   {
+    "von": "Fachi",
+    "bis": "Bilma",
+    "km": 160.0,
+    "linie_km": 155.93,
+    "luft_km": 155.93
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

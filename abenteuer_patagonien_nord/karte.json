@@ -1,0 +1,209 @@
+{
+ "format": 1,
+ "nr": 261,
+ "ordner": "abenteuer_patagonien_nord",
+ "kurz": "patagonien_nord",
+ "ziel": "ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+ "name": "Über das Nördliche Eisfeld in Patagonien",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=-47.06 +lon_0=-73.56 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -44800.0,
+  70400.0
+ ],
+ "raster": {
+  "res": 100.0,
+  "nx": 833,
+  "ny": 1409
+ },
+ "groesse": [
+  83200.0,
+  140800.0
+ ],
+ "streifen_m": 20000,
+ "zmin": -3.7,
+ "zmax": 4014.7,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 181
+ },
+ "route": "route.json",
+ "laenge_km": 140.0,
+ "punkte": 743745,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 100 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Wege und einzelne Lagen",
+   "name": "OpenStreetMap (ODbL)"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.532
+  }
+ ],
+ "bau": {
+  "km_nach_linie": true,
+  "sekunden": 28.2,
+  "speicher_mb": 841,
+  "hoehenkacheln": 3,
+  "teile": [
+   {
+    "von": "Laguna San Rafael, Gletscherfront",
+    "bis": "Rand des Plateaus am Glaciar San Rafael",
+    "km": 23.3,
+    "linie_km": 23.38,
+    "luft_km": 22.37
+   },
+   {
+    "von": "Rand des Plateaus am Glaciar San Rafael",
+    "bis": "Plateau südwestlich des San Valentín",
+    "km": 14.5,
+    "linie_km": 14.5,
+    "luft_km": 13.19
+   },
+   {
+    "von": "Plateau südwestlich des San Valentín",
+    "bis": "Plateau Mitte",
+    "km": 28.3,
+    "linie_km": 28.4,
+    "luft_km": 26.68
+   },
+   {
+    "von": "Plateau Mitte",
+    "bis": "Plateau westlich des Cerro Arenales",
+    "km": 26.5,
+    "linie_km": 26.55,
+    "luft_km": 25.75
+   },
+   {
+    "von": "Plateau westlich des Cerro Arenales",
+    "bis": "Oberer Glaciar Steffen",
+    "km": 15.8,
+    "linie_km": 15.8,
+    "luft_km": 13.53
+   },
+   {
+    "von": "Oberer Glaciar Steffen",
+    "bis": "Front Glaciar Steffen",
+    "km": 31.6,
+    "linie_km": 31.66,
+    "luft_km": 26.0
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Aufstieg über den Glaciar San Rafael",
+    "stufe": 2,
+    "anteil_vorher": 0.3961,
+    "anteil": 0.4246
+   },
+   {
+    "abschnitt": "Plateau unter dem San Valentín",
+    "stufe": 2,
+    "anteil_vorher": 0.509,
+    "anteil": 0.5217
+   },
+   {
+    "abschnitt": "Plateau zum Cerro Arenales",
+    "stufe": 2,
+    "anteil_vorher": 0.2344,
+    "anteil": 0.2792
+   },
+   {
+    "abschnitt": "Abstieg zum oberen Steffen",
+    "stufe": 2,
+    "anteil_vorher": 0.4751,
+    "anteil": 0.5168
+   },
+   {
+    "abschnitt": "Glaciar Steffen bis zur Front",
+    "stufe": 2,
+    "anteil_vorher": 0.4348,
+    "anteil": 0.538
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

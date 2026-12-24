@@ -1,0 +1,7 @@
+Prüfung Abenteuer grand_canyon, Version 1
+Gelände: 64 Kacheln, 262144 Zellen zu 100 m, 685 bis 2809 m hoch, steilste Stelle 67 Grad, Spalten keine/wenige/viele/sehr viele 262144/0/0/0
+Linie: 445 Punkte, 68 km, steilste Stelle 36.4 Grad, 3193 m hinauf, 3193 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 7, größter Höhenunterschied zur Recherche 29 m, berichtigt 0
+Gefahren: Hitze in 4, Steinschlag und loser Schutt in 3, Erschöpfung in 2, Kein Wasser in 2, Flüsse und Hochwasser in 2, Vereister Weg in 2, Steiles Gelände in 1, Tiere in 1 von 6 Abschnitten
+Stationen 3, Orte 2, Rekorde 2, 0.46 MB
+FERTIG: ja

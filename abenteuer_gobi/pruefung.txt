@@ -1,0 +1,7 @@
+Prüfung Abenteuer gobi, Version 1
+Gelände: 435 Kacheln, 1781760 Zellen zu 500 m, 696 bis 4187 m hoch, steilste Stelle 35 Grad, Spalten keine/wenige/viele/sehr viele 1781760/0/0/0
+Linie: 3517 Punkte, 2000 km, steilste Stelle 10.9 Grad, 10969 m hinauf, 10725 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 8, größter Höhenunterschied zur Recherche 26 m, berichtigt 2
+Gefahren: Kein Wasser in 3, Sandsturm in 2, Kälte in 2, Hitze in 2, Verirren in 1, Tiefer oder nasser Schnee in 1, Flüsse und Hochwasser in 1 von 4 Abschnitten
+Stationen 0, Orte 24, Rekorde 2, 2.58 MB
+FERTIG: ja

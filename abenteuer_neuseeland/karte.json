@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "nr": 267,
+ "ordner": "abenteuer_neuseeland",
+ "kurz": "neuseeland",
+ "ziel": "ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE",
+ "name": "Durch die Neuseeländischen Alpen",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=-43.27 +lon_0=170.43 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -288000.0,
+  224000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1153,
+  "ny": 961
+ },
+ "groesse": [
+  576000.0,
+  480000.0
+ ],
+ "streifen_m": 60000,
+ "zmin": -3.5,
+ "zmax": 3472.7,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 98
+ },
+ "route": "route.json",
+ "laenge_km": 800.0,
+ "punkte": 403521,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Wege und einzelne Lagen",
+   "name": "OpenStreetMap (ODbL)"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.958
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 20.0,
+  "speicher_mb": 725,
+  "hoehenkacheln": 19,
+  "teile": [
+   {
+    "von": "Milford Sound",
+    "bis": "Gertrude Saddle",
+    "km": 20.0,
+    "linie_km": 11.61,
+    "luft_km": 10.86
+   },
+   {
+    "von": "Gertrude Saddle",
+    "bis": "Haast Pass",
+    "km": 200.0,
+    "linie_km": 157.21,
+    "luft_km": 128.15
+   },
+   {
+    "von": "Haast Pass",
+    "bis": "Godley-Tal bei Aoraki Mount Cook",
+    "km": 170.0,
+    "linie_km": 142.99,
+    "luft_km": 125.22
+   },
+   {
+    "von": "Godley-Tal bei Aoraki Mount Cook",
+    "bis": "Oberes Rakaia-Gebiet",
+    "km": 90.0,
+    "linie_km": 46.34,
+    "luft_km": 38.13
+   },
+   {
+    "von": "Oberes Rakaia-Gebiet",
+    "bis": "Arthur's Pass",
+    "km": 90.0,
+    "linie_km": 74.76,
+    "luft_km": 59.27
+   },
+   {
+    "von": "Arthur's Pass",
+    "bis": "Lewis Pass",
+    "km": 110.0,
+    "linie_km": 110.63,
+    "luft_km": 90.5
+   },
+   {
+    "von": "Lewis Pass",
+    "bis": "St Arnaud",
+    "km": 120.0,
+    "linie_km": 83.72,
+    "luft_km": 74.12
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Haast bis Godley-Tal",
+    "stufe": 2,
+    "anteil_vorher": 0.1044,
+    "anteil": 0.2426
+   },
+   {
+    "abschnitt": "Godley bis Rakaia",
+    "stufe": 2,
+    "anteil_vorher": 0.077,
+    "anteil": 0.2213
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

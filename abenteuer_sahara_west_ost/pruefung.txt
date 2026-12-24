@@ -1,0 +1,7 @@
+Prüfung Abenteuer sahara_west_ost, Version 1
+Gelände: 879 Kacheln, 3600384 Zellen zu 500 m, -5 bis 1267 m hoch, steilste Stelle 24 Grad, Spalten keine/wenige/viele/sehr viele 3600384/0/0/0
+Linie: 11583 Punkte, 7200 km, steilste Stelle 8.3 Grad, 6485 m hinauf, 6314 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 9, größter Höhenunterschied zur Recherche 19 m, berichtigt 1
+Gefahren: Hitze in 5, Kein Wasser in 5, Sandsturm in 3, Verirren in 2, Überfälle, Krieg, Militär in 2, Erschöpfung in 1 von 7 Abschnitten
+Stationen 0, Orte 8, Rekorde 1, 4.80 MB
+FERTIG: ja

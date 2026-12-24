@@ -1,0 +1,7 @@
+Prüfung Abenteuer neuseeland, Version 1
+Gelände: 98 Kacheln, 401408 Zellen zu 500 m, -4 bis 3473 m hoch, steilste Stelle 57 Grad, Spalten keine/wenige/viele/sehr viele 400047/806/439/116
+Linie: 1260 Punkte, 800 km, steilste Stelle 41.0 Grad, 17403 m hinauf, 16770 m hinunter, Spalten an 12 Punkten
+Wegpunkte: 8, größter Höhenunterschied zur Recherche 0 m, berichtigt 8
+Gefahren: Lawinen und Wechten in 4, Flüsse und Hochwasser in 4, Spalten in 2, Wind und Sturm in 2, Kälte in 1, Nässe und Regen in 1, Tiefer oder nasser Schnee in 1, Steiles Gelände in 1, Dichter Bewuchs in 1 von 6 Abschnitten
+Stationen 0, Orte 23, Rekorde 3, 0.74 MB
+FERTIG: ja

@@ -1,0 +1,8 @@
+Prüfung Abenteuer tenere, Version 1
+Gelände: 168 Kacheln, 688128 Zellen zu 500 m, 348 bis 1938 m hoch, steilste Stelle 38 Grad, Spalten keine/wenige/viele/sehr viele 688128/0/0/0
+Linie: 1119 Punkte, 610 km, steilste Stelle 10.1 Grad, 761 m hinauf, 910 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 4, größter Höhenunterschied zur Recherche 19 m, berichtigt 0
+Gefahren: Hitze in 3, Sandsturm in 2, Kein Wasser in 2, Verirren in 1, Weicher Sand, Dünen, Morast in 1 von 3 Abschnitten
+HINWEIS 1 Rekorde ohne bekanntes Jahr
+Stationen 1, Orte 1, Rekorde 1, 0.88 MB
+FERTIG: ja

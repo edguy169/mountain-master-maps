@@ -1,0 +1,8 @@
+Prüfung Abenteuer thar, Version 1
+Gelände: 139 Kacheln, 569344 Zellen zu 500 m, -2 bis 902 m hoch, steilste Stelle 28 Grad, Spalten keine/wenige/viele/sehr viele 569344/0/0/0
+Linie: 861 Punkte, 495 km, steilste Stelle 3.6 Grad, 571 m hinauf, 808 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 5, größter Höhenunterschied zur Recherche 23 m, berichtigt 0
+Gefahren: Hitze in 4, Kein Wasser in 2, Sandsturm in 1, Nässe und Regen in 1, Tiere in 1, Überfälle, Krieg, Militär in 1 von 4 Abschnitten
+HINWEIS 1 Rekorde ohne bekanntes Jahr
+Stationen 0, Orte 24, Rekorde 1, 0.80 MB
+FERTIG: ja

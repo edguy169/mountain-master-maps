@@ -1,0 +1,7 @@
+Prüfung Abenteuer nordpol, Version 1
+Gelände: 239 Kacheln, 978944 Zellen zu 500 m, -2 bis 2453 m hoch, steilste Stelle 44 Grad, Spalten keine/wenige/viele/sehr viele 978934/7/3/0
+Linie: 1546 Punkte, 767 km, steilste Stelle 0.0 Grad, 0 m hinauf, 0 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 6, größter Höhenunterschied zur Recherche 10 m, berichtigt 0
+Gefahren: Offenes Wasser und dünnes Eis in 3, Eisdrift in 2, Keine Sicht in 2, Kälte in 2, Spalten in 1, Presseis in 1, Tiere in 1 von 4 Abschnitten
+Stationen 1, Orte 0, Rekorde 5, 0.26 MB
+FERTIG: ja

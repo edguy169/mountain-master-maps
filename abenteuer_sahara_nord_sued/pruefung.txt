@@ -1,0 +1,8 @@
+Prüfung Abenteuer sahara_nord_sued, Version 1
+Gelände: 471 Kacheln, 1929216 Zellen zu 500 m, 128 bis 2764 m hoch, steilste Stelle 33 Grad, Spalten keine/wenige/viele/sehr viele 1929216/0/0/0
+Linie: 3834 Punkte, 2210 km, steilste Stelle 8.1 Grad, 3764 m hinauf, 3786 m hinunter, Spalten an 0 Punkten
+Wegpunkte: 7, größter Höhenunterschied zur Recherche 18 m, berichtigt 1
+Gefahren: Hitze in 4, Kein Wasser in 4, Sandsturm in 2, Verirren in 2, Kälte in 1, Weicher Sand, Dünen, Morast in 1, Flüsse und Hochwasser in 1, Überfälle, Krieg, Militär in 1 von 6 Abschnitten
+HINWEIS 1 Rekorde ohne bekanntes Jahr
+Stationen 1, Orte 5, Rekorde 2, 2.59 MB
+FERTIG: ja

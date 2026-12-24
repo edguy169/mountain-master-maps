@@ -1,0 +1,7 @@
+Prüfung Abenteuer patagonien_sued, Version 1
+Gelände: 58 Kacheln, 237568 Zellen zu 500 m, -2 bis 3462 m hoch, steilste Stelle 59 Grad, Spalten keine/wenige/viele/sehr viele 220623/11436/4327/1182
+Linie: 817 Punkte, 400 km, steilste Stelle 42.4 Grad, 8198 m hinauf, 8255 m hinunter, Spalten an 63 Punkten
+Wegpunkte: 11, größter Höhenunterschied zur Recherche 6 m, berichtigt 10
+Gefahren: Spalten in 8, Wind und Sturm in 6, Keine Sicht in 6, Eisbruch und Eisschlag in 3, Nässe und Regen in 1, Tiefer oder nasser Schnee in 1, Erschöpfung in 1, Weicher Sand, Dünen, Morast in 1, Flüsse und Hochwasser in 1, Steiles Gelände in 1, Dichter Bewuchs in 1 von 10 Abschnitten
+Stationen 0, Orte 3, Rekorde 2, 0.53 MB
+FERTIG: ja

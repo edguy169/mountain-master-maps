@@ -1,0 +1,7 @@
+Prüfung Abenteuer jostedalsbreen, Version 1
+Gelände: 101 Kacheln, 413696 Zellen zu 100 m, -2 bis 2001 m hoch, steilste Stelle 75 Grad, Spalten keine/wenige/viele/sehr viele 398637/11050/3782/227
+Linie: 619 Punkte, 65 km, steilste Stelle 47.3 Grad, 3246 m hinauf, 3286 m hinunter, Spalten an 108 Punkten
+Wegpunkte: 7, größter Höhenunterschied zur Recherche 0 m, berichtigt 7
+Gefahren: Spalten in 3, Keine Sicht in 2, Nässe und Regen in 2, Lawinen und Wechten in 2, Steiles Gelände in 2, Eisbruch und Eisschlag in 1, Wind und Sturm in 1 von 5 Abschnitten
+Stationen 0, Orte 0, Rekorde 1, 0.73 MB
+FERTIG: ja

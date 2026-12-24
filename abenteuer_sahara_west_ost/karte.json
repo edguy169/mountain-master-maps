@@ -1,0 +1,191 @@
+{
+ "format": 1,
+ "nr": 256,
+ "ordner": "abenteuer_sahara_west_ost",
+ "kurz": "sahara_west_ost",
+ "ziel": "ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING",
+ "name": "Durch die Sahara von West nach Ost",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=18.09 +lon_0=7.26 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -2560000.0,
+  768000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 10305,
+  "ny": 2625
+ },
+ "groesse": [
+  5152000.0,
+  1312000.0
+ ],
+ "streifen_m": 60000,
+ "zmin": -4.9,
+ "zmax": 1266.6,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 879
+ },
+ "route": "route.json",
+ "laenge_km": 7200.0,
+ "punkte": 3615169,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Wege und einzelne Lagen",
+   "name": "OpenStreetMap (ODbL)"
+  },
+  {
+   "was": "Flüsse",
+   "name": "Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 50.6,
+  "speicher_mb": 2656,
+  "hoehenkacheln": 196,
+  "teile": [
+   {
+    "von": "Nouakchott",
+    "bis": "Chinguetti",
+    "km": 550.0,
+    "linie_km": 461.31,
+    "luft_km": 461.3
+   },
+   {
+    "von": "Chinguetti",
+    "bis": "Oualata",
+    "km": 800.0,
+    "linie_km": 663.41,
+    "luft_km": 662.77
+   },
+   {
+    "von": "Oualata",
+    "bis": "Timbuktu",
+    "km": 500.0,
+    "linie_km": 433.3,
+    "luft_km": 431.55
+   },
+   {
+    "von": "Timbuktu",
+    "bis": "Agadez",
+    "km": 1500.0,
+    "linie_km": 1172.55,
+    "luft_km": 1172.2
+   },
+   {
+    "von": "Agadez",
+    "bis": "Nguigmi am Tschadsee",
+    "km": 750.0,
+    "linie_km": 626.14,
+    "luft_km": 626.08
+   },
+   {
+    "von": "Nguigmi am Tschadsee",
+    "bis": "Abéché",
+    "km": 1100.0,
+    "linie_km": 835.72,
+    "luft_km": 835.13
+   },
+   {
+    "von": "Abéché",
+    "bis": "Nil bei Dongola",
+    "km": 1300.0,
+    "linie_km": 1188.16,
+    "luft_km": 1187.23
+   },
+   {
+    "von": "Nil bei Dongola",
+    "bis": "Abu Simbel",
+    "km": 700.0,
+    "linie_km": 408.29,
+    "luft_km": 370.83
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Prüfung Abenteuer alaska_yukon, Version 1
+Gelände: 47 Kacheln, 192512 Zellen zu 500 m, 0 bis 5861 m hoch, steilste Stelle 59 Grad, Spalten keine/wenige/viele/sehr viele 148072/21756/14745/7939
+Linie: 451 Punkte, 241 km, steilste Stelle 34.5 Grad, 4648 m hinauf, 3866 m hinunter, Spalten an 180 Punkten
+Wegpunkte: 9, größter Höhenunterschied zur Recherche 20 m, berichtigt 8
+Gefahren: Spalten in 5, Wind und Sturm in 3, Keine Sicht in 3, Flüsse und Hochwasser in 3, Steinschlag und loser Schutt in 2, Tiere in 2, Eisbruch und Eisschlag in 1, Sandsturm in 1, Kälte in 1, Nässe und Regen in 1, Tiefer oder nasser Schnee in 1, Weicher Sand, Dünen, Morast in 1, Dichter Bewuchs in 1 von 8 Abschnitten
+Stationen 4, Orte 3, Rekorde 1, 0.35 MB
+FERTIG: ja

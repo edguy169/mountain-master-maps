@@ -1,0 +1,155 @@
+{
+ "format": 1,
+ "nr": 269,
+ "ordner": "abenteuer_thar",
+ "kurz": "thar",
+ "ziel": "ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING",
+ "name": "Durch die Thar",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=25.82 +lon_0=70.69 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -288000.0,
+  160000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1281,
+  "ny": 641
+ },
+ "groesse": [
+  640000.0,
+  320000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": -1.5,
+ "zmax": 901.9,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 139
+ },
+ "route": "route.json",
+ "laenge_km": 495.0,
+ "punkte": 571265,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 6.9,
+  "speicher_mb": 485,
+  "hoehenkacheln": 25,
+  "teile": [
+   {
+    "von": "Jodhpur",
+    "bis": "Barmer",
+    "km": 200.0,
+    "linie_km": 173.78,
+    "luft_km": 173.78
+   },
+   {
+    "von": "Barmer",
+    "bis": "Grenze bei Munabao",
+    "km": 125.0,
+    "linie_km": 112.42,
+    "luft_km": 112.4
+   },
+   {
+    "von": "Grenze bei Munabao",
+    "bis": "Umarkot (Thar, Pakistan)",
+    "km": 90.0,
+    "linie_km": 67.22,
+    "luft_km": 67.21
+   },
+   {
+    "von": "Umarkot (Thar, Pakistan)",
+    "bis": "Mirpur Khas",
+    "km": 80.0,
+    "linie_km": 75.83,
+    "luft_km": 75.8
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

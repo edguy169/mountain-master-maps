@@ -1,0 +1,255 @@
+{
+ "format": 1,
+ "nr": 253,
+ "ordner": "abenteuer_patagonien_sued_laengs",
+ "kurz": "patagonien_sued_laengs",
+ "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE",
+ "name": "Längs über das Südliche Eisfeld in Patagonien",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=-49.87 +lon_0=-73.44 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -64000.0,
+  256000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 321,
+  "ny": 1025
+ },
+ "groesse": [
+  160000.0,
+  512000.0
+ ],
+ "streifen_m": 50000,
+ "zmin": -1.7,
+ "zmax": 3462.3,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 58
+ },
+ "route": "route.json",
+ "laenge_km": 400.0,
+ "punkte": 238913,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  },
+  {
+   "was": "Wege und einzelne Lagen",
+   "name": "OpenStreetMap (ODbL)"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.347
+  }
+ ],
+ "bau": {
+  "km_nach_linie": true,
+  "sekunden": 24.1,
+  "speicher_mb": 422,
+  "hoehenkacheln": 17,
+  "teile": [
+   {
+    "von": "Front Glaciar Jorge Montt",
+    "bis": "Aufstieg auf den Nordteil",
+    "km": 31.4,
+    "linie_km": 31.89,
+    "luft_km": 31.17
+   },
+   {
+    "von": "Aufstieg auf den Nordteil",
+    "bis": "Unterer Nordteil",
+    "km": 43.2,
+    "linie_km": 43.88,
+    "luft_km": 43.43
+   },
+   {
+    "von": "Unterer Nordteil",
+    "bis": "Ende der Spaltenzone",
+    "km": 41.3,
+    "linie_km": 41.9,
+    "luft_km": 38.05
+   },
+   {
+    "von": "Ende der Spaltenzone",
+    "bis": "Nordrand Falla Reichert",
+    "km": 132.4,
+    "linie_km": 134.48,
+    "luft_km": 124.22
+   },
+   {
+    "von": "Nordrand Falla Reichert",
+    "bis": "Südrand Falla Reichert, Kartenlage unsicher",
+    "km": 11.1,
+    "linie_km": 11.22,
+    "luft_km": 9.34
+   },
+   {
+    "von": "Südrand Falla Reichert, Kartenlage unsicher",
+    "bis": "Depotbereich südlich der Falla",
+    "km": 14.0,
+    "linie_km": 14.23,
+    "luft_km": 9.85
+   },
+   {
+    "von": "Depotbereich südlich der Falla",
+    "bis": "Zentralplateau",
+    "km": 19.2,
+    "linie_km": 19.53,
+    "luft_km": 18.65
+   },
+   {
+    "von": "Zentralplateau",
+    "bis": "Südplateau",
+    "km": 48.3,
+    "linie_km": 48.98,
+    "luft_km": 43.61
+   },
+   {
+    "von": "Südplateau",
+    "bis": "Unterer Glaciar Balmaceda",
+    "km": 47.5,
+    "linie_km": 48.22,
+    "luft_km": 43.58
+   },
+   {
+    "von": "Unterer Glaciar Balmaceda",
+    "bis": "Ufer Seno de la Última Esperanza",
+    "km": 11.6,
+    "linie_km": 11.8,
+    "luft_km": 11.8
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Einstieg Glaciar Jorge Montt",
+    "stufe": 2,
+    "anteil_vorher": 0.2428,
+    "anteil": 0.3139
+   },
+   {
+    "abschnitt": "Unterer Nordteil des Eisfelds",
+    "stufe": 2,
+    "anteil_vorher": 0.0098,
+    "anteil": 0.1502
+   },
+   {
+    "abschnitt": "Zerrissenes Eis mit Spaltensuche",
+    "stufe": 2,
+    "anteil_vorher": 0.0838,
+    "anteil": 0.1562
+   },
+   {
+    "abschnitt": "Anmarsch zur Falla Reichert",
+    "stufe": 2,
+    "anteil_vorher": 0.1864,
+    "anteil": 0.2415
+   },
+   {
+    "abschnitt": "Querung der Falla Reichert",
+    "stufe": 2,
+    "anteil_vorher": 0.6019,
+    "anteil": 0.6708
+   },
+   {
+    "abschnitt": "Depot und Weg nach Süden",
+    "stufe": 2,
+    "anteil_vorher": 0.3477,
+    "anteil": 0.3801
+   },
+   {
+    "abschnitt": "Zentralplateau",
+    "stufe": 2,
+    "anteil_vorher": 0.4372,
+    "anteil": 0.4542
+   },
+   {
+    "abschnitt": "Ausstieg über Glaciar Balmaceda",
+    "stufe": 2,
+    "anteil_vorher": 0.4004,
+    "anteil": 0.4957
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "format": 1,
+ "nr": 264,
+ "ordner": "abenteuer_gobi",
+ "kurz": "gobi",
+ "ziel": "ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING",
+ "name": "Längs durch die Gobi",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=laea +lat_0=44.80 +lon_0=101.24 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "flächentreu um die Mitte der Route"
+ },
+ "ursprung": [
+  -864000.0,
+  320000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 3329,
+  "ny": 1217
+ },
+ "groesse": [
+  1664000.0,
+  608000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": 696.4,
+ "zmax": 4186.7,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 435
+ },
+ "route": "route.json",
+ "laenge_km": 2000.0,
+ "punkte": 1786753,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 14.2,
+  "speicher_mb": 789,
+  "hoehenkacheln": 79,
+  "teile": [
+   {
+    "von": "Sainshand",
+    "bis": "Mandach",
+    "km": 200.0,
+    "linie_km": 161.2,
+    "luft_km": 161.2
+   },
+   {
+    "von": "Mandach",
+    "bis": "Dalandsadgad",
+    "km": 380.0,
+    "linie_km": 316.17,
+    "luft_km": 316.17
+   },
+   {
+    "von": "Dalandsadgad",
+    "bis": "Gurwantes",
+    "km": 320.0,
+    "linie_km": 277.06,
+    "luft_km": 276.39
+   },
+   {
+    "von": "Gurwantes",
+    "bis": "Echiin Gol",
+    "km": 180.0,
+    "linie_km": 165.29,
+    "luft_km": 164.89
+   },
+   {
+    "von": "Echiin Gol",
+    "bis": "Schinedschinst",
+    "km": 200.0,
+    "linie_km": 147.05,
+    "luft_km": 146.18
+   },
+   {
+    "von": "Schinedschinst",
+    "bis": "Stadt Altai",
+    "km": 320.0,
+    "linie_km": 317.25,
+    "luft_km": 312.13
+   },
+   {
+    "von": "Stadt Altai",
+    "bis": "Bulgan im Westen",
+    "km": 400.0,
+    "linie_km": 371.98,
+    "luft_km": 364.49
+   }
+  ],
+  "spalten": [],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}

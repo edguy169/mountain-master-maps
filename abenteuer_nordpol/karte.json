@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "nr": 255,
+ "ordner": "abenteuer_nordpol",
+ "kurz": "nordpol",
+ "ziel": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
+ "name": "Auf Skiern zum Nordpol",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=stere +lat_0=90 +lat_ts=86.55 +lon_0=-74.20 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "polar"
+ },
+ "ursprung": [
+  -128000.0,
+  128000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 641,
+  "ny": 2049
+ },
+ "groesse": [
+  320000.0,
+  1024000.0
+ ],
+ "streifen_m": 100000,
+ "zmin": -1.6,
+ "zmax": 2452.9,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 239
+ },
+ "route": "route.json",
+ "laenge_km": 767.0,
+ "punkte": 981761,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Untergrund",
+   "name": "ESA WorldCover 2021 (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "GeoNames (CC BY 4.0), Natural Earth"
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 28.9,
+  "speicher_mb": 570,
+  "hoehenkacheln": 41,
+  "teile": [
+   {
+    "von": "Ward Hunt Island",
+    "bis": "Ende des Schelfeises",
+    "km": 11.0,
+    "linie_km": 11.17,
+    "luft_km": 11.17
+   },
+   {
+    "von": "Ende des Schelfeises",
+    "bis": "Zone der Presseisrücken",
+    "km": 144.0,
+    "linie_km": 145.19,
+    "luft_km": 145.19
+   },
+   {
+    "von": "Zone der Presseisrücken",
+    "bis": "Mittleres Packeis",
+    "km": 223.0,
+    "linie_km": 223.37,
+    "luft_km": 223.37
+   },
+   {
+    "von": "Mittleres Packeis",
+    "bis": "Nördliches Packeis",
+    "km": 222.0,
+    "linie_km": 223.38,
+    "luft_km": 223.38
+   },
+   {
+    "von": "Nördliches Packeis",
+    "bis": "Geografischer Nordpol",
+    "km": 167.0,
+    "linie_km": 167.54,
+    "luft_km": 167.54
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Schelfeis bis zur Küstenrinne",
+    "stufe": 2,
+    "anteil_vorher": 0.0,
+    "anteil": 0.1562
+   }
+  ],
+  "spur": {
+   "was": null,
+   "punkte": []
+  }
+ }
+}
