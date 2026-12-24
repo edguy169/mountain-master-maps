@@ -473,6 +473,17 @@
   "version": 1
  },
  {
+  "nr": 69,
+  "ordner": "massiv_69_julische_alpen",
+  "name": "Julische Alpen",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 173325,
+  "routen": 32,
+  "mb": 49.9,
+  "version": 1
+ },
+ {
   "nr": 70,
   "ordner": "massiv_70_steiner_alpen",
   "name": "Steiner Alpen",
