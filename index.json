@@ -385,6 +385,17 @@
   "version": 1
  },
  {
+  "nr": 96,
+  "ordner": "massiv_96_ecuadorian_andes_chimborazo",
+  "name": "Ecuadorian Andes, Chimborazo",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 23798,
+  "routen": 15,
+  "mb": 6.9,
+  "version": 1
+ },
+ {
   "nr": 97,
   "ordner": "massiv_97_cordillera_real_huayna_potosi",
   "name": "Cordillera Real, Huayna Potosí",
