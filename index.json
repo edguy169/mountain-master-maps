@@ -121,6 +121,17 @@
   "version": 1
  },
  {
+  "nr": 24,
+  "ordner": "massiv_24_grossglockner_zillertal",
+  "name": "Großglockner und Zillertaler Alpen",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 784808,
+  "routen": 48,
+  "mb": 203.5,
+  "version": 1
+ },
+ {
   "nr": 33,
   "ordner": "massiv_33_ecrins",
   "name": "Écrins",
@@ -173,6 +184,17 @@
   "felder": 345042,
   "routen": 39,
   "mb": 123.1,
+  "version": 1
+ },
+ {
+  "nr": 43,
+  "ordner": "massiv_43_wildspitze_stubai",
+  "name": "Wildspitze und Stubaier Alpen",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 614301,
+  "routen": 39,
+  "mb": 155.1,
   "version": 1
  },
  {
