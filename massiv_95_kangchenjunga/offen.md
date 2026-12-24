@@ -1,0 +1,12 @@
+# Offen und geschätzt, Kangchenjunga und Janak
+
+- **Höhen.** NASA 8 m, gerechnet auf 10 m. 42 Prozent der Karte misst die NASA nicht, dort gilt Copernicus mit 30 m, schroffe Wände und Kanten sind da zu weich.
+- **Gipfel gerückt.** Kangchenjunga (auf die höchste Stelle der Höhen gerückt, 10 m neben der Kartenliste). Yalung Kang (auf die höchste Stelle der gemessenen Höhen gerückt, 80 m neben der Kartenliste). Kangchenjunga South (auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste). Kangchenjunga Central (auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste). Jannu (OpenStreetMap, 161 m neben der Kartenliste, in den Höhen fehlt der ganze Gipfelaufbau). Jongsang (auf die höchste Stelle der gemessenen Höhen gerückt, 98 m neben der Kartenliste). Domo (auf die höchste Stelle der gemessenen Höhen gerückt, 835 m neben der Kartenliste). Kabru (auf die höchste Stelle der gemessenen Höhen gerückt, 120 m neben der Kartenliste). Kabru South (auf die höchste Stelle der gemessenen Höhen gerückt, 228 m neben der Kartenliste). Nepal Peak (auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste). Pandim (auf die höchste Stelle der gemessenen Höhen gerückt, 70 m neben der Kartenliste).
+- **Nebengipfel angehoben**, weil sie in den Höhen fehlten: Kangbachen 7903 m, Kirat Chuli 7362 m, Kabru Central 7353 m, Talung 7349 m, Zemu Gap Peak 7780 m, Jannu Ostgipfel 7460 m.
+- **Wegpunkte.** 64 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
+- **Routen.** 77 Einträge, davon 24 Verweise auf eine andere Route. Stufe A 6, B 39, C 8.
+- **Gestein** als Kreise und Höhen geschätzt, keine geologische Karte.
+- **Lawinen.** Die Anzeige zählt mit dem Faktor 0,5. Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt
+- **Eigene Linie daneben**, weil sie im Modell auf einer anderen Route lag: Überschreitung Jongsang zum Domo (1930), Überschreitung zum Kirat Chuli (1939).
+- **Jannu.** In allen freien Höhen fehlen am Gipfel bis zu 680 m. Der Aufbau ist nach Grat und Gipfelhöhe nachgeformt, Rippen und Rinnen darin sind geschätzt.
+- **Überschreitung 1939** vom Nepal Peak zum Kirat Chuli endet im Modell am Nepal Peak, die Überschreitung des Jongsang zum Domo am Jongsang, so steht es in der Recherche.
