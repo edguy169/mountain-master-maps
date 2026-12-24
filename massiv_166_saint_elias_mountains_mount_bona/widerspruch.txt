@@ -1,0 +1,10 @@
+Widersprüche im Massiv 166, 50706 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     60  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 507 (x 8880, y 2670) 3011 bis 3025 m, 49 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 23570 (x 15004, y 9389) 4134 bis 4185 m, 23 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 35707 (x 11046, y 13164) 4113 bis 4167 m, 29 Grad, Firngrat, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 1
+             Feld 45025 (x 8995, y 15745) 3244 bis 3267 m, 43 Grad, Randkluft, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 49417 (x 6744, y 12871) 3710 bis 3750 m, 69 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Überschreitung Churchill nach Bona geht zwischendurch 296 m bergab
+WIDERSPRUCHSFREI: ja

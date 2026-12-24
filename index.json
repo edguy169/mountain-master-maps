@@ -1079,6 +1079,17 @@
  },
  {
   "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_bona",
+  "name": "Saint Elias Mountains, Mount Bona",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 50706,
+  "routen": 7,
+  "mb": 8.9,
+  "version": 1
+ },
+ {
+  "nr": 166,
   "ordner": "massiv_166_saint_elias_mountains_mount_fairweather",
   "name": "Saint Elias Mountains, Mount Fairweather",
   "art": "Massiv",
