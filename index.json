@@ -198,6 +198,17 @@
   "version": 2
  },
  {
+  "nr": 148,
+  "ordner": "massiv_148_eldorado_flatirons",
+  "name": "Eldorado Canyon und Flatirons",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 4090,
+  "routen": 38,
+  "mb": 3.3,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
