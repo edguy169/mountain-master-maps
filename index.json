@@ -506,6 +506,17 @@
   "version": 1
  },
  {
+  "nr": 75,
+  "ordner": "massiv_75_north_cascades_mount_baker",
+  "name": "North Cascades, Mount Baker",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 286874,
+  "routen": 28,
+  "mb": 72.2,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
