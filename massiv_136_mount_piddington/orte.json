@@ -1,0 +1,30 @@
+[
+{
+"art": "gipfel",
+"name": "Mount Piddington climbing area",
+"x": 320.0,
+"y": 235.0,
+"z": 1103,
+"feld": 135,
+"hoehe_echt": 1103,
+"hoehe_modell": 1104,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Hornes Point",
+"x": 364.5,
+"y": 217.7,
+"z": 1072,
+"feld": 3,
+"hoehe_echt": 1072,
+"hoehe_modell": 1065,
+"baujahr": null,
+"lager": null,
+"quelle": "https://mountainproject.com/area/105925602/mount-piddington",
+"herkunft": "geschätzt"
+}
+]

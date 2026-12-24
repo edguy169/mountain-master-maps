@@ -1001,6 +1001,17 @@
   "version": 1
  },
  {
+  "nr": 136,
+  "ordner": "massiv_136_mount_piddington",
+  "name": "Mount Piddington",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 151,
+  "routen": 17,
+  "mb": 0.2,
+  "version": 1
+ },
+ {
   "nr": 138,
   "ordner": "massiv_138_navajo_volcanic_field",
   "name": "Navajo Volcanic Field",
