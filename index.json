@@ -286,6 +286,17 @@
   "version": 1
  },
  {
+  "nr": 101,
+  "ordner": "massiv_101_manaslu",
+  "name": "Manaslu",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 439568,
+  "routen": 32,
+  "mb": 63.1,
+  "version": 1
+ },
+ {
   "nr": 128,
   "ordner": "massiv_128_wadi_rum",
   "name": "Wadi Rum",
