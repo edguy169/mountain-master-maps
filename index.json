@@ -1122,6 +1122,17 @@
   "version": 1
  },
  {
+  "nr": 175,
+  "ordner": "massiv_175_selkirk_mountains",
+  "name": "Selkirk Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 35876,
+  "routen": 15,
+  "mb": 9.8,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",

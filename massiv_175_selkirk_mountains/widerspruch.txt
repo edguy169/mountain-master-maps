@@ -1,0 +1,11 @@
+Widersprüche im Massiv 175, 35876 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    120  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1352 (x 7576, y 5335) 1627 bis 1662 m, 45 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 15372 (x 6330, y 11725) 2373 bis 2380 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 16306 (x 7710, y 12075) 2644 bis 2692 m, 46 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 26591 (x 10753, y 17546) 2640 bis 2645 m, 14 Grad, Firnhang, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 35610 (x 8161, y 11874) 3114 bis 3158 m, 65 Grad, Rinne, Boden Fels, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Odell-Grat (Ostsüdostgrat) geht zwischendurch 150 m bergab
+HINWEIS        Route Ostwand (Fairley, Mutch) geht zwischendurch 199 m bergab
+WIDERSPRUCHSFREI: ja
