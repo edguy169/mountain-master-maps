@@ -33,6 +33,17 @@
   "version": 1
  },
  {
+  "nr": 128,
+  "ordner": "massiv_128_wadi_rum",
+  "name": "Wadi Rum",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 34603,
+  "routen": 25,
+  "mb": 11.9,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
