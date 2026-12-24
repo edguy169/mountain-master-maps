@@ -517,6 +517,17 @@
   "version": 1
  },
  {
+  "nr": 127,
+  "ordner": "massiv_127_devils_tower",
+  "name": "Devils Tower",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 6118,
+  "routen": 27,
+  "mb": 2.6,
+  "version": 1
+ },
+ {
   "nr": 128,
   "ordner": "massiv_128_wadi_rum",
   "name": "Wadi Rum",

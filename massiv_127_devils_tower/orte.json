@@ -1,0 +1,46 @@
+[
+{
+"art": "gipfel",
+"name": "Devils Tower",
+"x": 5508.0,
+"y": 3892.0,
+"z": 1559,
+"feld": 1591,
+"hoehe_echt": 1559,
+"hoehe_modell": 1558,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Meadows, Band unter dem Gipfel",
+"x": 5537.6,
+"y": 3943.7,
+"z": 1503,
+"feld": 6034,
+"hoehe_echt": 1503,
+"hoehe_modell": 1508,
+"baujahr": null,
+"lager": false,
+"unterkunft": null,
+"quelle": "https://www.mountainproject.com/area/105714267/devils-tower",
+"herkunft": "geschätzt"
+},
+{
+"art": "markant",
+"name": "Teachers Lounge",
+"x": 5546.8,
+"y": 3819.0,
+"z": 1454,
+"feld": 6102,
+"hoehe_echt": 1454,
+"hoehe_modell": 1447,
+"baujahr": null,
+"lager": false,
+"unterkunft": null,
+"quelle": "https://www.mountainproject.com/route/105715082/new-wave?print=1",
+"herkunft": "geschätzt"
+}
+]
