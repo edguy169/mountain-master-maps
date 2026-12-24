@@ -1518,6 +1518,17 @@
   "version": 1
  },
  {
+  "nr": 173,
+  "ordner": "massiv_173_guiana_highlands",
+  "name": "Guiana Highlands",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 36785,
+  "routen": 10,
+  "mb": 10.9,
+  "version": 1
+ },
+ {
   "nr": 175,
   "ordner": "massiv_175_selkirk_mountains",
   "name": "Selkirk Mountains",
