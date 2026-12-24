@@ -209,6 +209,17 @@
   "version": 1
  },
  {
+  "nr": 26,
+  "ordner": "massiv_26_gesaeuse_und_hochschwab_heukuppe_rax",
+  "name": "Gesäuse und Hochschwab, Heukuppe (Rax)",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 47228,
+  "routen": 10,
+  "mb": 13.9,
+  "version": 1
+ },
+ {
   "nr": 27,
   "ordner": "massiv_27_ortler_adamello_brenta",
   "name": "Ortler, Adamello und Brenta",
@@ -338,6 +349,28 @@
   "felder": 15372,
   "routen": 9,
   "mb": 3.7,
+  "version": 1
+ },
+ {
+  "nr": 97,
+  "ordner": "massiv_97_cordillera_real_illimani",
+  "name": "Cordillera Real, Illimani",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 71179,
+  "routen": 27,
+  "mb": 14.2,
+  "version": 1
+ },
+ {
+  "nr": 100,
+  "ordner": "massiv_100_southern_washington_cascades_mount_adams",
+  "name": "Southern Washington Cascades, Mount Adams",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 30510,
+  "routen": 6,
+  "mb": 10.8,
   "version": 1
  },
  {

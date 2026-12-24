@@ -1,0 +1,16 @@
+Widersprüche im Massiv 26, 47228 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     16  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 886 (x 7496, y 3201) 677 bis 704 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 11354 (x 11900, y 6012) 1147 bis 1154 m, 68 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+             Feld 27926 (x 5680, y 9840) 1632 bis 1640 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 39328 (x 10413, y 13058) 719 bis 735 m, 51 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 45548 (x 4066, y 7258) 822 bis 858 m, 76 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS     61  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 765 (x 9902, y 3117) 561 bis 574 m, 46 Grad, Leichter Fels, Boden Wald, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 14748 (x 11925, y 6780) 1208 bis 1214 m, 52 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 32573 (x 4517, y 11011) 1589 bis 1616 m, 42 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 43252 (x 4927, y 10407) 1754 bis 1802 m, 69 Grad, Kamin, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 46614 (x 4886, y 10452) 1706 bis 1746 m, 63 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Bergsteigerklubweg (Wiener Weg) geht zwischendurch 178 m bergab
+WIDERSPRUCHSFREI: ja

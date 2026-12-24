@@ -1,0 +1,18 @@
+Widersprüche im Massiv 97, 71179 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 5477 (x 16151, y 6675) 4835 bis 4878 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 31697 (x 13572, y 12793) 4819 bis 4836 m, 36 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 39500 (x 15782, y 15061) 3802 bis 3835 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 43866 (x 8330, y 3425) 4508 bis 4532 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 59231 (x 8573, y 12513) 4117 bis 4134 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    113  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4339 (x 11528, y 6354) 5309 bis 5313 m, 7 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 13113 (x 11631, y 8428) 5227 bis 5270 m, 35 Grad, Firnhang, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 26168 (x 14522, y 11325) 5599 bis 5667 m, 62 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 28419 (x 12902, y 11862) 5622 bis 5630 m, 30 Grad, Randkluft, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 70865 (x 10504, y 10537) 4286 bis 4322 m, 68 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Erstbesteigung durch Conway (1898) geht zwischendurch 187 m bergab
+HINWEIS        Route Große Überschreitung von Süd nach Nord über die Südwand des Südgipfels (Putz, 1979) geht zwischendurch 364 m bergab
+HINWEIS        Route Große Überschreitung von Nord nach Süd (1998) geht zwischendurch 326 m bergab
+WIDERSPRUCHSFREI: ja
