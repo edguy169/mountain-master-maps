@@ -23,17 +23,6 @@
  },
  {
   "nr": 3,
-  "ordner": "massiv_03_k2",
-  "name": "Baltoro, K2",
-  "art": "Massiv",
-  "welle": 1,
-  "felder": 647551,
-  "routen": 103,
-  "mb": 105.8,
-  "version": 1
- },
- {
-  "nr": 3,
   "ordner": "massiv_03_broad_peak",
   "name": "Baltoro, Broad Peak und Gasherbrum",
   "art": "Massiv",
@@ -41,6 +30,17 @@
   "felder": 424081,
   "routen": 84,
   "mb": 70.1,
+  "version": 1
+ },
+ {
+  "nr": 3,
+  "ordner": "massiv_03_k2",
+  "name": "Baltoro, K2",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 647551,
+  "routen": 103,
+  "mb": 105.8,
   "version": 1
  },
  {
@@ -426,6 +426,17 @@
   "felder": 37036,
   "routen": 20,
   "mb": 16.5,
+  "version": 1
+ },
+ {
+  "nr": 138,
+  "ordner": "massiv_138_navajo_volcanic_field",
+  "name": "Navajo Volcanic Field",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 5384,
+  "routen": 6,
+  "mb": 2.4,
   "version": 1
  },
  {

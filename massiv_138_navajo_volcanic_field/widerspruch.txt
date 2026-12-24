@@ -1,0 +1,15 @@
+Widersprüche im Massiv 138, 5384 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     11  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 838 (x 1655, y 3149) 1620 bis 1634 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 940 (x 2103, y 3250) 1654 bis 1670 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 1644 (x 5369, y 4695) 1739 bis 1800 m, 57 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 1849 (x 5678, y 5722) 1746 bis 1789 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 3626 (x 6902, y 9894) 1690 bis 1706 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     53  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 534 (x 1360, y 2073) 1604 bis 1610 m, 16 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 1152 (x 5560, y 3561) 2064 bis 2106 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 3388 (x 6750, y 9472) 1680 bis 1692 m, 31 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 5200 (x 5545, y 3488) 2042 bis 2078 m, 72 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 5380 (x 5461, y 3420) 1986 bis 2010 m, 75 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+WIDERSPRUCHSFREI: ja
