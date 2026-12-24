@@ -385,6 +385,17 @@
   "version": 3
  },
  {
+  "nr": 54,
+  "ordner": "massiv_54_fuji",
+  "name": "Fuji",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 31396,
+  "routen": 6,
+  "mb": 9.7,
+  "version": 1
+ },
+ {
   "nr": 56,
   "ordner": "massiv_56_fiordland",
   "name": "Fiordland",
