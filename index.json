@@ -1595,6 +1595,17 @@
   "version": 1
  },
  {
+  "nr": 216,
+  "ordner": "massiv_216_wrangell_mountains",
+  "name": "Wrangell Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 107926,
+  "routen": 11,
+  "mb": 21.1,
+  "version": 1
+ },
+ {
   "nr": 217,
   "ordner": "massiv_217_yazgulem_range",
   "name": "Yazgulem Range",
