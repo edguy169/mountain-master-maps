@@ -1,0 +1,10 @@
+Widersprüche im Massiv 96, 11241 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     91  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1141 (x 6869, y 7436) 4661 bis 4671 m, 7 Grad, Weg und Geröll, Boden Wasser, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 2264 (x 7634, y 8145) 5010 bis 5016 m, 14 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 2538 (x 5360, y 8280) 4259 bis 4265 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 3139 (x 7753, y 8732) 4838 bis 4913 m, 33 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 10557 (x 6493, y 7039) 4728 bis 4771 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS        Route Nordwand zur Nordostschulter geht zwischendurch 318 m bergab
+WIDERSPRUCHSFREI: ja

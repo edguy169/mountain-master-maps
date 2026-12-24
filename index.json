@@ -529,6 +529,17 @@
  },
  {
   "nr": 96,
+  "ordner": "massiv_96_ecuadorian_andes_illiniza_sur",
+  "name": "Ecuadorian Andes, Illiniza Sur",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 11241,
+  "routen": 17,
+  "mb": 4.7,
+  "version": 1
+ },
+ {
+  "nr": 96,
   "ordner": "massiv_96_ecuadorian_andes_sangay",
   "name": "Ecuadorian Andes, Sangay",
   "art": "Massiv",
