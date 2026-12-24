@@ -1353,6 +1353,17 @@
   "version": 1
  },
  {
+  "nr": 162,
+  "ordner": "massiv_162_suesca",
+  "name": "Suesca",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 543,
+  "routen": 12,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 163,
   "ordner": "massiv_163_cordillera_huayhuash",
   "name": "Cordillera Huayhuash",

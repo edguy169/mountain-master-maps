@@ -1,0 +1,329 @@
+{
+ "format": 1,
+ "nr": 162,
+ "name": "Suesca",
+ "ordner": "massiv_162_suesca",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32618,
+ "ursprung": [
+  633600.5,
+  563799.5
+ ],
+ "groesse": [
+  1399.0,
+  899.0
+ ],
+ "zmin": 2564.624755859375,
+ "zmax": 2676.184814453125,
+ "halbkugel": "N",
+ "hauptwind_grad": 274,
+ "baumgrenze": 3750,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 1400,
+  "ny": 900
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 2550.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 2.0,
+    "nx": 700,
+    "ny": 450
+   },
+   {
+    "stufe": 1,
+    "res": 1.0,
+    "nx": 1400,
+    "ny": 900
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.714
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "stueck": {
+  "nr": "196.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.1,
+  "einheiten": 6,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01rocas_de_suesca",
+  "e02rocas_de_suesca_2",
+  "e03rocas_de_suesca_3",
+  "e04rocas_de_suesca_4"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01rocas_de_suesca",
+   "datei": 0,
+   "ort": [
+    488.2,
+    401.6,
+    2611.7
+   ],
+   "felder_von": 371,
+   "felder": 111
+  },
+  {
+   "kurz": "e02rocas_de_suesca_2",
+   "datei": 1,
+   "ort": [
+    789.7,
+    385.8,
+    2638.3
+   ],
+   "felder_von": 482,
+   "felder": 46
+  },
+  {
+   "kurz": "e03rocas_de_suesca_3",
+   "datei": 2,
+   "ort": [
+    1087.2,
+    245.7,
+    2629.6
+   ],
+   "felder_von": 528,
+   "felder": 6
+  },
+  {
+   "kurz": "e04rocas_de_suesca_4",
+   "datei": 3,
+   "ort": [
+    940.7,
+    346.8,
+    2648.0
+   ],
+   "felder_von": 534,
+   "felder": 9
+  }
+ ],
+ "waende": [
+  {
+   "name": "Rocas de Suesca",
+   "wand": "e01rocas_de_suesca",
+   "mitte": [
+    488.2,
+    401.6,
+    2611.7
+   ],
+   "blick_grad": 149,
+   "breite": 373,
+   "hoehe": 90,
+   "s": [
+    0.0,
+    373.0
+   ]
+  },
+  {
+   "name": "Rocas de Suesca, Teil",
+   "wand": "e02rocas_de_suesca_2",
+   "mitte": [
+    789.7,
+    386.0,
+    2638.3
+   ],
+   "blick_grad": 163,
+   "breite": 377,
+   "hoehe": 96,
+   "s": [
+    0.0,
+    376.9
+   ]
+  },
+  {
+   "name": "Rocas de Suesca, Teil 2",
+   "wand": "e03rocas_de_suesca_3",
+   "mitte": [
+    1087.2,
+    245.7,
+    2629.6
+   ],
+   "blick_grad": 149,
+   "breite": 46,
+   "hoehe": 49,
+   "s": [
+    5.0,
+    51.0
+   ]
+  },
+  {
+   "name": "Rocas de Suesca, Teil 3",
+   "wand": "e04rocas_de_suesca_4",
+   "mitte": [
+    940.7,
+    346.8,
+    2648.0
+   ],
+   "blick_grad": 56,
+   "breite": 92,
+   "hoehe": 47,
+   "s": [
+    0.0,
+    92.0
+   ]
+  }
+ ],
+ "felder": 543,
+ "felder_gelaende": 371,
+ "routen": 12,
+ "bau": {
+  "sekunden": 7,
+  "speicher_mb": 206,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 111,
+    "nf": 222,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 206
+   },
+   {
+    "nr": 2,
+    "n0": 106,
+    "nf": 152,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 201
+   },
+   {
+    "nr": 3,
+    "n0": 65,
+    "nf": 71,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 186
+   },
+   {
+    "nr": 4,
+    "n0": 82,
+    "nf": 91,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 190
+   },
+   {
+    "nr": 5,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 6,
+    "n0": 2,
+    "nf": 2,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus DEM GLO-30 (30 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
