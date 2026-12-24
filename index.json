@@ -891,6 +891,17 @@
   "version": 1
  },
  {
+  "nr": 170,
+  "ordner": "massiv_170_baffin_island_auyuittuq",
+  "name": "Baffin Island, Auyuittuq",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 119192,
+  "routen": 40,
+  "mb": 40.5,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
