@@ -264,6 +264,17 @@
   "version": 1
  },
  {
+  "nr": 152,
+  "ordner": "massiv_152_joshua_tree",
+  "name": "Joshua Tree",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 942,
+  "routen": 29,
+  "mb": 1.3,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",

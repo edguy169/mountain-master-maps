@@ -1,0 +1,513 @@
+{
+ "format": 1,
+ "nr": 152,
+ "name": "Joshua Tree",
+ "ordner": "massiv_152_joshua_tree",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 26911,
+ "ursprung": [
+  576400.5,
+  3764599.5
+ ],
+ "groesse": [
+  3399.0,
+  3499.0
+ ],
+ "zmin": 1273.412353515625,
+ "zmax": 1507.70654296875,
+ "halbkugel": "N",
+ "hauptwind_grad": 270,
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 3400,
+  "ny": 3500
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1250.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 4.0,
+    "nx": 850,
+    "ny": 875
+   },
+   {
+    "stufe": 1,
+    "res": 2.0,
+    "nx": 1700,
+    "ny": 1750
+   },
+   {
+    "stufe": 2,
+    "res": 1.0,
+    "nx": 3400,
+    "ny": 3500
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     3,
+     6
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 7,
+     "ohne_eigene_hoehe": 0.881
+    },
+    {
+     "stufe": 2,
+     "kacheln": 18,
+     "ohne_eigene_hoehe": 0.814
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.8,
+  0.68,
+  0.55
+ ],
+ "stueck": {
+  "nr": "187.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.2,
+  "einheiten": 10,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01intersection_nord",
+  "e01intersection_sued",
+  "e02old_woman",
+  "e03cyclops",
+  "e04hidden_tower",
+  "e05saddle"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw",
+  "waende/netze_05.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01intersection_nord",
+   "datei": 0,
+   "ort": [
+    865.3,
+    444.0,
+    1295.6
+   ],
+   "felder_von": 770,
+   "felder": 36
+  },
+  {
+   "kurz": "e01intersection_sued",
+   "datei": 0,
+   "ort": [
+    854.8,
+    473.0,
+    1295.4
+   ],
+   "felder_von": 806,
+   "felder": 30
+  },
+  {
+   "kurz": "e02old_woman",
+   "datei": 1,
+   "ort": [
+    812.2,
+    289.8,
+    1298.1
+   ],
+   "felder_von": 836,
+   "felder": 41
+  },
+  {
+   "kurz": "e03cyclops",
+   "datei": 2,
+   "ort": [
+    1197.4,
+    491.0,
+    1293.3
+   ],
+   "felder_von": 877,
+   "felder": 23
+  },
+  {
+   "kurz": "e04hidden_tower",
+   "datei": 3,
+   "ort": [
+    403.1,
+    522.7,
+    1306.3
+   ],
+   "felder_von": 900,
+   "felder": 7
+  },
+  {
+   "kurz": "e05saddle",
+   "datei": 4,
+   "ort": [
+    3041.7,
+    2734.9,
+    1411.0
+   ],
+   "felder_von": 907,
+   "felder": 35
+  }
+ ],
+ "waende": [
+  {
+   "name": "Intersection Rock, Nord- und Ostseite",
+   "wand": "e01intersection_nord",
+   "mitte": [
+    865.3,
+    444.0,
+    1295.6
+   ],
+   "blick_grad": 217,
+   "breite": 90,
+   "hoehe": 37,
+   "s": [
+    0.0,
+    89.5
+   ]
+  },
+  {
+   "name": "Intersection Rock, West- und Südseite",
+   "wand": "e01intersection_sued",
+   "mitte": [
+    854.8,
+    473.0,
+    1295.4
+   ],
+   "blick_grad": 26,
+   "breite": 92,
+   "hoehe": 40,
+   "s": [
+    0.0,
+    92.0
+   ]
+  },
+  {
+   "name": "The Old Woman",
+   "wand": "e02old_woman",
+   "mitte": [
+    812.2,
+    289.8,
+    1298.1
+   ],
+   "blick_grad": 341,
+   "breite": 159,
+   "hoehe": 36,
+   "s": [
+    0.0,
+    159.0
+   ]
+  },
+  {
+   "name": "Cyclops Rock",
+   "wand": "e03cyclops",
+   "mitte": [
+    1197.4,
+    491.0,
+    1293.3
+   ],
+   "blick_grad": 67,
+   "breite": 127,
+   "hoehe": 36,
+   "s": [
+    53.5,
+    180.5
+   ]
+  },
+  {
+   "name": "Hidden Tower",
+   "wand": "e04hidden_tower",
+   "mitte": [
+    403.1,
+    522.7,
+    1306.3
+   ],
+   "blick_grad": 155,
+   "breite": 52,
+   "hoehe": 24,
+   "s": [
+    0.0,
+    52.4
+   ]
+  },
+  {
+   "name": "Saddle Rocks",
+   "wand": "e05saddle",
+   "mitte": [
+    3041.7,
+    2734.9,
+    1411.0
+   ],
+   "blick_grad": 139,
+   "breite": 153,
+   "hoehe": 92,
+   "s": [
+    0.0,
+    153.0
+   ]
+  }
+ ],
+ "felder": 942,
+ "felder_gelaende": 770,
+ "routen": 29,
+ "bau": {
+  "sekunden": 19,
+  "speicher_mb": 210,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 136,
+    "nf": 202,
+    "nw": 2,
+    "sekunden": 4,
+    "speicher_mb": 197
+   },
+   {
+    "nr": 2,
+    "n0": 121,
+    "nf": 162,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 195
+   },
+   {
+    "nr": 3,
+    "n0": 181,
+    "nf": 204,
+    "nw": 1,
+    "sekunden": 5,
+    "speicher_mb": 200
+   },
+   {
+    "nr": 4,
+    "n0": 79,
+    "nf": 86,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 187
+   },
+   {
+    "nr": 5,
+    "n0": 222,
+    "nf": 257,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 210
+   },
+   {
+    "nr": 6,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 7,
+    "n0": 3,
+    "nf": 3,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 8,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 10,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "USGS 3DEP, Laserscan 1 m (südöstliches Kalifornien 2017), Hidden Tower aus der Punktwolke desselben Scans, weit weg von den Felsen Copernicus 30 m"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
