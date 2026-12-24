@@ -1859,6 +1859,17 @@
   "version": 1
  },
  {
+  "nr": 225,
+  "ordner": "massiv_225_vatnajoekull_oerfi",
+  "name": "Vatnajökull / Öræfi",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 42324,
+  "routen": 13,
+  "mb": 11.7,
+  "version": 1
+ },
+ {
   "nr": 226,
   "ordner": "massiv_226_zion_canyon",
   "name": "Zion Canyon",
