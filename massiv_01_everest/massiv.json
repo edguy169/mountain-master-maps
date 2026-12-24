@@ -580,8 +580,8 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.821,
-    "mittel": 0.157,
+    "fein": 0.823,
+    "mittel": 0.156,
     "grob": 0.021
    },
    "je_stufe": [
@@ -63049,7 +63049,7 @@
  "felder_gelaende": 459990,
  "routen": 146,
  "bau": {
-  "sekunden": 1259,
+  "sekunden": 1273,
   "speicher_mb": 1156,
   "einheiten": [
    {
@@ -63065,7 +63065,7 @@
     "n0": 82585,
     "nf": 107114,
     "nw": 834,
-    "sekunden": 206,
+    "sekunden": 209,
     "speicher_mb": 1048
    },
    {
@@ -63073,7 +63073,7 @@
     "n0": 52789,
     "nf": 64944,
     "nw": 306,
-    "sekunden": 152,
+    "sekunden": 154,
     "speicher_mb": 682
    },
    {
@@ -63081,16 +63081,16 @@
     "n0": 51159,
     "nf": 69548,
     "nw": 527,
-    "sekunden": 117,
-    "speicher_mb": 702
+    "sekunden": 119,
+    "speicher_mb": 701
    },
    {
     "nr": 5,
     "n0": 53355,
     "nf": 67997,
     "nw": 616,
-    "sekunden": 132,
-    "speicher_mb": 575
+    "sekunden": 133,
+    "speicher_mb": 576
    },
    {
     "nr": 6,
@@ -63098,7 +63098,7 @@
     "nf": 40153,
     "nw": 224,
     "sekunden": 80,
-    "speicher_mb": 496
+    "speicher_mb": 497
    },
    {
     "nr": 7,
@@ -63113,8 +63113,8 @@
     "n0": 31375,
     "nf": 43455,
     "nw": 344,
-    "sekunden": 96,
-    "speicher_mb": 481
+    "sekunden": 97,
+    "speicher_mb": 483
    },
    {
     "nr": 9,
