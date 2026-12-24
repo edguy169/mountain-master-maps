@@ -1,0 +1,25 @@
+Widersprüche im Massiv 166, 236245 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      4  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 113167 (x 25185, y 26325) 1862 bis 1881 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 154548 (x 11523, y 23994) 2522 bis 2564 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 193551 (x 36011, y 21390) 2026 bis 2070 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 234732 (x 40340, y 19644) 2270 bis 2310 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    117  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 7273 (x 12973, y 5456) 3093 bis 3110 m, 48 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 74584 (x 27241, y 15461) 5864 bis 5892 m, 33 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 103467 (x 26768, y 20642) 3184 bis 3212 m, 42 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 122435 (x 13232, y 13520) 5036 bis 5066 m, 53 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 235083 (x 38223, y 20896) 2150 bis 2198 m, 65 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route King Trench (Weg der Erstbesteiger) geht zwischendurch 487 m bergab
+HINWEIS        Route Hummingbird Ridge (Zentraler Südgrat) geht zwischendurch 257 m bergab
+HINWEIS        Route Catenary Ridge zum Ostgipfel geht zwischendurch 471 m bergab
+HINWEIS        Route HubSew Ridge (Ostsüdostgrat) geht zwischendurch 222 m bergab
+HINWEIS        Route Independence Ridge (Nordostgrat in der Nordwand) geht zwischendurch 472 m bergab
+HINWEIS        Route Centennial Ridge geht zwischendurch 391 m bergab
+HINWEIS        Route Nordwestgrat geht zwischendurch 335 m bergab
+HINWEIS        Route Westgrat zum Westgipfel geht zwischendurch 396 m bergab
+HINWEIS        Route Nordsporn (Schuttenberg, damals Nordwestgrat genannt) geht zwischendurch 292 m bergab
+HINWEIS        Route Orion Spur geht zwischendurch 222 m bergab
+HINWEIS        Route Südgrat geht zwischendurch 193 m bergab
+WIDERSPRUCHSFREI: ja
