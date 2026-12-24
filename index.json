@@ -88,6 +88,17 @@
   "version": 2
  },
  {
+  "nr": 13,
+  "ordner": "massiv_13_nanga_parbat",
+  "name": "Nanga Parbat",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 334166,
+  "routen": 13,
+  "mb": 41.8,
+  "version": 1
+ },
+ {
   "nr": 14,
   "ordner": "massiv_14_deborah",
   "name": "Alaska Range, Mount Deborah",
