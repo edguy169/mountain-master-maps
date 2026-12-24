@@ -231,6 +231,17 @@
   "version": 1
  },
  {
+  "nr": 26,
+  "ordner": "massiv_26_hochschwab",
+  "name": "Hochschwab",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 43593,
+  "routen": 13,
+  "mb": 13.8,
+  "version": 1
+ },
+ {
   "nr": 27,
   "ordner": "massiv_27_ortler_adamello_brenta",
   "name": "Ortler, Adamello und Brenta",
