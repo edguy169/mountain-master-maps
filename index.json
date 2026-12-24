@@ -726,6 +726,17 @@
   "version": 1
  },
  {
+  "nr": 168,
+  "ordner": "massiv_168_panmah_muztagh",
+  "name": "Panmah Muztagh",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 89300,
+  "routen": 36,
+  "mb": 20.9,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
