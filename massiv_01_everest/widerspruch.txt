@@ -1,0 +1,54 @@
+Widersprüche im Massiv 1, 602791 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    122  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 23969 (x 22375, y 16415) 6431 bis 6460 m, 52 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 241018 (x 24500, y 37850) 5314 bis 5322 m, 36 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 338574 (x 21606, y 8802) 5829 bis 5876 m, 48 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 413275 (x 10597, y 28550) 4696 bis 4716 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 596606 (x 4324, y 15753) 5574 bis 5618 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    699  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 87 (x 26995, y 10223) 6274 bis 6297 m, 5 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 3
+             Feld 75941 (x 25584, y 23568) 5920 bis 5955 m, 12 Grad, Felsgrat, Boden Firn, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 2
+             Feld 204377 (x 17343, y 30602) 5582 bis 5658 m, 60 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 2
+             Feld 391271 (x 10726, y 19323) 5196 bis 5246 m, 41 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 7, Griffe 2, Haken 2, Lager 0
+             Feld 601851 (x 53678, y 27447) 4798 bis 4846 m, 75 Grad, Eiswand, Boden Eis, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
+HINWEIS        Route Westwand des Nordsattels, Nordwestwand und Nordgrat zum Nordgipfel (Tschechen 1994, Zuordnung zum Eintrag West Col / Northwest Ridge) geht zwischendurch 736 m bergab
+HINWEIS        Route Nordgrat von Westen über die Kopfwand zum Nordsattel (Versuch der Amerikaner 1980, Nordgipfel nicht erreicht) geht zwischendurch 523 m bergab
+HINWEIS        Route Nordwestwand zum Nordgipfel (Niederländer 1983, Erstbesteigung des Nordgipfels) geht zwischendurch 559 m bergab
+HINWEIS        Route Ciao Patrick: Nordwestwand und Nordgrat zum Nordgipfel (Moro, Tassi, Urubko 2004) geht zwischendurch 501 m bergab
+HINWEIS        Route Südwand direkt (Versuch Herbst 2000, abgebrochen bei 7000 m) geht zwischendurch 200 m bergab
+HINWEIS        Route Kanadische Variante: Nordsporn, Westgrat und Hornbein-Couloir geht zwischendurch 242 m bergab
+HINWEIS        Route Südwand, Mittelgrat (Erstbesteigung 1961, Bonington-Route) geht zwischendurch 193 m bergab
+HINWEIS        Route Westwand zum Nordwestgipfel (Humar und Jeglič 1997) geht zwischendurch 172 m bergab
+HINWEIS        Route Westgrat über den Südwestpfeiler (Versuch der Kanadier 1981, bis 6400 m) geht zwischendurch 243 m bergab
+HINWEIS        Route Makalu La Route (Erstbesteigung 1954): über das Nordwestkar zum Makalu La, dann kurze Südwand zum Gipfelgrat geht zwischendurch 258 m bergab
+HINWEIS        Route Südwand (Versuch der Spanier 1982, die Himalayan Database nennt sie die Route von Terray) geht zwischendurch 272 m bergab
+HINWEIS        Route Südwestpfeiler zum Südostgipfel (Tschechoslowaken 1976, CSSR-Pfeiler) geht zwischendurch 242 m bergab
+HINWEIS        Route Westpfeiler (Franzosen 1971) geht zwischendurch 198 m bergab
+HINWEIS        Route Westgrat (Franzosen 1971, gleiche Linie wie der Westpfeiler) geht zwischendurch 198 m bergab
+HINWEIS        Route Nordostgrat von Tibet (Japaner 1995), Anschluss an den Normalweg geht zwischendurch 709 m bergab
+HINWEIS        Route Westwand, Versuch Kurtyka und MacIntyre (Herbst 1981) geht zwischendurch 213 m bergab
+HINWEIS        Route Südwand und Südostgrat, Versuch der Amerikaner (Kalifornier) 1954 geht zwischendurch 161 m bergab
+HINWEIS        Route Makalu La Seite, Versuch der Neuseeländer (Hillary) 1954 geht zwischendurch 229 m bergab
+HINWEIS        Route Nordgrat (Franzosen 1979) geht zwischendurch 183 m bergab
+HINWEIS        Route Nordostsporn zum Nordgrat (Australier 1981) geht zwischendurch 228 m bergab
+HINWEIS        Route Nordostwand (Kennedy und Buhler, Winter 1985) geht zwischendurch 281 m bergab
+HINWEIS        Route Nordwestgrat (Briten 2001) geht zwischendurch 180 m bergab
+HINWEIS        Route Versuch Nordostsporn zum Nordgrat (Briten 1959) geht zwischendurch 355 m bergab
+HINWEIS        Route Leichtester Weg: Südostgrat von der Hunku-Seite über den West Col und Lager 2 zur Gratschneide und zum Gipfel geht zwischendurch 759 m bergab
+HINWEIS        Route Ostgrat, Nordostwand und Nordgrat (Spanier 1980) geht zwischendurch 259 m bergab
+HINWEIS        Route Westpfeiler in der Westwand, Abstieg über den Südostgrat (Russen 1995) geht zwischendurch 166 m bergab
+HINWEIS        Route Heavenly Trap: Westwand links vom russischen Pfeiler (Holeček und Groh 2021) geht zwischendurch 240 m bergab
+HINWEIS        Route Nordpfeiler "Into the Light" (DeTray und Griffin, November 2015), nur bis zum Gipfelplateau geht zwischendurch 398 m bergab
+HINWEIS        Route Normalroute von Norden (Erstbesteigung 1953): von Khare über den Mera La und das Hochlager zum Zentralgipfel geht zwischendurch 461 m bergab
+HINWEIS        Route Nordgipfel (Mera North) über die Gletscherhänge im Norden, Franzosen 1973: Weg nur dem Namen nach belegt geht zwischendurch 461 m bergab
+HINWEIS        Route Südwestgrat von Norden (Erstbesteigung 1935): vom Rongbuk-Tal über den West-Rongbuk-Gletscher zum Sattel zwischen Pumori und Lingtren und über den Südwestgrat zum Gipfel geht zwischendurch 247 m bergab
+HINWEIS        Route Nordwand (nur der Name ist belegt, Verlauf geschätzt) geht zwischendurch 247 m bergab
+HINWEIS        Route Südostwand und Nordostgrat (Erstbesteigung 1962, Lenser) geht zwischendurch 205 m bergab
+HINWEIS        Route Leichtester Weg: Südostrippe und Ostgrat (Normalroute heute) geht zwischendurch 205 m bergab
+HINWEIS        Route Westwand (Japaner 1974, Alpine Club Unpo) geht zwischendurch 160 m bergab
+HINWEIS        Route Südwand direkt, Versuch von Torok und Capusan 2017 (bis 6800 m) geht zwischendurch 228 m bergab
+HINWEIS        Route Südostwand, neue Linie zum Französischen Südpfeiler (Slowenen 1997, Versuch bis 6250 m) geht zwischendurch 205 m bergab
+HINWEIS        Route Nordostwand (Amerikanische Route 1984) geht zwischendurch 238 m bergab
+HINWEIS        Route Ostgrat bzw. Südostgrat (Etherington und Schneider, Dezember 1989; zweite Begehung 2007 nach Alpinist): Grat zum Oberrand der Südostwand und zum Gipfel geht zwischendurch 183 m bergab
+WIDERSPRUCHSFREI: ja
