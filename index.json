@@ -759,6 +759,17 @@
   "version": 1
  },
  {
+  "nr": 122,
+  "ordner": "massiv_122_warrumbungles",
+  "name": "Warrumbungles",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 12487,
+  "routen": 17,
+  "mb": 5.2,
+  "version": 1
+ },
+ {
   "nr": 127,
   "ordner": "massiv_127_devils_tower",
   "name": "Devils Tower",
