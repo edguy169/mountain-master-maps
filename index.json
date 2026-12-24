@@ -419,6 +419,17 @@
  },
  {
   "nr": 96,
+  "ordner": "massiv_96_ecuadorian_andes_cayambe",
+  "name": "Ecuadorian Andes, Cayambe",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 20198,
+  "routen": 6,
+  "mb": 6.5,
+  "version": 1
+ },
+ {
+  "nr": 96,
   "ordner": "massiv_96_ecuadorian_andes_chimborazo",
   "name": "Ecuadorian Andes, Chimborazo",
   "art": "Massiv",
