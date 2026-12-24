@@ -1,0 +1,15 @@
+Widersprüche im Massiv 166, 110196 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 100780 (x 8485, y 6171) 2422 bis 2462 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    102  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3344 (x 8295, y 5310) 2164 bis 2217 m, 14 Grad, Firngrat, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
+             Feld 42294 (x 10832, y 14102) 4315 bis 4361 m, 48 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 67230 (x 3200, y 18402) 945 bis 974 m, 28 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 77206 (x 4155, y 21044) 979 bis 1009 m, 36 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 108848 (x 3287, y 10380) 3546 bis 3594 m, 72 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Abruzzengrat geht zwischendurch 210 m bergab
+HINWEIS        Route Südwestgrat (Harvard-Route) geht zwischendurch 537 m bergab
+HINWEIS        Route Nordseite über Mount Newton und Russell-Sattel geht zwischendurch 643 m bergab
+HINWEIS        Route Überschreitung Südgrat zum Russell-Sattel geht zwischendurch 1873 m bergab
+WIDERSPRUCHSFREI: ja

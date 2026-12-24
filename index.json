@@ -484,6 +484,17 @@
   "version": 1
  },
  {
+  "nr": 166,
+  "ordner": "massiv_166_saint_elias_mountains_mount_saint_elias",
+  "name": "Saint Elias Mountains, Mount Saint Elias",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 110196,
+  "routen": 10,
+  "mb": 16.3,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
