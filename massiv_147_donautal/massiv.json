@@ -369,23 +369,23 @@
  "felder_gelaende": 826,
  "routen": 24,
  "bau": {
-  "sekunden": 17,
-  "speicher_mb": 230,
+  "sekunden": 19,
+  "speicher_mb": 231,
   "einheiten": [
    {
     "nr": 1,
     "n0": 653,
     "nf": 790,
     "nw": 3,
-    "sekunden": 9,
-    "speicher_mb": 230
+    "sekunden": 11,
+    "speicher_mb": 231
    },
    {
     "nr": 2,
     "n0": 158,
     "nf": 186,
     "nw": 3,
-    "sekunden": 7,
+    "sekunden": 8,
     "speicher_mb": 182
    },
    {

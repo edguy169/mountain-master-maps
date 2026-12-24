@@ -1,6 +1,6 @@
 # Offen und geschätzt: Stück 182.1, Donautal
 
-Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 36 eingebauten Fehlern gefunden
+Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 36 eingebauten Fehlern gefunden
 
 | Was | Wert |
 |---|---|
@@ -14,8 +14,6 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Berg | Routen |
 |---|---|
-| Schaufelsen | 11 |
-| Stuhlfels | 11 |
 
 ## Gefahren, Anteil der Felder mit Stufe 0 / 1 / 2 / 3
 
