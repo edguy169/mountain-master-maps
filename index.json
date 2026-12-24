@@ -1155,6 +1155,17 @@
   "version": 1
  },
  {
+  "nr": 185,
+  "ordner": "massiv_185_central_mexican_volcanoes_pico_de_orizaba",
+  "name": "Central Mexican Volcanoes, Pico de Orizaba",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 17086,
+  "routen": 9,
+  "mb": 5.8,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
