@@ -209,6 +209,17 @@
   "version": 1
  },
  {
+  "nr": 20,
+  "ordner": "massiv_20_allgaeuer_und_lechtaler_alpen",
+  "name": "Allgäuer und Lechtaler Alpen",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 289451,
+  "routen": 43,
+  "mb": 69.9,
+  "version": 1
+ },
+ {
   "nr": 24,
   "ordner": "massiv_24_grossglockner_zillertal",
   "name": "Großglockner und Zillertaler Alpen",
