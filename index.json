@@ -462,6 +462,17 @@
   "version": 1
  },
  {
+  "nr": 187,
+  "ordner": "massiv_187_southern_patagonian_icefield_lautaro",
+  "name": "Southern Patagonian Icefield, Lautaro",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 28232,
+  "routen": 6,
+  "mb": 6.4,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
