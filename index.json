@@ -22,6 +22,17 @@
   "version": 1
  },
  {
+  "nr": 10,
+  "ordner": "massiv_10_fitz_roy_cerro_torre",
+  "name": "Fitz Roy und Cerro Torre",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 114735,
+  "routen": 343,
+  "mb": 28.5,
+  "version": 1
+ },
+ {
   "nr": 38,
   "ordner": "massiv_38_mount_whitney",
   "name": "High Sierra, Mount Whitney",

@@ -1,0 +1,28 @@
+Widersprüche im Massiv 10, 114735 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 14721 (x 12625, y 13099) 2528 bis 2558 m, 51 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 3, Griffe 5, Haken 2, Lager 0
+             Feld 38164 (x 17495, y 22184) 1448 bis 1477 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 93550 (x 21092, y 10124) 968 bis 983 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 97792 (x 11718, y 13239) 2182 bis 2202 m, 38 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+             Feld 110612 (x 8660, y 14469) 2086 bis 2102 m, 68 Grad, Rinne, Boden Fels, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+HINWEIS    365  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 589 (x 13202, y 7311) 650 bis 665 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 48232 (x 8543, y 13799) 2214 bis 2273 m, 49 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 86798 (x 9606, y 10344) 2091 bis 2158 m, 51 Grad, Steiles und dünnes Eis, Boden Firn, Fels 5, Eis 5, Griffe 5, Haken 0, Lager 0
+             Feld 104822 (x 12005, y 14890) 1522 bis 1542 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 114720 (x 8900, y 10645) 2298 bis 2326 m, 62 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 2, Griffe 5, Haken 2, Lager 0
+HINWEIS        Route Patagonian Werewolfs (Westwand) geht zwischendurch 237 m bergab
+HINWEIS        Route Manos al Cielo (Westwand) geht zwischendurch 189 m bergab
+HINWEIS        Route Bossanova (Westwand) geht zwischendurch 237 m bergab
+HINWEIS        Route Cosas Patagónicas (Nordwestwand) geht zwischendurch 155 m bergab
+HINWEIS        Route Hypermermoz (Nordwestwand) geht zwischendurch 155 m bergab
+HINWEIS        Route Barriga Patagónica (Westwand) geht zwischendurch 177 m bergab
+HINWEIS        Route Austríaca (Südpfeiler) geht zwischendurch 152 m bergab
+HINWEIS        Route Crouch-Brooks (Südwestwand, bis zur Austriaca) geht zwischendurch 152 m bergab
+HINWEIS        Route Línea Hermanos Gallego (Südostwand, linke Seite) geht zwischendurch 203 m bergab
+HINWEIS        Route All You Need Is Love (rechter Pfeiler der Westwand) geht zwischendurch 164 m bergab
+HINWEIS        Route Pepe Rayo (Nordwestwand, links) geht zwischendurch 177 m bergab
+HINWEIS        Route Pilar Canino (Westwand, Pfeiler) geht zwischendurch 150 m bergab
+HINWEIS        Route Skull Fuck (Westwand, Pfeiler rechts) geht zwischendurch 193 m bergab
+WIDERSPRUCHSFREI: ja
