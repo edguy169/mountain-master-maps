@@ -924,6 +924,17 @@
   "version": 1
  },
  {
+  "nr": 196,
+  "ordner": "massiv_196_suedgroenland_tasermiut",
+  "name": "Südgrönland, Tasermiut",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 71958,
+  "routen": 34,
+  "mb": 24.4,
+  "version": 1
+ },
+ {
   "nr": 197,
   "ordner": "massiv_197_academy_of_sciences_range",
   "name": "Academy of Sciences Range",
