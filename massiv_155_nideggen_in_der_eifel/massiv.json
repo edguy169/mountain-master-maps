@@ -1,0 +1,350 @@
+{
+ "format": 1,
+ "nr": 155,
+ "name": "Nideggen in der Eifel",
+ "ordner": "massiv_155_nideggen_in_der_eifel",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32632,
+ "ursprung": [
+  321100.5,
+  5619999.5
+ ],
+ "groesse": [
+  1499.0,
+  2499.0
+ ],
+ "zmin": 201.11422729492188,
+ "zmax": 348.3918762207031,
+ "halbkugel": "N",
+ "hauptwind_grad": 231,
+ "baumgrenze": 1700,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 1500,
+  "ny": 2500
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 160.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 4.0,
+    "nx": 375,
+    "ny": 625
+   },
+   {
+    "stufe": 1,
+    "res": 2.0,
+    "nx": 750,
+    "ny": 1250
+   },
+   {
+    "stufe": 2,
+    "res": 1.0,
+    "nx": 1500,
+    "ny": 2500
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 5,
+     "ohne_eigene_hoehe": 0.912
+    },
+    {
+     "stufe": 2,
+     "kacheln": 10,
+     "ohne_eigene_hoehe": 0.824
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "stueck": {
+  "nr": "190.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.1,
+  "einheiten": 6,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01nideggener_felsen",
+  "e02nideggener_felsen_2",
+  "e03nideggener_felsen_3"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01nideggener_felsen",
+   "datei": 0,
+   "ort": [
+    699.7,
+    2202.0,
+    282.6
+   ],
+   "felder_von": 134,
+   "felder": 38
+  },
+  {
+   "kurz": "e02nideggener_felsen_2",
+   "datei": 1,
+   "ort": [
+    700.4,
+    1189.8,
+    283.1
+   ],
+   "felder_von": 172,
+   "felder": 28
+  },
+  {
+   "kurz": "e03nideggener_felsen_3",
+   "datei": 2,
+   "ort": [
+    381.7,
+    268.9,
+    314.7
+   ],
+   "felder_von": 200,
+   "felder": 14
+  }
+ ],
+ "waende": [
+  {
+   "name": "Nideggener Felsen",
+   "wand": "e01nideggener_felsen",
+   "mitte": [
+    699.7,
+    2202.0,
+    282.6
+   ],
+   "blick_grad": 102,
+   "breite": 194,
+   "hoehe": 34,
+   "s": [
+    0.0,
+    194.0
+   ]
+  },
+  {
+   "name": "Nideggener Felsen, Teil",
+   "wand": "e02nideggener_felsen_2",
+   "mitte": [
+    700.4,
+    1189.8,
+    283.1
+   ],
+   "blick_grad": 346,
+   "breite": 127,
+   "hoehe": 45,
+   "s": [
+    0.0,
+    127.0
+   ]
+  },
+  {
+   "name": "Nideggener Felsen, Teil 2",
+   "wand": "e03nideggener_felsen_3",
+   "mitte": [
+    381.7,
+    268.9,
+    314.7
+   ],
+   "blick_grad": 240,
+   "breite": 78,
+   "hoehe": 23,
+   "s": [
+    0.0,
+    77.5
+   ]
+  }
+ ],
+ "felder": 214,
+ "felder_gelaende": 134,
+ "routen": 8,
+ "bau": {
+  "sekunden": 4,
+  "speicher_mb": 176,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 49,
+    "nf": 87,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 175
+   },
+   {
+    "nr": 2,
+    "n0": 36,
+    "nf": 64,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 176
+   },
+   {
+    "nr": 3,
+    "n0": 27,
+    "nf": 41,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 175
+   },
+   {
+    "nr": 4,
+    "n0": 14,
+    "nf": 14,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 5,
+    "n0": 4,
+    "nf": 4,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 6,
+    "n0": 4,
+    "nf": 4,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "DGM1, Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (1 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "DGM1, Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (1 m), dl-de/by-2-0, Nennung GeoBasis-DE / LVermGeoRP",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

@@ -1331,6 +1331,17 @@
   "version": 1
  },
  {
+  "nr": 155,
+  "ordner": "massiv_155_nideggen_in_der_eifel",
+  "name": "Nideggen in der Eifel",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 214,
+  "routen": 8,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 159,
   "ordner": "massiv_159_pfaelzer_felsenland",
   "name": "Pfälzer Felsenland",
