@@ -13,7 +13,7 @@ Stand 24.12.2026. `pruefen.py 96` meldet `FERTIG: ja`, `widerspruch.py 96` melde
 - **Spalten.** Für die Gletscher der Tropen gibt es keine Messung der Fließgeschwindigkeit. Geschätzt aus Form und Satellitenbild. Auf den Routen zählt, was die Recherche nennt.
 - **Eisschlag.** Gerechnet für die Eiskante über der Yanasacha, dazu die beschriebenen Stellen der Routen.
 - **Lawinen.** Nur ab 4.900 m und auf Gletscher. Die Häufigkeit ist an den Alpen geeicht, für den Äquator gibt es keinen eigenen Wert.
-- **Wechten.** Keine, der gemessene Ostwind ist mit rund 6 m/s dafür zu schwach.
+- **Wechten.** Klein bis mittel, nur auf 47 Feldern am Nordostrand des Kraters. Sie hängen vom Ostwind (gemessen, rund 6 m/s) zum Krater hin über, der Abbruch fällt in den Krater und trifft keine Route.
 - **Ausbrüche und Schlammströme** kennt das Format nicht.
 
 ## Routen
