@@ -11,6 +11,17 @@
   "version": 1
  },
  {
+  "nr": 2,
+  "ordner": "massiv_02_rolwaling_cho_oyu",
+  "name": "Rolwaling und Cho Oyu",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 563799,
+  "routen": 51,
+  "mb": 89.4,
+  "version": 1
+ },
+ {
   "nr": 5,
   "ordner": "massiv_05_mont_blanc",
   "name": "Mont Blanc",

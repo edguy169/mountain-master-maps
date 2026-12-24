@@ -1,0 +1,21 @@
+1. Felder 563799, Punkte im Gelände 37106829, Punkte in Wandnetzen 5933258
+   Stück 1.2 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Gaurishankar             echt  7134 Modell  7128 
+2. Gipfel Tseringma                echt  6333 Modell  6333 
+2. Gipfel Cho Oyu                  echt  8188 Modell  8190 
+2. Gipfel Kang Nachugo             echt  6735 Modell  6735 
+2. Gipfel Chobutse                 echt  6686 Modell  6686 
+2. Gipfel Gyachung Kang            echt  7952 Modell  7952 
+2. Gipfel Melungtse                echt  7181 Modell  7181 
+3. Routen 38 (belegt 0, teilweise 25, geschätzt 13, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 13, davon fehlerhaft 0
+4. Bekannte Lagerplätze 36, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 278 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 462, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 67 %
+8. Weitab große Felder: 11946, im Mittel 19142 m² (alle anderen Felder im Gelände von oben: 449259, im Mittel 3105 m²)
+9. Rand des Stücks 1.2: Randlinie mit 2597 Punkten, geschlossen ja | Randfelder 3680, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 1.1 (gebaut, 664 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 152 (mit Namen 35, nach der Höhe benannt 117) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 91.5 MB
+FERTIG: ja

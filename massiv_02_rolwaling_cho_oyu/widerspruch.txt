@@ -1,0 +1,37 @@
+Widersprüche im Massiv 2, 563799 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    126  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 177 (x 13272, y 25550) 3217 bis 3301 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 68845 (x 17646, y 38013) 4801 bis 4857 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 211542 (x 45416, y 36772) 4992 bis 5022 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 349125 (x 54197, y 11817) 6000 bis 6025 m, 52 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 563322 (x 44674, y 47814) 3902 bis 3926 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    443  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6693 (x 8880, y 28010) 3551 bis 3562 m, 45 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 80304 (x 9588, y 39458) 3626 bis 3660 m, 48 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 137493 (x 40375, y 24976) 5231 bis 5237 m, 4 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 3
+             Feld 303168 (x 56438, y 16648) 6293 bis 6329 m, 51 Grad, Randkluft, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 549852 (x 48828, y 45669) 4986 bis 4998 m, 29 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS        Route Westgrat zum Südgipfel Gauri (britisch-nepalesische Expedition 1979) geht zwischendurch 329 m bergab
+HINWEIS        Route Südostgrat über Dolma Kang zum Südgipfel (Japaner 1984) geht zwischendurch 282 m bergab
+HINWEIS        Route Südostwand, Rinne links zum Südgrat (Australier 1980, Erstbesteigung) geht zwischendurch 193 m bergab
+HINWEIS        Route Leichtester Weg: Normalroute von Tibet über das Chinesische ABC (Nordwestgrat) geht zwischendurch 154 m bergab
+HINWEIS        Route Unterer Westgrat und Tichy-Route (Polen 1986, Gajewski) geht zwischendurch 578 m bergab
+HINWEIS        Route Südwestwand (Kurtyka, Loretan, Troillet 1990), Abstieg über die Normalroute geht zwischendurch 414 m bergab
+HINWEIS        Route Südostpfeiler (Polnisch-kanadische Winterexpedition 1985) geht zwischendurch 265 m bergab
+HINWEIS        Route Südostgrat und Ostgrat (Russen 1991, Efimov) geht zwischendurch 178 m bergab
+HINWEIS        Route Nordwand (Jugoslawen 1988, Tomazin), Abstieg über die Westflanke geht zwischendurch 187 m bergab
+HINWEIS        Route Südsüdwestgrat (Seven Summit Treks 2024, Gelje Sherpa) geht zwischendurch 244 m bergab
+HINWEIS        Route Versuch 1952 (Shipton), Westwand geht zwischendurch 499 m bergab
+HINWEIS        Route Südwestgrat und Südwestwand (Messner, Dacher, Kammerlander 1983) geht zwischendurch 696 m bergab
+HINWEIS        Route Westnordwestgrat vollständig (Wielicki und Bianchi 1993) geht zwischendurch 502 m bergab
+HINWEIS        Route Nordgrat, Free Tibet Route (Cadiach und Ruckensteiner 1996) geht zwischendurch 174 m bergab
+HINWEIS        Route Südostwand, Reincarnation (Urubko und Dedeshko 2009) geht zwischendurch 326 m bergab
+HINWEIS        Route Südostwand (Koblmüller und Furtner 1978, umstritten) geht zwischendurch 326 m bergab
+HINWEIS        Route Südwestwand und Nordwestgrat, Erstbesteigung (Japaner 1964) geht zwischendurch 265 m bergab
+HINWEIS        Route Südwand und Südwestpfeiler (Franzosen und Nepalesen 1986) geht zwischendurch 380 m bergab
+HINWEIS        Route Südwestwand und Südwestgrat (Koreaner 1988) geht zwischendurch 477 m bergab
+HINWEIS        Route Versuch an der Südwand und dem Südwestpfeiler (Basken und Amerikaner 1986, bis 7100 m) geht zwischendurch 191 m bergab
+HINWEIS        Route Nordwestflanke zur Scharte und Ostwand (Deutsche 1972, Erstbesteigung) geht zwischendurch 244 m bergab
+HINWEIS        Route Slovenian Direct, Nordwestwand (Stražar und Marčič 2021) geht zwischendurch 386 m bergab
+WIDERSPRUCHSFREI: ja
