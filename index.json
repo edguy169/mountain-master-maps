@@ -1496,6 +1496,17 @@
   "version": 1
  },
  {
+  "nr": 194,
+  "ordner": "massiv_194_baffin_island_walker_citadel",
+  "name": "Baffin Island, Walker Citadel",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 41099,
+  "routen": 9,
+  "mb": 11.6,
+  "version": 1
+ },
+ {
   "nr": 195,
   "ordner": "massiv_195_bhutan_himalaya_gangkhar_puensum",
   "name": "Bhutan Himalaya, Gangkhar Puensum",
