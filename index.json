@@ -429,6 +429,17 @@
   "version": 1
  },
  {
+  "nr": 60,
+  "ordner": "massiv_60_ben_nevis_und_glencoe",
+  "name": "Ben Nevis und Glencoe",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 26872,
+  "routen": 25,
+  "mb": 10.4,
+  "version": 1
+ },
+ {
   "nr": 70,
   "ordner": "massiv_70_steiner_alpen",
   "name": "Steiner Alpen",

@@ -1,0 +1,16 @@
+Widersprüche im Massiv 60, 26872 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 5775 (x 6418, y 7603) 1289 bis 1297 m, 36 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 10167 (x 9616, y 17647) 183 bis 199 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 13660 (x 10836, y 23398) 424 bis 435 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 26143 (x 8970, y 15770) 243 bis 251 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 26146 (x 8947, y 15780) 242 bis 251 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS    131  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2549 (x 6965, y 5926) 788 bis 853 m, 36 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 1, Eis 1, Griffe 2, Haken 0, Lager 0
+             Feld 4948 (x 6761, y 7231) 996 bis 1078 m, 48 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 5502 (x 7005, y 7490) 1225 bis 1279 m, 52 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 4, Haken 0, Lager 0
+             Feld 15296 (x 12108, y 24636) 805 bis 876 m, 52 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 26869 (x 12899, y 24438) 834 bis 894 m, 78 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS        Route Carn Mòr Dearg Arête geht zwischendurch 160 m bergab
+WIDERSPRUCHSFREI: ja

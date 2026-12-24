@@ -1,0 +1,655 @@
+{
+ "format": 1,
+ "nr": 60,
+ "name": "Ben Nevis und Glencoe",
+ "ordner": "massiv_60_ben_nevis_und_glencoe",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32630,
+ "ursprung": [
+  370802.5,
+  6304197.5
+ ],
+ "groesse": [
+  18445.0,
+  30185.0
+ ],
+ "zmin": -1.2910993099212646,
+ "zmax": 1341.9627685546875,
+ "halbkugel": "N",
+ "hauptwind_grad": 250,
+ "baumgrenze": 1200,
+ "schneegrenze": 1900,
+ "raster": {
+  "res": 5.0,
+  "nx": 3690,
+  "ny": 6038
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": -20.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 462,
+    "ny": 755
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 923,
+    "ny": 1510
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 1845,
+    "ny": 3019
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 3690,
+    "ny": 6038
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.603,
+    "mittel": 0.222,
+    "grob": 0.174
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 19,
+     "ohne_eigene_hoehe": 0.413
+    },
+    {
+     "stufe": 3,
+     "kacheln": 61,
+     "ohne_eigene_hoehe": 0.544
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.215,
+  0.189,
+  0.152
+ ],
+ "stueck": {
+  "nr": "56.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 118.3,
+  "einheiten": 3,
+  "nebengipfel": 17
+ },
+ "wandnetze": [
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003",
+  "e02a004",
+  "e02a005",
+  "e02a006",
+  "e02a007",
+  "e02a008",
+  "e02a009"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_02.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e02a000",
+   "datei": 0,
+   "ort": [
+    12934.3,
+    24380.3,
+    822.3
+   ],
+   "felder_von": 26736,
+   "felder": 25
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 0,
+   "ort": [
+    13050.5,
+    24526.2,
+    691.7
+   ],
+   "felder_von": 26761,
+   "felder": 35
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 0,
+   "ort": [
+    12902.7,
+    24247.4,
+    739.0
+   ],
+   "felder_von": 26796,
+   "felder": 22
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 0,
+   "ort": [
+    12912.1,
+    24699.7,
+    779.5
+   ],
+   "felder_von": 26818,
+   "felder": 18
+  },
+  {
+   "kurz": "e02a004",
+   "datei": 0,
+   "ort": [
+    12835.9,
+    24809.3,
+    736.2
+   ],
+   "felder_von": 26836,
+   "felder": 10
+  },
+  {
+   "kurz": "e02a005",
+   "datei": 0,
+   "ort": [
+    11979.5,
+    23730.8,
+    490.8
+   ],
+   "felder_von": 26846,
+   "felder": 12
+  },
+  {
+   "kurz": "e02a006",
+   "datei": 0,
+   "ort": [
+    11963.8,
+    24379.2,
+    796.3
+   ],
+   "felder_von": 26858,
+   "felder": 3
+  },
+  {
+   "kurz": "e02a007",
+   "datei": 0,
+   "ort": [
+    13062.8,
+    24649.8,
+    625.6
+   ],
+   "felder_von": 26861,
+   "felder": 4
+  },
+  {
+   "kurz": "e02a008",
+   "datei": 0,
+   "ort": [
+    12719.1,
+    24154.9,
+    773.4
+   ],
+   "felder_von": 26865,
+   "felder": 3
+  },
+  {
+   "kurz": "e02a009",
+   "datei": 0,
+   "ort": [
+    12906.3,
+    24440.2,
+    871.0
+   ],
+   "felder_von": 26868,
+   "felder": 4
+  }
+ ],
+ "waende": [],
+ "felder": 26872,
+ "felder_gelaende": 26736,
+ "routen": 25,
+ "bau": {
+  "sekunden": 168,
+  "speicher_mb": 803,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 9652,
+    "nf": 9652,
+    "nw": 0,
+    "sekunden": 51,
+    "speicher_mb": 577
+   },
+   {
+    "nr": 2,
+    "n0": 9093,
+    "nf": 9229,
+    "nw": 10,
+    "sekunden": 76,
+    "speicher_mb": 803
+   },
+   {
+    "nr": 3,
+    "n0": 7991,
+    "nf": 7991,
+    "nw": 0,
+    "sekunden": 33,
+    "speicher_mb": 598
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
