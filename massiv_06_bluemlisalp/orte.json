@@ -1488,7 +1488,7 @@
 },
 {
 "art": "gipfel",
-"name": "Punkt 3.296",
+"name": "Blüemlisalp Rothorn",
 "x": 41020.0,
 "y": 16215.0,
 "z": 3296,
@@ -1497,11 +1497,11 @@
 "hoehe_modell": 3296,
 "baujahr": null,
 "lager": null,
-"quelle": "Höhengitter",
+"quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
 "nebengipfel_von": "OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN",
 "schartenhoehe": 118,
-"hoehe_karte": null
+"hoehe_karte": "3297"
 },
 {
 "art": "gipfel",
@@ -2491,23 +2491,6 @@
 },
 {
 "art": "gipfel",
-"name": "Blüemlisalp Rothorn",
-"x": 40840.0,
-"y": 16105.0,
-"z": 3278,
-"feld": 443186,
-"hoehe_echt": 3278,
-"hoehe_modell": 3274,
-"baujahr": null,
-"lager": null,
-"quelle": "Höhengitter, Name OpenStreetMap",
-"herkunft": "belegt",
-"nebengipfel_von": "OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN",
-"schartenhoehe": 43,
-"hoehe_karte": "3297"
-},
-{
-"art": "gipfel",
 "name": "Stand",
 "x": 31915.0,
 "y": 13805.0,
@@ -2794,22 +2777,5 @@
 "nebengipfel_von": "OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN",
 "schartenhoehe": 31,
 "hoehe_karte": "2130"
-},
-{
-"art": "gipfel",
-"name": "3195",
-"x": 23700.0,
-"y": 25160.0,
-"z": 3195,
-"feld": 88328,
-"hoehe_echt": 3195,
-"hoehe_modell": 3195,
-"baujahr": null,
-"lager": null,
-"quelle": "Höhengitter, Name OpenStreetMap",
-"herkunft": "belegt",
-"nebengipfel_von": "OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL",
-"schartenhoehe": 31,
-"hoehe_karte": null
 }
 ]

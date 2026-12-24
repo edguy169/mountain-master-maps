@@ -60,7 +60,7 @@
 },
 {
 "art": "gipfel",
-"name": "Punkt 3.643",
+"name": "Ciarforon",
 "x": 11115.0,
 "y": 12020.0,
 "z": 3643,
@@ -69,11 +69,11 @@
 "hoehe_modell": 3643,
 "baujahr": null,
 "lager": null,
-"quelle": "Höhengitter",
+"quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
 "nebengipfel_von": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO",
 "schartenhoehe": 343,
-"hoehe_karte": null
+"hoehe_karte": "3642"
 },
 {
 "art": "gipfel",
@@ -332,6 +332,23 @@
 },
 {
 "art": "gipfel",
+"name": "Piccola Torre",
+"x": 11940.0,
+"y": 13585.0,
+"z": 3075,
+"feld": 8644,
+"hoehe_echt": 3075,
+"hoehe_modell": 3075,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter, Name OpenStreetMap",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO",
+"schartenhoehe": 55,
+"hoehe_karte": "3077"
+},
+{
+"art": "gipfel",
 "name": "Testa del Grand Etret",
 "x": 9110.0,
 "y": 14450.0,
@@ -414,6 +431,23 @@
 "nebengipfel_von": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO",
 "schartenhoehe": 51,
 "hoehe_karte": "3438"
+},
+{
+"art": "gipfel",
+"name": "Rocce del Nivolet",
+"x": 3375.0,
+"y": 13115.0,
+"z": 2757,
+"feld": 7404,
+"hoehe_echt": 2757,
+"hoehe_modell": 2757,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter, Name OpenStreetMap",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO",
+"schartenhoehe": 49,
+"hoehe_karte": "2760"
 },
 {
 "art": "gipfel",

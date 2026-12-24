@@ -12,7 +12,7 @@ Stand 24.12.2026, gebaut im Auftrag G3. `pruefen.py 35` meldet `FERTIG: ja`, `wi
 | Routen | 14 echte Routen am Gran Paradiso, dazu 2 Verweise (leichtester Weg und Abstieg), keine ohne Felder |
 | Datenmenge | 21,0 MB |
 | Bauzeit | rund 8 Minuten Rechenzeit in 2 Einheiten |
-| Nebengipfel | 27, davon 25 mit Namen |
+| Nebengipfel | 29, davon 28 mit Namen |
 | Randfelder | 1.126, kein Nachbarstück |
 
 ## Geschätzt oder vereinfacht
@@ -23,4 +23,5 @@ Stand 24.12.2026, gebaut im Auftrag G3. `pruefen.py 35` meldet `FERTIG: ja`, `wi
 - **Zustieg der Ostseite.** Die vier Routen der Ostwand beginnen auf 3.291 m am Gletscher.
 - **Gestein.** Überall Gneis geschätzt.
 - **Gletscher.** Umrisse aus dem Gletscherarchiv, der Gletscher ist heute kleiner. Eis unter 3.100 m, Firn darüber.
-- **Lawinen und Steinschlag.** Lawinen 87,1 / 11,5 / 1,3 / 0,1 % (Stufe 0 bis 3), Steinschlag 87,3 / 10,7 / 1,5 / 0,5 %. Der Normalweg hat fast keinen Steinschlag, nur 2 Felder mit einer Lawinenstufe. Am Nordnordostgrat stehen 15 Felder mit hoher Lawinenstufe, sie liegen in der Flanke zum Grat.
+- **Lawinen und Steinschlag.** Lawinen 87,1 / 11,5 / 1,3 / 0,1 % (Stufe 0 bis 3), Steinschlag 87,5 / 10,7 / 1,6 / 0,2 %. Der Normalweg hat fast keinen Steinschlag, nur 2 Felder mit einer Lawinenstufe. Am Nordnordostgrat gilt der Eishang unter dem Grat als Lawinenstelle.
+- **Steinschlag in der Recherche.** Sie nennt bei jedem Felsabschnitt hohen Steinschlag. Es gilt die Rechnung aus dem Gelände. Die Eisbrüche der Nordwestwand stehen mit mittlerer Stufe auf den Routen, die sie nennen.

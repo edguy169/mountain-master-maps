@@ -12,7 +12,7 @@ Stand 24.12.2026, gebaut im Auftrag G3. `pruefen.py` meldet `FERTIG: ja`, `wider
 | Routen | 25 echte Routen an 7 Bergen, dazu 13 Verweise (leichtester Weg und Abstieg), keine ohne Felder |
 | Datenmenge | 116,9 MB |
 | Bauzeit | rund 41 Minuten Rechenzeit in 15 Einheiten, dazu 1 Minute Zusammensetzen |
-| Nebengipfel | 135 |
+| Nebengipfel | 133, davon 127 mit Namen |
 | Randfelder | 3.436, davon 1.062 am Eiger |
 
 | Berg | Routen |

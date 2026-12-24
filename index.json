@@ -41,7 +41,7 @@
   "felder": 451921,
   "routen": 38,
   "mb": 115.2,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 9,
@@ -77,6 +77,17 @@
   "version": 1
  },
  {
+  "nr": 33,
+  "ordner": "massiv_33_ecrins",
+  "name": "Écrins",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 306091,
+  "routen": 93,
+  "mb": 84.9,
+  "version": 1
+ },
+ {
   "nr": 35,
   "ordner": "massiv_35_gran_paradiso",
   "name": "Gran Paradiso",
@@ -85,7 +96,7 @@
   "felder": 59007,
   "routen": 16,
   "mb": 20.6,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 38,
