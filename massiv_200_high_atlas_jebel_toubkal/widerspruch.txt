@@ -1,0 +1,15 @@
+Widersprüche im Massiv 200, 62135 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 26876 (x 6270, y 7005) 2467 bis 2471 m, 36 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 44467 (x 5192, y 15012) 3199 bis 3231 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 57621 (x 5615, y 18500) 2892 bis 2906 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     77  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 10042 (x 9441, y 12291) 3640 bis 3684 m, 39 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 1, Griffe 1, Haken 0, Lager 0
+             Feld 12849 (x 8721, y 13203) 3774 bis 3818 m, 47 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 14300 (x 8716, y 13655) 3817 bis 3858 m, 44 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 42583 (x 6685, y 14143) 3810 bis 3822 m, 12 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 2
+             Feld 62109 (x 7892, y 16327) 3570 bis 3594 m, 70 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Westcouloir des Timesguida geht zwischendurch 291 m bergab
+HINWEIS        Route Nordgrat über Tadat und Akioud geht zwischendurch 219 m bergab
+WIDERSPRUCHSFREI: ja
