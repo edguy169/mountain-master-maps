@@ -396,6 +396,17 @@
   "version": 1
  },
  {
+  "nr": 107,
+  "ordner": "massiv_107_shishapangma",
+  "name": "Shishapangma, Langtang und Jugal",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 532117,
+  "routen": 32,
+  "mb": 87.6,
+  "version": 1
+ },
+ {
   "nr": 128,
   "ordner": "massiv_128_wadi_rum",
   "name": "Wadi Rum",
