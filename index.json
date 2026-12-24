@@ -517,6 +517,17 @@
   "version": 1
  },
  {
+  "nr": 96,
+  "ordner": "massiv_96_ecuadorian_andes_sangay",
+  "name": "Ecuadorian Andes, Sangay",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24059,
+  "routen": 6,
+  "mb": 7.6,
+  "version": 1
+ },
+ {
   "nr": 97,
   "ordner": "massiv_97_cordillera_real_huayna_potosi",
   "name": "Cordillera Real, Huayna Potosí",
