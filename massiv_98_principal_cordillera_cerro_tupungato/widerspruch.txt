@@ -1,0 +1,13 @@
+Widersprüche im Massiv 98, 37540 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 17306 (x 14700, y 10405) 6195 bis 6199 m, 37 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 28939 (x 10928, y 6663) 4286 bis 4346 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     49  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6766 (x 15168, y 7508) 5361 bis 5422 m, 63 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 5, Griffe 5, Haken 4, Lager 0
+             Feld 18334 (x 16044, y 10741) 6450 bis 6475 m, 30 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 19894 (x 16602, y 11345) 5771 bis 5843 m, 60 Grad, Eiswand, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 22721 (x 18061, y 13928) 4822 bis 4872 m, 32 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 37439 (x 5755, y 7447) 3898 bis 3922 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Ostgletscher und Rippe (Heinl 1975) geht zwischendurch 579 m bergab
+WIDERSPRUCHSFREI: ja

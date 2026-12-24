@@ -616,6 +616,17 @@
   "version": 1
  },
  {
+  "nr": 98,
+  "ordner": "massiv_98_principal_cordillera_cerro_tupungato",
+  "name": "Principal Cordillera, Cerro Tupungato",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 37540,
+  "routen": 10,
+  "mb": 12.3,
+  "version": 1
+ },
+ {
   "nr": 100,
   "ordner": "massiv_100_southern_washington_cascades_mount_adams",
   "name": "Southern Washington Cascades, Mount Adams",

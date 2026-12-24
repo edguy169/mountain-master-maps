@@ -1,0 +1,913 @@
+{
+ "format": 1,
+ "nr": 98,
+ "name": "Principal Cordillera, Cerro Tupungato",
+ "ordner": "massiv_98_principal_cordillera_cerro_tupungato",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32719,
+ "ursprung": [
+  412802.5,
+  6319297.5
+ ],
+ "groesse": [
+  28485.0,
+  21255.0
+ ],
+ "zmin": 2679.604248046875,
+ "zmax": 6570.34130859375,
+ "halbkugel": "S",
+ "hauptwind_grad": 281,
+ "baumgrenze": 2200,
+ "schneegrenze": 4750,
+ "raster": {
+  "res": 5.0,
+  "nx": 5698,
+  "ny": 4252
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 2620.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 713,
+    "ny": 532
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 1425,
+    "ny": 1063
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 2849,
+    "ny": 2126
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 5698,
+    "ny": 4252
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "3": [
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.631,
+    "mittel": 0.2,
+    "grob": 0.169
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 7,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 22,
+     "ohne_eigene_hoehe": 0.245
+    },
+    {
+     "stufe": 3,
+     "kacheln": 74,
+     "ohne_eigene_hoehe": 0.433
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.293,
+  0.25,
+  0.214
+ ],
+ "stueck": {
+  "nr": "121.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 181.5,
+  "einheiten": 3,
+  "nebengipfel": 4
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003",
+  "e02a004",
+  "e02a005",
+  "e02a006"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw",
+  "waende/ansichten_02.mmw"
+ ],
+ "ansichten_von": [
+  0,
+  4
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    11199.0,
+    11089.9,
+    4446.3
+   ],
+   "felder_von": 36773,
+   "felder": 74
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    11089.5,
+    8624.9,
+    4332.5
+   ],
+   "felder_von": 36847,
+   "felder": 61
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    16351.7,
+    10746.4,
+    6061.5
+   ],
+   "felder_von": 36908,
+   "felder": 57
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    11290.1,
+    9102.4,
+    4502.2
+   ],
+   "felder_von": 36965,
+   "felder": 46
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    11598.1,
+    9241.3,
+    4552.4
+   ],
+   "felder_von": 37011,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    12318.8,
+    9681.4,
+    4785.1
+   ],
+   "felder_von": 37037,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    16572.1,
+    10497.3,
+    5970.7
+   ],
+   "felder_von": 37057,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    12565.9,
+    8841.6,
+    4719.8
+   ],
+   "felder_von": 37081,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    14058.6,
+    8444.8,
+    5039.0
+   ],
+   "felder_von": 37095,
+   "felder": 13
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    9659.6,
+    8417.0,
+    4203.6
+   ],
+   "felder_von": 37108,
+   "felder": 282
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    5454.0,
+    7942.5,
+    3878.8
+   ],
+   "felder_von": 37390,
+   "felder": 47
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    5741.6,
+    7421.6,
+    3985.8
+   ],
+   "felder_von": 37437,
+   "felder": 38
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 1,
+   "ort": [
+    8699.3,
+    8444.7,
+    4087.1
+   ],
+   "felder_von": 37475,
+   "felder": 30
+  },
+  {
+   "kurz": "e02a004",
+   "datei": 1,
+   "ort": [
+    8855.7,
+    8859.2,
+    4178.3
+   ],
+   "felder_von": 37505,
+   "felder": 13
+  },
+  {
+   "kurz": "e02a005",
+   "datei": 1,
+   "ort": [
+    8448.5,
+    8592.6,
+    4098.4
+   ],
+   "felder_von": 37518,
+   "felder": 11
+  },
+  {
+   "kurz": "e02a006",
+   "datei": 1,
+   "ort": [
+    9371.4,
+    8940.3,
+    4222.5
+   ],
+   "felder_von": 37529,
+   "felder": 11
+  }
+ ],
+ "waende": [
+  {
+   "name": "Südwestwand",
+   "wand": "e01a000",
+   "mitte": [
+    11199.0,
+    11089.9,
+    4446.3
+   ],
+   "blick_grad": 0,
+   "breite": 448,
+   "hoehe": 244,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Nordwand",
+   "wand": "e01a001",
+   "mitte": [
+    11089.5,
+    8624.9,
+    4332.5
+   ],
+   "blick_grad": 0,
+   "breite": 324,
+   "hoehe": 252,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Cerro Tupungato, Ostwand",
+   "wand": "e01a002",
+   "mitte": [
+    16351.7,
+    10746.4,
+    6061.5
+   ],
+   "blick_grad": 0,
+   "breite": 296,
+   "hoehe": 276,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Südwestwand 2",
+   "wand": "e01a003",
+   "mitte": [
+    11290.1,
+    9102.4,
+    4502.2
+   ],
+   "blick_grad": 0,
+   "breite": 316,
+   "hoehe": 168,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Nordwand 2",
+   "wand": "e02a000",
+   "mitte": [
+    9659.6,
+    8417.0,
+    4203.6
+   ],
+   "blick_grad": 0,
+   "breite": 872,
+   "hoehe": 536,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Südostwand",
+   "wand": "e02a001",
+   "mitte": [
+    5454.0,
+    7942.5,
+    3878.8
+   ],
+   "blick_grad": 0,
+   "breite": 324,
+   "hoehe": 168,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  }
+ ],
+ "felder": 37540,
+ "felder_gelaende": 36773,
+ "routen": 10,
+ "bau": {
+  "sekunden": 243,
+  "speicher_mb": 1507,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 25823,
+    "nf": 26158,
+    "nw": 9,
+    "sekunden": 161,
+    "speicher_mb": 1507
+   },
+   {
+    "nr": 2,
+    "n0": 8860,
+    "nf": 9292,
+    "nw": 7,
+    "sekunden": 67,
+    "speicher_mb": 832
+   },
+   {
+    "nr": 3,
+    "n0": 2090,
+    "nf": 2090,
+    "nw": 0,
+    "sekunden": 8,
+    "speicher_mb": 313
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
