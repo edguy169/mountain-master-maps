@@ -89,6 +89,17 @@
  },
  {
   "nr": 14,
+  "ordner": "massiv_14_denali",
+  "name": "Alaska Range, Denali",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 571077,
+  "routen": 109,
+  "mb": 83.4,
+  "version": 1
+ },
+ {
+  "nr": 14,
   "ordner": "massiv_14_russell",
   "name": "Alaska Range, Mount Russell",
   "art": "Massiv",

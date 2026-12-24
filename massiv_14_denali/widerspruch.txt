@@ -1,0 +1,34 @@
+Widersprüche im Massiv 14, 571077 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     13  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2788 (x 45756, y 5141) 1737 bis 1765 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 235776 (x 49028, y 12098) 1884 bis 1909 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 428264 (x 53882, y 38500) 1464 bis 1507 m, 46 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 484772 (x 36001, y 29170) 3818 bis 3854 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 560280 (x 40681, y 36568) 2174 bis 2218 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    469  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4123 (x 51627, y 6162) 1613 bis 1654 m, 30 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 305977 (x 31656, y 36356) 3640 bis 3667 m, 42 Grad, Platte, Boden Firn, Fels 8, Eis 5, Griffe 5, Haken 2, Lager 0
+             Feld 412912 (x 56048, y 33540) 1694 bis 1745 m, 40 Grad, Steiles und dünnes Eis, Boden Eis, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+             Feld 469205 (x 41283, y 37076) 2816 bis 2828 m, 27 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 1
+             Feld 567971 (x 41116, y 35518) 2814 bis 2842 m, 68 Grad, Steiles und dünnes Eis, Boden Fels, Fels 3, Eis 7, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Cassin Ridge (Erstbegehung 1961) geht zwischendurch 152 m bergab
+HINWEIS        Route South Buttress (Erstbegehung 1954, Thayer-Route) geht zwischendurch 528 m bergab
+HINWEIS        Route Denali Diamond (Erstbegehung 1983) geht zwischendurch 152 m bergab
+HINWEIS        Route Ridge of No Return (Erstbegehung 1984, Solo) geht zwischendurch 586 m bergab
+HINWEIS        Route Nordgrat vom Brooks-Gletscher über den Silverthrone Col geht zwischendurch 322 m bergab
+HINWEIS        Route Westgrat vom Foraker-Gletscher (Parks und Hancock 1997, im Abstieg) geht zwischendurch 166 m bergab
+HINWEIS        Route Sultana Ridge (Nordostgrat über den Mount Crosson, 1979) geht zwischendurch 496 m bergab
+HINWEIS        Route West Ridge (Erstbesteigung 1934) geht zwischendurch 516 m bergab
+HINWEIS        Route Southwest Ridge (1977) geht zwischendurch 335 m bergab
+HINWEIS        Route Südwestgrat vom Nordarm des Ruth-Gletschers geht zwischendurch 368 m bergab
+HINWEIS        Route French Ridge (Nordwestgrat, Erstbesteigung 1964) geht zwischendurch 289 m bergab
+HINWEIS        Route Southeast Spur (Südostsporn, 1978) geht zwischendurch 378 m bergab
+HINWEIS        Route West Ridge (Erstbegehung 1964) geht zwischendurch 365 m bergab
+HINWEIS        Route Moose Antler (Südwestwand zum Südwestgipfel, 1974) geht zwischendurch 308 m bergab
+HINWEIS        Route Tooth Traverse (2012) geht zwischendurch 225 m bergab
+HINWEIS        Route Harvard Route (Westwand, Erstbegehung 1965) geht zwischendurch 152 m bergab
+HINWEIS        Route Westwand zum Französischen Grat (Projekt) geht zwischendurch 152 m bergab
+HINWEIS        Route Count Zero (Direkteinstieg zur Colton-Leach, 1992) geht zwischendurch 363 m bergab
+HINWEIS        Route Scorched Granite (Westwand, 2014) geht zwischendurch 365 m bergab
+WIDERSPRUCHSFREI: ja
