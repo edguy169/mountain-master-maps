@@ -1464,6 +1464,17 @@
  },
  {
   "nr": 185,
+  "ordner": "massiv_185_central_mexican_volcanoes_la_malinche",
+  "name": "Central Mexican Volcanoes, La Malinche",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 25287,
+  "routen": 7,
+  "mb": 7.4,
+  "version": 1
+ },
+ {
+  "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_nevado_de_toluca",
   "name": "Central Mexican Volcanoes, Nevado de Toluca",
   "art": "Massiv",
