@@ -397,6 +397,17 @@
  },
  {
   "nr": 56,
+  "ordner": "massiv_56_neuseelaendische_alpen_aoraki_mount_cook",
+  "name": "Neuseeländische Alpen, Aoraki / Mount Cook",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 344556,
+  "routen": 167,
+  "mb": 88.6,
+  "version": 1
+ },
+ {
+  "nr": 56,
   "ordner": "massiv_56_neuseelaendische_alpen_mount_aspiring",
   "name": "Neuseeländische Alpen, Mount Aspiring",
   "art": "Massiv",

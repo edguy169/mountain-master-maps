@@ -1,0 +1,16 @@
+Widersprüche im Massiv 56, 344556 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    130  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 3674 (x 19582, y 15373) 1985 bis 2011 m, 57 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 87306 (x 4806, y 21052) 465 bis 477 m, 46 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 172205 (x 18655, y 8430) 2324 bis 2333 m, 56 Grad, Firngrat, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 239367 (x 8375, y 5952) 527 bis 540 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 333513 (x 21349, y 3833) 1650 bis 1702 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    480  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1378 (x 15288, y 14312) 2340 bis 2354 m, 24 Grad, Felsgrat, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 11478 (x 15963, y 17531) 3146 bis 3183 m, 50 Grad, Steiles und dünnes Eis, Boden Firn, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 115351 (x 8027, y 26743) 2367 bis 2424 m, 13 Grad, Rinne, Boden Firn, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 1
+             Feld 283341 (x 15617, y 15294) 2754 bis 2794 m, 63 Grad, Riss, Boden Firn, Fels 6, Eis 2, Griffe 2, Haken 1, Lager 0
+             Feld 339672 (x 6901, y 10598) 834 bis 874 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Frind Route geht zwischendurch 238 m bergab
+WIDERSPRUCHSFREI: ja
