@@ -1661,6 +1661,17 @@
   "version": 1
  },
  {
+  "nr": 185,
+  "ordner": "massiv_185_central_mexican_volcanoes_popocatepetl",
+  "name": "Central Mexican Volcanoes, Popocatépetl",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 56159,
+  "routen": 15,
+  "mb": 15.5,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",

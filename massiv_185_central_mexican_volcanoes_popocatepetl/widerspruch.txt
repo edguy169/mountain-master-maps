@@ -1,0 +1,18 @@
+Widersprüche im Massiv 185, 56159 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 8217 (x 8095, y 7855) 4458 bis 4463 m, 36 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 19236 (x 11966, y 12874) 4094 bis 4109 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     61  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2950 (x 10495, y 5665) 4386 bis 4391 m, 35 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 10782 (x 9620, y 8905) 5197 bis 5197 m, 7 Grad, Firngrat, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 11502 (x 9620, y 9325) 5079 bis 5135 m, 39 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 18795 (x 5750, y 12715) 3613 bis 3619 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 39706 (x 4930, y 16460) 3370 bis 3376 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS        Route Ayoloco-Gletscher (Westseite) geht zwischendurch 201 m bergab
+HINWEIS        Route Directa al Pecho (Nordwestwand) geht zwischendurch 201 m bergab
+HINWEIS        Route La Hernia (Nordwestwand) geht zwischendurch 201 m bergab
+HINWEIS        Route El Orgasmo del Cerdo (Westgletscher) geht zwischendurch 201 m bergab
+HINWEIS        Route Oz (Nordwestgletscher) geht zwischendurch 201 m bergab
+HINWEIS        Route Westgletscher und Nordgrat (1932) geht zwischendurch 201 m bergab
+WIDERSPRUCHSFREI: ja
