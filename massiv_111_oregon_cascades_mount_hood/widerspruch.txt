@@ -1,0 +1,16 @@
+Widersprüche im Massiv 111, 44326 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     37  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 3086 (x 10429, y 6454) 1720 bis 1778 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 12024 (x 8594, y 9011) 2584 bis 2609 m, 62 Grad, Eiswand, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 16735 (x 12164, y 10080) 1859 bis 1863 m, 36 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 32104 (x 14197, y 4227) 1225 bis 1233 m, 48 Grad, Felsgrat, Boden Geröll, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 39384 (x 9478, y 15788) 1575 bis 1582 m, 36 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    101  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3716 (x 7598, y 6622) 1957 bis 1970 m, 13 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 13972 (x 6013, y 9510) 2377 bis 2384 m, 41 Grad, Firngrat, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 15497 (x 8438, y 9824) 2963 bis 2980 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 22503 (x 10492, y 11567) 2043 bis 2093 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 44272 (x 9007, y 18152) 1350 bis 1370 m, 85 Grad, Steile Wand, Boden Fels, Fels 10, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Yocum Ridge geht zwischendurch 187 m bergab
+WIDERSPRUCHSFREI: ja

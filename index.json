@@ -484,6 +484,17 @@
   "version": 1
  },
  {
+  "nr": 111,
+  "ordner": "massiv_111_oregon_cascades_mount_hood",
+  "name": "Oregon Cascades, Mount Hood",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 44326,
+  "routen": 7,
+  "mb": 14.6,
+  "version": 1
+ },
+ {
   "nr": 128,
   "ordner": "massiv_128_wadi_rum",
   "name": "Wadi Rum",
