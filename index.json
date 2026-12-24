@@ -693,6 +693,17 @@
   "version": 1
  },
  {
+  "nr": 93,
+  "ordner": "massiv_93_snowy_mountains",
+  "name": "Snowy Mountains",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 17304,
+  "routen": 5,
+  "mb": 8.9,
+  "version": 1
+ },
+ {
   "nr": 94,
   "ordner": "massiv_94_garhwal_himalaya_panchachuli_ii",
   "name": "Garhwal Himalaya, Panchachuli II",
