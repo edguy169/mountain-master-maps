@@ -341,6 +341,17 @@
   "version": 1
  },
  {
+  "nr": 71,
+  "ordner": "massiv_71_pyrenaeen_mallos_de_riglos",
+  "name": "Pyrenäen, Mallos de Riglos",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 8062,
+  "routen": 11,
+  "mb": 3.0,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
