@@ -1,0 +1,17 @@
+Widersprüche im Massiv 68, 123875 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     45  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 614 (x 14941, y 3989) 1146 bis 1159 m, 42 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 22465 (x 9175, y 11643) 1783 bis 1823 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 47606 (x 18495, y 18205) 1124 bis 1130 m, 41 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 82238 (x 20401, y 11702) 1945 bis 1997 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 123338 (x 10832, y 14724) 1654 bis 1706 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS     91  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1347 (x 13992, y 4606) 1194 bis 1217 m, 59 Grad, Platte, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 58220 (x 12290, y 5990) 1365 bis 1371 m, 46 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 80265 (x 21479, y 10967) 2556 bis 2604 m, 45 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 110068 (x 10043, y 11222) 1978 bis 1998 m, 78 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 119832 (x 21701, y 8684) 2002 bis 2042 m, 75 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Stanisławski-Weg durch die linke Westwand geht zwischendurch 357 m bergab
+HINWEIS        Route Birkenmajer-Weg durch die Westwand geht zwischendurch 357 m bergab
+WIDERSPRUCHSFREI: ja
