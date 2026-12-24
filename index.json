@@ -616,6 +616,17 @@
   "version": 1
  },
  {
+  "nr": 84,
+  "ordner": "massiv_84_romsdal_alps",
+  "name": "Romsdal Alps",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 60621,
+  "routen": 19,
+  "mb": 20.2,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",
