@@ -418,6 +418,17 @@
   "version": 1
  },
  {
+  "nr": 70,
+  "ordner": "massiv_70_steiner_alpen",
+  "name": "Steiner Alpen",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 84649,
+  "routen": 30,
+  "mb": 23.8,
+  "version": 1
+ },
+ {
   "nr": 71,
   "ordner": "massiv_71_pyrenaeen_aneto",
   "name": "Pyrenäen, Aneto",
