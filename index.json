@@ -473,6 +473,17 @@
   "version": 1
  },
  {
+  "nr": 73,
+  "ordner": "massiv_73_picos_de_europa",
+  "name": "Picos de Europa",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 90669,
+  "routen": 31,
+  "mb": 26.0,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
