@@ -528,6 +528,17 @@
   "version": 1
  },
  {
+  "nr": 78,
+  "ordner": "massiv_78_kanadische_rockies_north_twin_peak",
+  "name": "Kanadische Rockies, North Twin Peak",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 115205,
+  "routen": 64,
+  "mb": 28.6,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",

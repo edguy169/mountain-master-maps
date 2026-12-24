@@ -1,0 +1,26 @@
+Widersprüche im Massiv 78, 115205 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 81101 (x 9670, y 28962) 1716 bis 1759 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    264  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 773 (x 24054, y 18180) 1973 bis 1975 m, 4 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 3
+             Feld 9528 (x 23360, y 21595) 3274 bis 3319 m, 36 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 40165 (x 9520, y 15414) 2884 bis 2935 m, 44 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 91695 (x 7717, y 8573) 2778 bis 2830 m, 56 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
+             Feld 114875 (x 7717, y 8506) 2662 bis 2698 m, 66 Grad, Eiswand, Boden Eis, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Südostgrat geht zwischendurch 285 m bergab
+HINWEIS        Route Nordwand (Regular Route) geht zwischendurch 186 m bergab
+HINWEIS        Route Bypass geht zwischendurch 186 m bergab
+HINWEIS        Route Nordwand, The Hourglass geht zwischendurch 186 m bergab
+HINWEIS        Route Nordwand, linker Ausstieg geht zwischendurch 186 m bergab
+HINWEIS        Route Nordwand, Route Carman, Chouinard, Plenier geht zwischendurch 186 m bergab
+HINWEIS        Route Ostwand (über Athabasca- oder Saskatchewan-Gletscher, Normalweg) geht zwischendurch 260 m bergab
+HINWEIS        Route Südostgrat geht zwischendurch 450 m bergab
+HINWEIS        Route Südwestflanke (Normalweg, meist mit Ski) geht zwischendurch 231 m bergab
+HINWEIS        Route Ostgrat über Mount K2 geht zwischendurch 210 m bergab
+HINWEIS        Route Japanerweg (Ostwand und Gipfelgrat, Normalweg) geht zwischendurch 251 m bergab
+HINWEIS        Route Nordostgrat geht zwischendurch 168 m bergab
+HINWEIS        Route Nordwestgrat (Blanchard-Elzinga) geht zwischendurch 298 m bergab
+HINWEIS        Route Nordwand (Brazeau-Walsh) geht zwischendurch 292 m bergab
+HINWEIS        Route Westwand (Slawinski-Walsh) geht zwischendurch 455 m bergab
+WIDERSPRUCHSFREI: ja
