@@ -1078,6 +1078,17 @@
   "version": 2
  },
  {
+  "nr": 129,
+  "ordner": "massiv_129_tasman_peninsula",
+  "name": "Tasman Peninsula",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 140,
+  "routen": 8,
+  "mb": 0.1,
+  "version": 1
+ },
+ {
   "nr": 130,
   "ordner": "massiv_130_damaraland_spitzkoppe",
   "name": "Damaraland / Spitzkoppe",
