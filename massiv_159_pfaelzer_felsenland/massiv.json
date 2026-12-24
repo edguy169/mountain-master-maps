@@ -1,0 +1,837 @@
+{
+ "format": 1,
+ "nr": 159,
+ "name": "Pfälzer Felsenland",
+ "ordner": "massiv_159_pfaelzer_felsenland",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32632,
+ "ursprung": [
+  408200.5,
+  5450599.5
+ ],
+ "groesse": [
+  18499.0,
+  3499.0
+ ],
+ "zmin": 210.97999572753906,
+ "zmax": 482.5199890136719,
+ "halbkugel": "N",
+ "hauptwind_grad": 224,
+ "baumgrenze": 1850,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 18500,
+  "ny": 3500
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 160.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 32.0,
+    "nx": 579,
+    "ny": 110
+   },
+   {
+    "stufe": 1,
+    "res": 16.0,
+    "nx": 1157,
+    "ny": 219
+   },
+   {
+    "stufe": 2,
+    "res": 8.0,
+    "nx": 2313,
+    "ny": 438
+   },
+   {
+    "stufe": 3,
+    "res": 4.0,
+    "nx": 4625,
+    "ny": 875
+   },
+   {
+    "stufe": 4,
+    "res": 2.0,
+    "nx": 9250,
+    "ny": 1750
+   },
+   {
+    "stufe": 5,
+    "res": 1.0,
+    "nx": 18500,
+    "ny": 3500
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "4": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ]
+   ],
+   "5": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     33,
+     1
+    ],
+    [
+     34,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     33,
+     2
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     35,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     18,
+     3
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     20,
+     3
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     31,
+     3
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     3
+    ],
+    [
+     34,
+     3
+    ],
+    [
+     35,
+     3
+    ],
+    [
+     20,
+     4
+    ],
+    [
+     21,
+     4
+    ],
+    [
+     22,
+     4
+    ],
+    [
+     23,
+     4
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     30,
+     4
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     4
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     24,
+     5
+    ],
+    [
+     25,
+     5
+    ],
+    [
+     26,
+     5
+    ],
+    [
+     27,
+     5
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     27,
+     6
+    ],
+    [
+     28,
+     6
+    ],
+    [
+     29,
+     6
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 5,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 3,
+     "kacheln": 12,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 4,
+     "kacheln": 27,
+     "ohne_eigene_hoehe": 0.96
+    },
+    {
+     "stufe": 5,
+     "kacheln": 58,
+     "ohne_eigene_hoehe": 0.926
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "stueck": {
+  "nr": "193.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.2,
+  "einheiten": 17,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01asselstein",
+  "e02teufelstisch",
+  "e03trifelsfelsen"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01asselstein",
+   "datei": 0,
+   "ort": [
+    15986.4,
+    1751.0,
+    415.8
+   ],
+   "felder_von": 286,
+   "felder": 24
+  },
+  {
+   "kurz": "e02teufelstisch",
+   "datei": 1,
+   "ort": [
+    276.5,
+    711.9,
+    294.4
+   ],
+   "felder_von": 310,
+   "felder": 4
+  },
+  {
+   "kurz": "e03trifelsfelsen",
+   "datei": 2,
+   "ort": [
+    17382.2,
+    890.7,
+    456.8
+   ],
+   "felder_von": 314,
+   "felder": 25
+  }
+ ],
+ "waende": [
+  {
+   "name": "Asselstein",
+   "wand": "e01asselstein",
+   "mitte": [
+    15986.4,
+    1751.0,
+    415.8
+   ],
+   "blick_grad": 50,
+   "breite": 210,
+   "hoehe": 56,
+   "s": [
+    0.0,
+    210.3
+   ]
+  },
+  {
+   "name": "Teufelstisch",
+   "wand": "e02teufelstisch",
+   "mitte": [
+    276.5,
+    711.9,
+    294.4
+   ],
+   "blick_grad": 105,
+   "breite": 32,
+   "hoehe": 12,
+   "s": [
+    0.0,
+    32.4
+   ]
+  },
+  {
+   "name": "Trifelsfelsen",
+   "wand": "e03trifelsfelsen",
+   "mitte": [
+    17382.2,
+    890.7,
+    456.8
+   ],
+   "blick_grad": 23,
+   "breite": 88,
+   "hoehe": 55,
+   "s": [
+    0.0,
+    88.0
+   ]
+  }
+ ],
+ "felder": 339,
+ "felder_gelaende": 286,
+ "routen": 26,
+ "bau": {
+  "sekunden": 7,
+  "speicher_mb": 180,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 73,
+    "nf": 97,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 180
+   },
+   {
+    "nr": 2,
+    "n0": 27,
+    "nf": 31,
+    "nw": 1,
+    "sekunden": 0,
+    "speicher_mb": 175
+   },
+   {
+    "nr": 3,
+    "n0": 66,
+    "nf": 91,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 178
+   },
+   {
+    "nr": 4,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 5,
+    "n0": 11,
+    "nf": 11,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 6,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 7,
+    "n0": 8,
+    "nf": 8,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 8,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 10,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 11,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 12,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 13,
+    "n0": 10,
+    "nf": 10,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 14,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 15,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 16,
+    "n0": 9,
+    "nf": 9,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 17,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "DGM1, Landesamt für Geoinformation und Landentwicklung Baden-Württemberg (1 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "DGM1, Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (1 m), dl-de/by-2-0, Nennung GeoBasis-DE / LVermGeoRP",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

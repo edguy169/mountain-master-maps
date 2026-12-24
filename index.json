@@ -1144,6 +1144,17 @@
   "version": 1
  },
  {
+  "nr": 159,
+  "ordner": "massiv_159_pfaelzer_felsenland",
+  "name": "Pfälzer Felsenland",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 339,
+  "routen": 26,
+  "mb": 3.0,
+  "version": 1
+ },
+ {
   "nr": 163,
   "ordner": "massiv_163_cordillera_huayhuash",
   "name": "Cordillera Huayhuash",
