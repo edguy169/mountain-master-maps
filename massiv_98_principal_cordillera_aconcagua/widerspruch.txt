@@ -1,0 +1,17 @@
+Widersprüche im Massiv 98, 56843 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      8  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2000 (x 5658, y 6623) 5112 bis 5128 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 4350 (x 8800, y 7947) 5108 bis 5123 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 20883 (x 10015, y 13819) 5394 bis 5445 m, 42 Grad, Eiswand, Boden Firn, Fels 0, Eis 8, Griffe 0, Haken 0, Lager 0
+             Feld 42215 (x 12127, y 23916) 3430 bis 3455 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 56390 (x 13253, y 8845) 5106 bis 5154 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    157  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3132 (x 6640, y 7285) 4983 bis 4996 m, 34 Grad, Felsgrat, Boden Moräne, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 17866 (x 10235, y 13075) 6156 bis 6163 m, 49 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 21548 (x 6528, y 13980) 5255 bis 5329 m, 63 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 24185 (x 9219, y 14591) 5070 bis 5108 m, 50 Grad, Steiles und dünnes Eis, Boden Firn, Fels 6, Eis 5, Griffe 5, Haken 2, Lager 0
+             Feld 56302 (x 13165, y 8777) 4886 bis 4906 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Argentinische Ostwandroute über den ganzen Ostgletscher (1978) geht zwischendurch 225 m bergab
+HINWEIS        Route Variante der Mendoziner über die Pyramide (1982) geht zwischendurch 281 m bergab
+WIDERSPRUCHSFREI: ja

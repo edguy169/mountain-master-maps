@@ -881,6 +881,17 @@
  },
  {
   "nr": 98,
+  "ordner": "massiv_98_principal_cordillera_aconcagua",
+  "name": "Principal Cordillera, Aconcagua",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 56843,
+  "routen": 40,
+  "mb": 15.4,
+  "version": 1
+ },
+ {
+  "nr": 98,
   "ordner": "massiv_98_principal_cordillera_cerro_tupungato",
   "name": "Principal Cordillera, Cerro Tupungato",
   "art": "Massiv",
