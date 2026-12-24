@@ -1,0 +1,13 @@
+Widersprüche im Massiv 78, 85746 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 44049 (x 19144, y 13080) 2174 bis 2197 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 64241 (x 12267, y 9972) 2577 bis 2600 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    207  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1316 (x 29605, y 11444) 2422 bis 2462 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 5565 (x 28064, y 13955) 3457 bis 3483 m, 49 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 35944 (x 21673, y 10603) 2722 bis 2727 m, 25 Grad, Firngrat, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 59829 (x 11499, y 7379) 1868 bis 1927 m, 56 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 5, Griffe 4, Haken 2, Lager 0
+             Feld 85557 (x 13379, y 9246) 2206 bis 2230 m, 60 Grad, Verschneidung, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Lefroy und Victoria über den Abbot Pass geht zwischendurch 515 m bergab
+WIDERSPRUCHSFREI: ja
