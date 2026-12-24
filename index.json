@@ -561,6 +561,17 @@
   "version": 1
  },
  {
+  "nr": 197,
+  "ordner": "massiv_197_academy_of_sciences_range",
+  "name": "Academy of Sciences Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 236829,
+  "routen": 67,
+  "mb": 30.0,
+  "version": 1
+ },
+ {
   "nr": 215,
   "ordner": "massiv_215_trans_alay_range",
   "name": "Trans-Alay Range",
