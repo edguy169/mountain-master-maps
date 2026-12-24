@@ -1,0 +1,20 @@
+1. Felder 116788, Punkte im Gelände 11316267, Punkte in Wandnetzen 242048
+   Stück 136.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Siguniang Shan - Yaomei Feng echt  6250 Modell  6250 
+2. Gipfel Siguniang Shan - San Feng echt  5355 Modell  5355 
+2. Gipfel Siguniang Shan - Er Feng echt  5276 Modell  5276 
+2. Gipfel Siguniang Shan - Da Feng echt  5025 Modell  5025 
+2. Gipfel Seerdengpu               echt  5592 Modell  5592 
+2. Gipfel Pomiu                    echt  5413 Modell  5413 
+3. Routen 35 (belegt 17, teilweise 15, geschätzt 3, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 12, davon fehlerhaft 0
+4. Bekannte Lagerplätze 14, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 8 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 20, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 62 %
+8. Weitab große Felder: 5653, im Mittel 15898 m² (alle anderen Felder im Gelände von oben: 107027, im Mittel 2917 m²)
+9. Rand des Stücks 136.1: Randlinie mit 651 Punkten, geschlossen ja | Randfelder 1120, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 30 (mit Namen 1, nach der Höhe benannt 29) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 14.9 MB
+FERTIG: ja

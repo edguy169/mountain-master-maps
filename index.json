@@ -528,6 +528,17 @@
   "version": 1
  },
  {
+  "nr": 106,
+  "ordner": "massiv_106_qionglai_mountains",
+  "name": "Qionglai Mountains",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 116788,
+  "routen": 47,
+  "mb": 14.4,
+  "version": 1
+ },
+ {
   "nr": 107,
   "ordner": "massiv_107_shishapangma",
   "name": "Shishapangma, Langtang und Jugal",
