@@ -1,0 +1,24 @@
+Widersprüche im Massiv 104, 751368 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     78  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 130 (x 21163, y 2276) 1993 bis 2015 m, 48 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 229321 (x 43395, y 40600) 1803 bis 1864 m, 61 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 424882 (x 47316, y 11095) 4379 bis 4418 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 572857 (x 41832, y 47234) 1566 bis 1604 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 739781 (x 49415, y 45954) 5066 bis 5134 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    209  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6930 (x 15920, y 4630) 2202 bis 2215 m, 48 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 102270 (x 34137, y 16644) 7102 bis 7128 m, 29 Grad, Firnhang, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 1
+             Feld 279250 (x 52200, y 50500) 4126 bis 4135 m, 13 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 414131 (x 66183, y 30628) 4776 bis 4796 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 742872 (x 20741, y 18244) 4950 bis 4994 m, 83 Grad, Verschneidung, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Nordwestgrat vom Biro-Gletscher geht zwischendurch 371 m bergab
+HINWEIS        Route Versuch 1947 am Nordwestgrat geht zwischendurch 254 m bergab
+HINWEIS        Route Südwand und Südostgrat geht zwischendurch 214 m bergab
+HINWEIS        Route Nordwestgrat, niederländische Variante geht zwischendurch 371 m bergab
+HINWEIS        Route Nordostgrat über Polan La und Nordgipfel geht zwischendurch 324 m bergab
+HINWEIS        Route Haramosh La, Mani Peaks und Ostgrat geht zwischendurch 572 m bergab
+HINWEIS        Route Westgrat geht zwischendurch 189 m bergab
+HINWEIS        Route Südostgrat (Normalweg) geht zwischendurch 185 m bergab
+HINWEIS        Route Ostgrat (Zindabad) geht zwischendurch 199 m bergab
+WIDERSPRUCHSFREI: ja

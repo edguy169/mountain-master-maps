@@ -1001,6 +1001,17 @@
   "version": 1
  },
  {
+  "nr": 104,
+  "ordner": "massiv_104_rakaposhi_haramosh",
+  "name": "Rakaposhi-Haramosh Mountains, Rakaposhi",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 751368,
+  "routen": 31,
+  "mb": 91.3,
+  "version": 1
+ },
+ {
   "nr": 106,
   "ordner": "massiv_106_qionglai_mountains",
   "name": "Qionglai Mountains",
