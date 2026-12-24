@@ -1045,6 +1045,17 @@
   "version": 1
  },
  {
+  "nr": 238,
+  "ordner": "massiv_238_namcha_barwa_himal",
+  "name": "Namcha Barwa Himal",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 78343,
+  "routen": 5,
+  "mb": 15.3,
+  "version": 1
+ },
+ {
   "nr": 242,
   "ordner": "massiv_242_yulong_snow_mountains",
   "name": "Yulong Snow Mountains",
