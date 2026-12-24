@@ -682,6 +682,17 @@
   "version": 1
  },
  {
+  "nr": 140,
+  "ordner": "massiv_140_fisher_towers_the_titan",
+  "name": "Fisher Towers, The Titan",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 23509,
+  "routen": 5,
+  "mb": 12.1,
+  "version": 1
+ },
+ {
   "nr": 148,
   "ordner": "massiv_148_eldorado_flatirons",
   "name": "Eldorado Canyon und Flatirons",
