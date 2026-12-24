@@ -1013,6 +1013,17 @@
  },
  {
   "nr": 126,
+  "ordner": "massiv_126_tasmanien_cradle_mountain",
+  "name": "Tasmanien, Cradle Mountain",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 16288,
+  "routen": 6,
+  "mb": 6.2,
+  "version": 1
+ },
+ {
+  "nr": 126,
   "ordner": "massiv_126_tasmanien_frenchmans_cap",
   "name": "Tasmanien, Frenchmans Cap",
   "art": "Massiv",
