@@ -979,6 +979,17 @@
   "version": 1
  },
  {
+  "nr": 108,
+  "ordner": "massiv_108_batura_muztagh",
+  "name": "Batura Muztagh",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 353979,
+  "routen": 21,
+  "mb": 50.1,
+  "version": 1
+ },
+ {
   "nr": 111,
   "ordner": "massiv_111_oregon_cascades_mount_hood",
   "name": "Oregon Cascades, Mount Hood",

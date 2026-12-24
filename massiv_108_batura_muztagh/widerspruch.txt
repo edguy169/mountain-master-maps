@@ -1,0 +1,19 @@
+Widersprüche im Massiv 108, 353979 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     15  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 18901 (x 3562, y 11090) 4581 bis 4599 m, 40 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 127326 (x 20505, y 31435) 3280 bis 3299 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 153729 (x 17983, y 34295) 2422 bis 2466 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 164583 (x 16125, y 36550) 2129 bis 2146 m, 47 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 310459 (x 7836, y 17661) 4562 bis 4602 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    183  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4078 (x 6925, y 5907) 4722 bis 4743 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 86418 (x 26216, y 26659) 5987 bis 6041 m, 45 Grad, Steiles und dünnes Eis, Boden Firn, Fels 3, Eis 4, Griffe 4, Haken 0, Lager 0
+             Feld 106479 (x 24003, y 29076) 3947 bis 3963 m, 37 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 224740 (x 16650, y 15745) 7341 bis 7359 m, 54 Grad, Firngrat, Boden Firn, Fels 1, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 349392 (x 14764, y 5422) 4690 bis 4734 m, 60 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Batokshi-Pass, Südwand und Ostgrat geht zwischendurch 209 m bergab
+HINWEIS        Route Überschreitung der Batura-Mauer geht zwischendurch 209 m bergab
+HINWEIS        Route Südwestwand (Versuche) geht zwischendurch 176 m bergab
+HINWEIS        Route Vom Hiriz über die Nordseite des Passu Diar geht zwischendurch 441 m bergab
+WIDERSPRUCHSFREI: ja
