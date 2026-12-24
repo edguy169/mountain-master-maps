@@ -330,6 +330,17 @@
   "version": 1
  },
  {
+  "nr": 45,
+  "ordner": "massiv_45_totes_gebirge",
+  "name": "Totes Gebirge",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 74185,
+  "routen": 24,
+  "mb": 19.0,
+  "version": 1
+ },
+ {
   "nr": 48,
   "ordner": "massiv_48_fraenkische_schweiz",
   "name": "Fränkische Schweiz",
