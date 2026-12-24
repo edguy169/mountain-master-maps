@@ -1167,6 +1167,17 @@
  },
  {
   "nr": 143,
+  "ordner": "massiv_143_arapiles_und_grampians_mount_arapiles",
+  "name": "Mount Arapiles",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 1044,
+  "routen": 12,
+  "mb": 0.6,
+  "version": 1
+ },
+ {
+  "nr": 143,
   "ordner": "massiv_143_arapiles_und_grampians_taipan_wall",
   "name": "Arapiles und Grampians, Taipan Wall",
   "art": "Klettergarten",

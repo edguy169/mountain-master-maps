@@ -1,0 +1,464 @@
+{
+ "format": 1,
+ "nr": 143,
+ "name": "Mount Arapiles",
+ "ordner": "massiv_143_arapiles_und_grampians_mount_arapiles",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32754,
+ "ursprung": [
+  574200.5,
+  5932799.5
+ ],
+ "groesse": [
+  1699.0,
+  1999.0
+ ],
+ "zmin": 147.28529357910156,
+ "zmax": 363.4170837402344,
+ "halbkugel": "S",
+ "hauptwind_grad": 297,
+ "baumgrenze": 1800,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 1700,
+  "ny": 2000
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 110.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 2.0,
+    "nx": 850,
+    "ny": 1000
+   },
+   {
+    "stufe": 1,
+    "res": 1.0,
+    "nx": 1700,
+    "ny": 2000
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 7,
+     "ohne_eigene_hoehe": 0.562
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.72,
+  0.55,
+  0.42
+ ],
+ "stueck": {
+  "nr": "176.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.3,
+  "einheiten": 11,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01watchtower",
+  "e02pinnacle_face",
+  "e03bard_buttress",
+  "e04organ_pipes",
+  "e05atridae",
+  "e06kachoong",
+  "e07pharos"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw",
+  "waende/netze_04.mmw",
+  "waende/netze_05.mmw",
+  "waende/netze_06.mmw",
+  "waende/netze_07.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01watchtower",
+   "datei": 0,
+   "ort": [
+    516.3,
+    441.1,
+    282.9
+   ],
+   "felder_von": 907,
+   "felder": 35
+  },
+  {
+   "kurz": "e02pinnacle_face",
+   "datei": 1,
+   "ort": [
+    683.0,
+    517.8,
+    253.9
+   ],
+   "felder_von": 942,
+   "felder": 20
+  },
+  {
+   "kurz": "e03bard_buttress",
+   "datei": 2,
+   "ort": [
+    1268.4,
+    1087.8,
+    222.6
+   ],
+   "felder_von": 962,
+   "felder": 5
+  },
+  {
+   "kurz": "e04organ_pipes",
+   "datei": 3,
+   "ort": [
+    1240.3,
+    1515.0,
+    226.4
+   ],
+   "felder_von": 967,
+   "felder": 20
+  },
+  {
+   "kurz": "e05atridae",
+   "datei": 4,
+   "ort": [
+    1278.2,
+    1621.9,
+    231.0
+   ],
+   "felder_von": 987,
+   "felder": 23
+  },
+  {
+   "kurz": "e06kachoong",
+   "datei": 5,
+   "ort": [
+    290.6,
+    357.5,
+    330.7
+   ],
+   "felder_von": 1010,
+   "felder": 10
+  },
+  {
+   "kurz": "e07pharos",
+   "datei": 6,
+   "ort": [
+    891.8,
+    672.7,
+    219.6
+   ],
+   "felder_von": 1020,
+   "felder": 24
+  }
+ ],
+ "waende": [
+  {
+   "name": "Watchtower",
+   "wand": "e01watchtower",
+   "mitte": [
+    516.3,
+    441.1,
+    282.9
+   ],
+   "blick_grad": 210,
+   "breite": 80,
+   "hoehe": 111,
+   "s": [
+    0.0,
+    80.0
+   ]
+  },
+  {
+   "name": "Pinnacle Face",
+   "wand": "e02pinnacle_face",
+   "mitte": [
+    683.0,
+    517.8,
+    253.9
+   ],
+   "blick_grad": 225,
+   "breite": 58,
+   "hoehe": 112,
+   "s": [
+    0.0,
+    58.0
+   ]
+  },
+  {
+   "name": "Bard Buttress",
+   "wand": "e03bard_buttress",
+   "mitte": [
+    1268.4,
+    1087.8,
+    222.6
+   ],
+   "blick_grad": 275,
+   "breite": 53,
+   "hoehe": 104,
+   "s": [
+    0.0,
+    53.0
+   ]
+  },
+  {
+   "name": "Organ Pipes",
+   "wand": "e04organ_pipes",
+   "mitte": [
+    1240.3,
+    1515.0,
+    226.4
+   ],
+   "blick_grad": 240,
+   "breite": 44,
+   "hoehe": 42,
+   "s": [
+    0.0,
+    44.0
+   ]
+  },
+  {
+   "name": "Atridae",
+   "wand": "e05atridae",
+   "mitte": [
+    1278.2,
+    1621.9,
+    231.0
+   ],
+   "blick_grad": 220,
+   "breite": 43,
+   "hoehe": 48,
+   "s": [
+    0.0,
+    43.0
+   ]
+  },
+  {
+   "name": "Kachoong",
+   "wand": "e06kachoong",
+   "mitte": [
+    290.6,
+    357.5,
+    330.7
+   ],
+   "blick_grad": 210,
+   "breite": 37,
+   "hoehe": 34,
+   "s": [
+    0.0,
+    37.0
+   ]
+  },
+  {
+   "name": "The Pharos",
+   "wand": "e07pharos",
+   "mitte": [
+    891.8,
+    672.7,
+    219.6
+   ],
+   "blick_grad": 245,
+   "breite": 50,
+   "hoehe": 54,
+   "s": [
+    0.0,
+    49.5
+   ]
+  }
+ ],
+ "felder": 1044,
+ "felder_gelaende": 907,
+ "routen": 12,
+ "bau": {
+  "sekunden": 12,
+  "speicher_mb": 190,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 170,
+    "nf": 205,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 186
+   },
+   {
+    "nr": 2,
+    "n0": 182,
+    "nf": 202,
+    "nw": 1,
+    "sekunden": 3,
+    "speicher_mb": 190
+   },
+   {
+    "nr": 3,
+    "n0": 196,
+    "nf": 201,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 180
+   },
+   {
+    "nr": 4,
+    "n0": 62,
+    "nf": 82,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 176
+   },
+   {
+    "nr": 5,
+    "n0": 84,
+    "nf": 107,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 177
+   },
+   {
+    "nr": 6,
+    "n0": 102,
+    "nf": 112,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 168
+   },
+   {
+    "nr": 7,
+    "n0": 103,
+    "nf": 127,
+    "nw": 1,
+    "sekunden": 1,
+    "speicher_mb": 178
+   },
+   {
+    "nr": 8,
+    "n0": 1,
+    "nf": 1,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 9,
+    "n0": 1,
+    "nf": 1,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 10,
+    "n0": 4,
+    "nf": 4,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   },
+   {
+    "nr": 11,
+    "n0": 2,
+    "nf": 2,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus DEM GLO-30 (30 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
