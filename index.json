@@ -99,6 +99,17 @@
   "version": 1
  },
  {
+  "nr": 39,
+  "ordner": "massiv_39_tuolumne",
+  "name": "Tuolumne und Incredible Hulk",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 345042,
+  "routen": 39,
+  "mb": 123.1,
+  "version": 1
+ },
+ {
   "nr": 48,
   "ordner": "massiv_48_fraenkische_schweiz",
   "name": "Fränkische Schweiz",
