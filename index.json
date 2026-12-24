@@ -375,6 +375,17 @@
  },
  {
   "nr": 71,
+  "ordner": "massiv_71_pyrenaeen_aneto",
+  "name": "Pyrenäen, Aneto",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 111989,
+  "routen": 25,
+  "mb": 30.2,
+  "version": 1
+ },
+ {
+  "nr": 71,
   "ordner": "massiv_71_pyrenaeen_mallos_de_riglos",
   "name": "Pyrenäen, Mallos de Riglos",
   "art": "Massiv",
