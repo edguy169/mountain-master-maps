@@ -715,6 +715,17 @@
   "version": 1
  },
  {
+  "nr": 119,
+  "ordner": "massiv_119_sierra_nevada",
+  "name": "Sierra Nevada",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 28556,
+  "routen": 7,
+  "mb": 8.9,
+  "version": 1
+ },
+ {
   "nr": 127,
   "ordner": "massiv_127_devils_tower",
   "name": "Devils Tower",
