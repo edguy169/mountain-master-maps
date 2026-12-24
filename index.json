@@ -1617,6 +1617,17 @@
   "version": 1
  },
  {
+  "nr": 181,
+  "ordner": "massiv_181_central_volcanic_zone_llullaillaco",
+  "name": "Central Volcanic Zone, Llullaillaco",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 13780,
+  "routen": 10,
+  "mb": 5.6,
+  "version": 1
+ },
+ {
   "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_la_malinche",
   "name": "Central Mexican Volcanoes, La Malinche",
