@@ -902,6 +902,17 @@
   "version": 1
  },
  {
+  "nr": 195,
+  "ordner": "massiv_195_bhutan_himalaya_jomolhari",
+  "name": "Bhutan Himalaya, Jomolhari",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 76865,
+  "routen": 13,
+  "mb": 12.2,
+  "version": 1
+ },
+ {
   "nr": 197,
   "ordner": "massiv_197_academy_of_sciences_range",
   "name": "Academy of Sciences Range",
