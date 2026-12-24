@@ -308,6 +308,17 @@
   "version": 1
  },
  {
+  "nr": 95,
+  "ordner": "massiv_95_kangchenjunga",
+  "name": "Kangchenjunga und Janak",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 504068,
+  "routen": 77,
+  "mb": 71.3,
+  "version": 1
+ },
+ {
   "nr": 96,
   "ordner": "massiv_96_cotopaxi",
   "name": "Cotopaxi",
