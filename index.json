@@ -22,6 +22,17 @@
   "version": 1
  },
  {
+  "nr": 96,
+  "ordner": "massiv_96_cotopaxi",
+  "name": "Cotopaxi",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 15372,
+  "routen": 9,
+  "mb": 3.7,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
