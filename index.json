@@ -132,6 +132,17 @@
   "version": 1
  },
  {
+  "nr": 12,
+  "ordner": "massiv_12_dhaulagiri",
+  "name": "Dhaulagiri",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 480277,
+  "routen": 70,
+  "mb": 55.7,
+  "version": 1
+ },
+ {
   "nr": 13,
   "ordner": "massiv_13_nanga_parbat",
   "name": "Nanga Parbat",
