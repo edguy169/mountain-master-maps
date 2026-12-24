@@ -1045,6 +1045,17 @@
   "version": 1
  },
  {
+  "nr": 144,
+  "ordner": "massiv_144_boehmisches_paradies",
+  "name": "Böhmisches Paradies",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 642,
+  "routen": 9,
+  "mb": 0.9,
+  "version": 1
+ },
+ {
   "nr": 147,
   "ordner": "massiv_147_battert",
   "name": "Battert",
