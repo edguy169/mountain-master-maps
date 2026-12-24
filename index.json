@@ -1386,6 +1386,17 @@
   "version": 1
  },
  {
+  "nr": 160,
+  "ordner": "massiv_160_shawangunks",
+  "name": "Shawangunks",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 185,
+  "routen": 12,
+  "mb": 0.3,
+  "version": 1
+ },
+ {
   "nr": 161,
   "ordner": "massiv_161_stolby_bei_krasnojarsk",
   "name": "Stolby bei Krasnojarsk",
