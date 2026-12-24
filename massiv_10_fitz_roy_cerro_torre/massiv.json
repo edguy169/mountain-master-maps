@@ -4,7 +4,7 @@
  "name": "Fitz Roy und Cerro Torre",
  "ordner": "massiv_10_fitz_roy_cerro_torre",
  "art": "Massiv",
- "version": 2,
+ "version": 3,
  "epsg": 32718,
  "ursprung": [
   630102.5,
@@ -732,7 +732,7 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.507,
+    "fein": 0.508,
     "mittel": 0.308,
     "grob": 0.185
    },
@@ -755,7 +755,7 @@
     {
      "stufe": 3,
      "kacheln": 118,
-     "ohne_eigene_hoehe": 0.636
+     "ohne_eigene_hoehe": 0.635
     }
    ]
   }
@@ -5261,7 +5261,7 @@
  "felder_gelaende": 97365,
  "routen": 343,
  "bau": {
-  "sekunden": 708,
+  "sekunden": 710,
   "speicher_mb": 718,
   "einheiten": [
    {
@@ -5269,7 +5269,7 @@
     "n0": 29879,
     "nf": 38273,
     "nw": 112,
-    "sekunden": 191,
+    "sekunden": 192,
     "speicher_mb": 718
    },
    {
@@ -5285,7 +5285,7 @@
     "n0": 24429,
     "nf": 29542,
     "nw": 72,
-    "sekunden": 143,
+    "sekunden": 144,
     "speicher_mb": 600
    },
    {

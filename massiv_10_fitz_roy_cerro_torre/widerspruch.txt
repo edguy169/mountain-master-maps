@@ -1,19 +1,21 @@
 Widersprüche im Massiv 10, 114579 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS     11  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 9666 (x 13232, y 11160) 2153 bis 2163 m, 46 Grad, Eiswand, Boden Firn, Fels 0, Eis 7, Griffe 0, Haken 0, Lager 0
-             Feld 17551 (x 12893, y 14371) 1863 bis 1883 m, 51 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 5, Haken 1, Lager 0
-             Feld 38264 (x 17495, y 22184) 1448 bis 1477 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 93669 (x 21092, y 10124) 968 bis 983 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 22103 (x 16572, y 15960) 1502 bis 1515 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 69223 (x 6016, y 24701) 1633 bis 1655 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 96510 (x 23434, y 13332) 437 bis 458 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 112940 (x 5279, y 5673) 2014 bis 2050 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    374  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    371  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 589 (x 13202, y 7311) 650 bis 665 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 48264 (x 8342, y 13740) 2472 bis 2512 m, 52 Grad, Felsgrat, Boden Fels, Fels 6, Eis 0, Griffe 5, Haken 2, Lager 0
-             Feld 86492 (x 9057, y 10199) 2437 bis 2469 m, 33 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
-             Feld 104593 (x 13049, y 11109) 2370 bis 2398 m, 69 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 5, Griffe 1, Haken 0, Lager 0
+             Feld 48210 (x 8653, y 13701) 2144 bis 2177 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 86459 (x 8597, y 10160) 2285 bis 2292 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 104244 (x 12557, y 14754) 2114 bis 2138 m, 57 Grad, Verschneidung, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 1, Lager 0
              Feld 114550 (x 5105, y 5710) 2354 bis 2386 m, 67 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Puerta Blanca (Ostseite) geht zwischendurch 257 m bergab
 HINWEIS        Route Manos al Cielo (Westwand) geht zwischendurch 204 m bergab
 HINWEIS        Route Argentina (Nordwestwand und Nordgrat) geht zwischendurch 166 m bergab
+HINWEIS        Route Versuch Galgo und Gratton (Südwestwand) geht zwischendurch 178 m bergab
 HINWEIS        Route Línea Hermanos Gallego (Südostwand, linke Seite) geht zwischendurch 208 m bergab
 HINWEIS        Route West Face Direct (Westwand) geht zwischendurch 190 m bergab
 HINWEIS        Route Pepe Rayo (Nordwestwand, links) geht zwischendurch 162 m bergab

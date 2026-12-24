@@ -1,6 +1,6 @@
 # Fitz Roy und Cerro Torre (Nr. 10), was geschätzt ist und was fehlt
 
-Stand 24.12.2026, Version 2 mit berichtigten Absätzen an den Türmen. Gebaut mit `verfahren/landschaft/patagonien/`. 114.579 Felder, alle 343 Einträge der Recherche sind drin (310 Routen mit eigener Linie, 33 Verweise auf eine Route).
+Stand 24.12.2026, Version 3 mit berichtigten Absätzen an den Türmen und Bergseiten. Gebaut mit `verfahren/landschaft/patagonien/`. 114.579 Felder, alle 343 Einträge der Recherche sind drin (310 Routen mit eigener Linie, 33 Verweise auf eine Route).
 
 ## Stand der Prüfungen
 - `pruefen.py 10` meldet `FERTIG: ja`, `widerspruch.py 10` meldet `WIDERSPRUCHSFREI: ja`, Selbsttest 37 von 37.
@@ -52,6 +52,11 @@ Stand 24.12.2026, Version 2 mit berichtigten Absätzen an den Türmen. Gebaut mi
 - **El Mocho** (1). Moribito (Variante der Grey Yellow Arrow)
 - **Punta Herron** (1). Travesía del Torre, Teil an der Punta Herron
 - **Torre Egger** (1). Torre Traverse, Stück am Torre Egger (Huber-Schnarf ab dem Col de la Luz)
+
+## Bergseiten berichtigt
+- Zehn Routen lagen auf der falschen Seite ihres Turms und stehen jetzt in der Wand, die ihr Name nennt. Aguja Standhardt (Otra Vez, Festerville, Nordwand-Versuche 1998, El Caracol, Hall und Whittle 1977), Aguja Saint-Exupéry (Condorito, Versuch Galgo und Gratton), Aguja Desmochada (El Cóndor, Puerta Blanca), Aguja de l'S (The Art of War).
+- Fünf meldet die Prüfung noch, vier davon passen. Cumbre Sur und Cristalli nel Vento, der Versuch von 1968 und die Linien am El Mocho enden vor dem Gipfel, deshalb misst die Prüfung den Zustieg.
+- Travesía Cresta Sur (Guillaumet) endet im Modell am Gipfel. Das Stück vom Gipfel zur Scharte nach Süden fehlt.
 
 ## Was fehlt
 - Die Westseite über dem Inlandeis hat kein Tal als Grenze, dort läuft der Rand über flaches Eis.
