@@ -1,0 +1,26 @@
+Widersprüche im Massiv 11, 581612 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    141  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 345 (x 41411, y 5431) 3519 bis 3556 m, 53 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 129212 (x 13120, y 9460) 5318 bis 5330 m, 58 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 276295 (x 34880, y 21160) 3241 bis 3258 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 398074 (x 33075, y 22560) 4198 bis 4246 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 573247 (x 35345, y 26218) 2974 bis 2990 m, 40 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    297  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 19342 (x 48192, y 10857) 3891 bis 3914 m, 35 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 110386 (x 15586, y 6575) 4520 bis 4559 m, 31 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 1, Griffe 5, Haken 0, Lager 0
+             Feld 194907 (x 16213, y 15997) 6362 bis 6387 m, 24 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 3, Griffe 2, Haken 2, Lager 1
+             Feld 357473 (x 52941, y 21980) 6884 bis 6952 m, 45 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 7, Griffe 0, Haken 0, Lager 0
+             Feld 580059 (x 30245, y 10115) 6982 bis 7030 m, 68 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 5, Griffe 4, Haken 2, Lager 0
+HINWEIS        Route Südwand und Südspur (Australier 1983) geht zwischendurch 254 m bergab
+HINWEIS        Route Südwand, neue Route der Japaner 1984 (Versuch bis 6000 m) geht zwischendurch 210 m bergab
+HINWEIS        Route Südseite, neue Route (Deutsche 1976) geht zwischendurch 595 m bergab
+HINWEIS        Route Südwestgrat, britisches Vorhaben 1976 (nur der Name ist belegt) geht zwischendurch 187 m bergab
+HINWEIS        Route Südwand, Britische Route (Bonington 1970) geht zwischendurch 234 m bergab
+HINWEIS        Route Ostgrat und Überschreitung (Joos, Loretan 1984) geht zwischendurch 211 m bergab
+HINWEIS        Route Westwand bis zum Gipfelgrat (Amerikaner 1978) geht zwischendurch 226 m bergab
+HINWEIS        Route Südwand, Kanadier 1981 (Alpinstil) geht zwischendurch 244 m bergab
+HINWEIS        Route Nordseite über den Ostbruch und den Ostsattel, Erstbesteigung (Inder 1961) geht zwischendurch 181 m bergab
+HINWEIS        Route Südwestgrat (Cool, Parnell, Varco 2003) geht zwischendurch 190 m bergab
+HINWEIS        Route Südostpfeiler, Versuch (Colton, Leach, Bell 1981, bis rund 6500 m) geht zwischendurch 200 m bergab
+WIDERSPRUCHSFREI: ja
