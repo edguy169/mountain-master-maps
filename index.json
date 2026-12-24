@@ -176,6 +176,17 @@
   "version": 1
  },
  {
+  "nr": 27,
+  "ordner": "massiv_27_ortler_adamello_brenta",
+  "name": "Ortler, Adamello und Brenta",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 485996,
+  "routen": 91,
+  "mb": 124.8,
+  "version": 1
+ },
+ {
   "nr": 29,
   "ordner": "massiv_29_bernina_bergell",
   "name": "Bernina und Bergell",
