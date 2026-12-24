@@ -825,6 +825,17 @@
   "version": 1
  },
  {
+  "nr": 102,
+  "ordner": "massiv_102_colombian_andes_nevado_del_ruiz",
+  "name": "Colombian Andes, Nevado del Ruiz",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 64601,
+  "routen": 10,
+  "mb": 21.1,
+  "version": 1
+ },
+ {
   "nr": 106,
   "ordner": "massiv_106_qionglai_mountains",
   "name": "Qionglai Mountains",
