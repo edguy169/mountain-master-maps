@@ -440,6 +440,17 @@
   "version": 1
  },
  {
+  "nr": 57,
+  "ordner": "massiv_57_arthurs_pass",
+  "name": "Arthur’s Pass",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 54164,
+  "routen": 22,
+  "mb": 14.3,
+  "version": 1
+ },
+ {
   "nr": 60,
   "ordner": "massiv_60_ben_nevis_und_glencoe",
   "name": "Ben Nevis und Glencoe",

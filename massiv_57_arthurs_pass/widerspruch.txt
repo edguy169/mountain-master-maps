@@ -1,0 +1,17 @@
+Widersprüche im Massiv 57, 54164 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     18  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 6015 (x 4926, y 4247) 1621 bis 1662 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11941 (x 5570, y 5890) 1677 bis 1682 m, 36 Grad, Felsgrat, Boden Moräne, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 14821 (x 9205, y 6608) 1390 bis 1410 m, 53 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 30743 (x 6190, y 9855) 1705 bis 1709 m, 37 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 53725 (x 3780, y 8126) 1306 bis 1342 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    148  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6205 (x 10433, y 4300) 767 bis 785 m, 49 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 15171 (x 8129, y 6722) 1597 bis 1651 m, 36 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 2, Eis 1, Griffe 2, Haken 0, Lager 0
+             Feld 20379 (x 6461, y 7932) 1849 bis 1894 m, 39 Grad, Rinne, Boden Eis, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 50336 (x 6348, y 4377) 1522 bis 1574 m, 69 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 54082 (x 7086, y 6444) 1638 bis 1682 m, 68 Grad, Rinne, Boden Fels, Fels 3, Eis 2, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Philistine Rolleston Überschreitung geht zwischendurch 156 m bergab
+HINWEIS        Route Sampson's Couloir (Southwest Ridge) geht zwischendurch 167 m bergab
+WIDERSPRUCHSFREI: ja
