@@ -1,0 +1,214 @@
+{
+ "format": 1,
+ "nr": 262,
+ "ordner": "abenteuer_antarktis_quer",
+ "kurz": "antarktis_quer",
+ "ziel": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
+ "name": "Durch die Antarktis von Küste zu Küste",
+ "art": "Abenteuer",
+ "version": 1,
+ "netz": {
+  "proj4": "+proj=stere +lat_0=-90 +lat_ts=-83.92 +lon_0=-37.28 +datum=WGS84 +units=m",
+  "norden": "oben",
+  "beschreibung": "polar"
+ },
+ "ursprung": [
+  -640000.0,
+  1408000.0
+ ],
+ "raster": {
+  "res": 500.0,
+  "nx": 1665,
+  "ny": 5569
+ },
+ "groesse": [
+  832000.0,
+  2784000.0
+ ],
+ "streifen_m": 60000,
+ "zmin": -1.9,
+ "zmax": 3881.2,
+ "gelaende": {
+  "datei": "gelaende.mma",
+  "kachel": 64,
+  "kacheln": 473
+ },
+ "route": "route.json",
+ "laenge_km": 3473.0,
+ "punkte": 1945153,
+ "verzeichnis": {
+  "boden": [
+   "Schnee",
+   "Blankeis",
+   "Fels",
+   "Geröll",
+   "Sand",
+   "Wald",
+   "Gebüsch",
+   "Wiese",
+   "Acker",
+   "Siedlung",
+   "Sumpf",
+   "Wasser",
+   "Schelfeis",
+   "Packeis"
+  ],
+  "gefahren": {
+   "spalten": "Spalten",
+   "eisbruch": "Eisbruch und Eisschlag",
+   "offenes_wasser": "Offenes Wasser und dünnes Eis",
+   "drift": "Eisdrift",
+   "presseis": "Presseis",
+   "sastrugi": "Windrippen",
+   "wind": "Wind und Sturm",
+   "sandsturm": "Sandsturm",
+   "keine_sicht": "Keine Sicht",
+   "verirren": "Verirren",
+   "kaelte": "Kälte",
+   "naesse": "Nässe und Regen",
+   "schnee": "Tiefer oder nasser Schnee",
+   "lawinen": "Lawinen und Wechten",
+   "hoehe": "Höhe",
+   "erschoepfung": "Erschöpfung",
+   "hitze": "Hitze",
+   "wassermangel": "Kein Wasser",
+   "weicher_boden": "Weicher Sand, Dünen, Morast",
+   "fluesse": "Flüsse und Hochwasser",
+   "wildwasser": "Wildwasser und Wellen",
+   "steil": "Steiles Gelände",
+   "steinschlag": "Steinschlag und loser Schutt",
+   "bewuchs": "Dichter Bewuchs",
+   "tiere": "Tiere",
+   "krankheit": "Krankheiten",
+   "menschen": "Überfälle, Krieg, Militär",
+   "eis_am_weg": "Vereister Weg"
+  },
+  "spalten": [
+   "keine",
+   "wenige",
+   "viele",
+   "sehr viele"
+  ],
+  "spalten_quelle": [
+   "kein Eis",
+   "gemessen",
+   "nach der Steilheit geschätzt",
+   "nach der Recherche gesetzt"
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "Copernicus GLO-90 (ESA, DLR, Airbus)",
+   "genau": "90 m, gemittelt auf 500 m, Höhe über dem Meer"
+  },
+  {
+   "was": "Fels, Moränen und Schelfeis",
+   "name": "SCAR Antarctic Digital Database, British Antarctic Survey (CC BY 4.0)"
+  },
+  {
+   "was": "Namen",
+   "name": "SCAR Composite Gazetteer of Antarctica"
+  },
+  {
+   "was": "Spalten",
+   "name": "NASA MEaSUREs ITS_LIVE v2.1, 120 m",
+   "anteil": 0.441
+  }
+ ],
+ "bau": {
+  "km_nach_linie": false,
+  "sekunden": 638.5,
+  "speicher_mb": 2113,
+  "hoehenkacheln": 958,
+  "teile": [
+   {
+    "von": "Shackleton Base",
+    "bis": "South Ice",
+    "km": 480.0,
+    "linie_km": 459.31,
+    "luft_km": 454.59
+   },
+   {
+    "von": "South Ice",
+    "bis": "Südpol",
+    "km": 1120.0,
+    "linie_km": 900.99,
+    "luft_km": 899.08
+   },
+   {
+    "von": "Südpol",
+    "bis": "Depot 700",
+    "km": 750.0,
+    "linie_km": 781.96,
+    "luft_km": 781.82
+   },
+   {
+    "von": "Depot 700",
+    "bis": "Plateau-Depot über dem Skelton-Gletscher",
+    "km": 650.0,
+    "linie_km": 580.79,
+    "luft_km": 580.77
+   },
+   {
+    "von": "Plateau-Depot über dem Skelton-Gletscher",
+    "bis": "Scott Base",
+    "km": 473.0,
+    "linie_km": 372.31,
+    "luft_km": 275.01
+   }
+  ],
+  "spalten": [
+   {
+    "abschnitt": "Schelfeis und Anstieg nach South Ice",
+    "stufe": 2,
+    "anteil_vorher": 0.1496,
+    "anteil": 0.277
+   },
+   {
+    "abschnitt": "Anstieg zum Pol",
+    "stufe": 2,
+    "anteil_vorher": 0.0,
+    "anteil": 0.15
+   },
+   {
+    "abschnitt": "Abstieg über den Skelton-Gletscher",
+    "stufe": 2,
+    "anteil_vorher": 0.147,
+    "anteil": 0.2568
+   },
+   {
+    "abschnitt": "Ross-Schelfeis bis Scott Base",
+    "stufe": 2,
+    "anteil_vorher": 0.0103,
+    "anteil": 0.1558
+   }
+  ],
+  "spur": {
+   "was": "dem Weg über den Skelton-Gletscher",
+   "punkte": [
+    {
+     "tag": "Skelton Névé",
+     "lat": -78.3333,
+     "lon": 160,
+     "in_linie": true,
+     "abstand_km": 0.2
+    },
+    {
+     "tag": "Skelton Glacier",
+     "lat": -78.5833,
+     "lon": 161.5,
+     "in_linie": true,
+     "abstand_km": 0.1
+    },
+    {
+     "tag": "Skelton Inlet",
+     "lat": -78.9,
+     "lon": 162.25,
+     "in_linie": true,
+     "abstand_km": 0.1
+    }
+   ]
+  }
+ }
+}

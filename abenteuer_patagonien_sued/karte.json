@@ -122,8 +122,8 @@
  ],
  "bau": {
   "km_nach_linie": true,
-  "sekunden": 25.2,
-  "speicher_mb": 429,
+  "sekunden": 25.8,
+  "speicher_mb": 411,
   "hoehenkacheln": 17,
   "teile": [
    {

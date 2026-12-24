@@ -293,5 +293,17 @@
   "mb": 0.88,
   "version": 1,
   "laenge_km": 610.0
+ },
+ {
+  "nr": 262,
+  "ordner": "abenteuer_antarktis_quer",
+  "name": "Durch die Antarktis von Küste zu Küste",
+  "art": "Abenteuer",
+  "welle": 4,
+  "felder": 0,
+  "routen": 1,
+  "mb": 2.34,
+  "version": 1,
+  "laenge_km": 3473.0
  }
 ]

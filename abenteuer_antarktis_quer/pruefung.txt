@@ -1,0 +1,8 @@
+Prüfung Abenteuer antarktis_quer, Version 1
+Gelände: 473 Kacheln, 1937408 Zellen zu 500 m, -2 bis 3881 m hoch, steilste Stelle 45 Grad, Spalten keine/wenige/viele/sehr viele 1855470/67945/13164/829
+Linie: 6194 Punkte, 3473 km, steilste Stelle 10.7 Grad, 5943 m hinauf, 5970 m hinunter, Spalten an 601 Punkten
+Wegpunkte: 6, größter Höhenunterschied zur Recherche 1 m, berichtigt 4
+Gefahren: Spalten in 4, Windrippen in 2, Wind und Sturm in 2, Keine Sicht in 2, Kälte in 2, Höhe in 2 von 5 Abschnitten
+Vergleich mit dem Weg über den Skelton-Gletscher: 3 Punkte, im Mittel 0.1 km und höchstens 0.2 km neben der Linie
+Stationen 4, Orte 6, Rekorde 3, 2.34 MB
+FERTIG: ja
