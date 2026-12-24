@@ -330,6 +330,17 @@
   "version": 3
  },
  {
+  "nr": 56,
+  "ordner": "massiv_56_neuseelaendische_alpen_mount_aspiring",
+  "name": "Neuseeländische Alpen, Mount Aspiring",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 45089,
+  "routen": 25,
+  "mb": 15.5,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
