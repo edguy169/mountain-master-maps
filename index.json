@@ -1717,6 +1717,17 @@
  },
  {
   "nr": 194,
+  "ordner": "massiv_194_baffin_island_scott_island_towers",
+  "name": "Baffin Island, Scott Island towers",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 17154,
+  "routen": 6,
+  "mb": 4.5,
+  "version": 1
+ },
+ {
+  "nr": 194,
   "ordner": "massiv_194_baffin_island_walker_citadel",
   "name": "Baffin Island, Walker Citadel",
   "art": "Massiv",
