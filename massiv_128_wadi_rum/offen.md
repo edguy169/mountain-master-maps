@@ -1,6 +1,6 @@
 # Wadi Rum (Nr. 128, Stück 162.1), was geschätzt ist und was fehlt
 
-Stand 24.12.2026, erste Karte einer Wüste. 34.603 Felder, davon 18.444 in 381 Wandnetzen, 24 Routen und ein Verweis (leichtester Weg), 93 km².
+Stand 24.12.2026, Version 2 (Sand als eigener Boden), erste Karte einer Wüste. 34.603 Felder, davon 18.444 in 381 Wandnetzen, 24 Routen und ein Verweis (leichtester Weg), 93 km².
 
 ## Stand der Prüfungen
 - `pruefen.py 128` meldet `FERTIG: ja`, `widerspruch.py 128` meldet `WIDERSPRUCHSFREI: ja`, Selbsttest 36 von 36.
@@ -18,7 +18,7 @@ Stand 24.12.2026, erste Karte einer Wüste. 34.603 Felder, davon 18.444 in 381 W
 - **Schwere kurze Stellen auf flachem Fels.** Die Bohrhakenquerung und der Riss oben auf Hammad's Way liegen im Modell auf 12 bis 17 Grad. Stufen von wenigen Metern zeigen die Höhendaten nicht. Der Wert der Stelle stimmt, die Steilheit des Felds nicht.
 - **Abstieg.** Von sieben Abseilstellen zeigt das Modell die beiden untersten (zusammengefasst, 65 m). Bei den oberen fünf (5 bis 45 m) geht man im Modell über Platten.
 - **Gestein.** Überall Sandstein, Festigkeit normal, wie in der Recherche. Der dunkle Sockel ist in echt zum Teil Granit.
-- **Sand.** Das Format kennt keinen Sand, er steht als Geröll.
+- **Sand.** Lose Sandflächen und Dünen haben den Boden Sand (2.030 Felder, 23,5 km²), erkannt an der roten Farbe im Satellitenbild und der Neigung. Die Grenze zu festem Wüstenboden ist geschätzt. Fester Boden aus Kies und Schutt am Wandfuß bleiben Geröll.
 
 ## Fällt auf
 - **Ostwand.** Ihr Vergleichswert ist 5, obwohl jede ganze Route dort mindestens 7 hat. Wer zwischen benachbarten Routen quert, findet einen Weg mit höchstens 5, der nur über Felder echter Routen läuft, und die darf das Verfahren nicht versperren. Ebenso an der Südostwand (4).
