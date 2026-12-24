@@ -638,6 +638,17 @@
   "version": 1
  },
  {
+  "nr": 102,
+  "ordner": "massiv_102_colombian_andes_nevado_del_huila",
+  "name": "Colombian Andes, Nevado del Huila",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 32223,
+  "routen": 8,
+  "mb": 8.0,
+  "version": 1
+ },
+ {
   "nr": 106,
   "ordner": "massiv_106_qionglai_mountains",
   "name": "Qionglai Mountains",

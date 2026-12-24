@@ -1,0 +1,13 @@
+Widersprüche im Massiv 102, 32223 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1222 (x 6555, y 3292) 4297 bis 4346 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 9978 (x 10700, y 7195) 4173 bis 4207 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     57  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 349 (x 6977, y 2555) 4192 bis 4199 m, 38 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 8436 (x 8324, y 6636) 5246 bis 5283 m, 31 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 11401 (x 9340, y 7757) 4789 bis 4801 m, 30 Grad, Firnhang, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 17913 (x 8243, y 10194) 4885 bis 4928 m, 32 Grad, Firngrat, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 29098 (x 4032, y 13939) 2919 bis 2935 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Überschreitung aller vier Gipfel von Nord nach Süd geht zwischendurch 424 m bergab
+WIDERSPRUCHSFREI: ja
