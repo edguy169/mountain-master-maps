@@ -363,6 +363,17 @@
   "version": 1
  },
  {
+  "nr": 47,
+  "ordner": "massiv_47_saechsische_schweiz",
+  "name": "Sächsische Schweiz",
+  "art": "Klettergarten",
+  "welle": 2,
+  "felder": 2250,
+  "routen": 79,
+  "mb": 4.8,
+  "version": 1
+ },
+ {
   "nr": 48,
   "ordner": "massiv_48_fraenkische_schweiz",
   "name": "Fränkische Schweiz",
