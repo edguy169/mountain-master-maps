@@ -529,6 +529,17 @@
  },
  {
   "nr": 78,
+  "ordner": "massiv_78_kanadische_rockies_mount_edith_cavell",
+  "name": "Kanadische Rockies, Mount Edith Cavell",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24215,
+  "routen": 12,
+  "mb": 7.2,
+  "version": 1
+ },
+ {
+  "nr": 78,
   "ordner": "massiv_78_kanadische_rockies_mount_robson",
   "name": "Kanadische Rockies, Mount Robson",
   "art": "Massiv",
@@ -561,17 +572,6 @@
   "version": 1
  },
  {
-  "nr": 78,
-  "ordner": "massiv_78_kanadische_rockies_mount_edith_cavell",
-  "name": "Kanadische Rockies, Mount Edith Cavell",
-  "art": "Massiv",
-  "welle": 3,
-  "felder": 24215,
-  "routen": 12,
-  "mb": 7.2,
-  "version": 1
- },
- {
   "nr": 81,
   "ordner": "massiv_81_ala_archa_kyrgyz_ala_too",
   "name": "Ala Archa / Kyrgyz Ala-Too",
@@ -591,6 +591,17 @@
   "felder": 454466,
   "routen": 162,
   "mb": 48.6,
+  "version": 1
+ },
+ {
+  "nr": 88,
+  "ordner": "massiv_88_cordillera_blanca_ranrapalca",
+  "name": "Cordillera Blanca, Ranrapalca",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 68941,
+  "routen": 38,
+  "mb": 15.5,
   "version": 1
  },
  {
