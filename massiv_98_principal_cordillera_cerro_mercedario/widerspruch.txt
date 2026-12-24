@@ -1,0 +1,27 @@
+Widersprüche im Massiv 98, 154242 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 88911 (x 26456, y 18970) 4049 bis 4107 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 92580 (x 24603, y 21585) 4811 bis 4857 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 118963 (x 21333, y 7649) 3587 bis 3622 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     95  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 5016 (x 24779, y 24863) 5414 bis 5429 m, 42 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 48579 (x 9390, y 32132) 3630 bis 3636 m, 30 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 72871 (x 11990, y 17309) 5516 bis 5526 m, 37 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 140984 (x 10866, y 18064) 4946 bis 4975 m, 36 Grad, Leichter Fels, Boden Moräne, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 154117 (x 16107, y 15485) 5126 bis 5146 m, 69 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Normalweg über die Alma Negra Seite (Polen 1934) geht zwischendurch 1223 m bergab
+HINWEIS        Route Weg entlang des Italiener Gletschers geht zwischendurch 1459 m bergab
+HINWEIS        Route Veronica y Seis Hijos: Nordostwand auf den Mittelgipfel (2009) geht zwischendurch 1508 m bergab
+HINWEIS        Route Überschreitung im Ramada Massiv: Alma Negra, La Mesa geht zwischendurch 1529 m bergab
+HINWEIS        Route Normalweg über den Nordostgrat geht zwischendurch 491 m bergab
+HINWEIS        Route Erstbesteigung von Norden (1934) geht zwischendurch 989 m bergab
+HINWEIS        Route Versuch am Südgrat (1957) geht zwischendurch 601 m bergab
+HINWEIS        Route Überschreitung vom Ramada Massiv zum Mercedario geht zwischendurch 954 m bergab
+HINWEIS        Route Nordwand (Österreicher, 1971) geht zwischendurch 257 m bergab
+HINWEIS        Route Ostseite über den Caballito Gletscher (Italiener, 1975) geht zwischendurch 198 m bergab
+HINWEIS        Route Ostwand über den Paduszek Gletscher: A Contramano (2010) geht zwischendurch 171 m bergab
+HINWEIS        Route Südwand: Japanische Route (1968) geht zwischendurch 241 m bergab
+HINWEIS        Route Südwand links des Eisfalls (Italiener, 1988) geht zwischendurch 203 m bergab
+HINWEIS        Route Südwestwand und Südwestgrat (Italiener aus Görz, 1983) geht zwischendurch 302 m bergab
+WIDERSPRUCHSFREI: ja
