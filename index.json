@@ -1254,6 +1254,17 @@
   "version": 1
  },
  {
+  "nr": 161,
+  "ordner": "massiv_161_stolby_bei_krasnojarsk",
+  "name": "Stolby bei Krasnojarsk",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 242,
+  "routen": 14,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 163,
   "ordner": "massiv_163_cordillera_huayhuash",
   "name": "Cordillera Huayhuash",

@@ -1,0 +1,16 @@
+[
+{
+"art": "gipfel",
+"name": "Stolby",
+"x": 298.0,
+"y": 429.0,
+"z": 661,
+"feld": 188,
+"hoehe_echt": 661,
+"hoehe_modell": 661,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+}
+]
