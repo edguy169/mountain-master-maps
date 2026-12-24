@@ -419,6 +419,17 @@
  },
  {
   "nr": 72,
+  "ordner": "massiv_72_katalonische_berge_montserrat",
+  "name": "Katalonische Berge, Montserrat",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 36095,
+  "routen": 8,
+  "mb": 9.1,
+  "version": 1
+ },
+ {
+  "nr": 72,
   "ordner": "massiv_72_katalonische_berge_pedraforca",
   "name": "Katalonische Berge, Pedraforca",
   "art": "Massiv",
