@@ -1057,6 +1057,17 @@
  },
  {
   "nr": 187,
+  "ordner": "massiv_187_southern_patagonian_icefield_cerro_murallon",
+  "name": "Southern Patagonian Icefield, Cerro Murallón",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 85841,
+  "routen": 18,
+  "mb": 23.6,
+  "version": 1
+ },
+ {
+  "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_lautaro",
   "name": "Southern Patagonian Icefield, Lautaro",
   "art": "Massiv",
