@@ -121,6 +121,17 @@
   "version": 2
  },
  {
+  "nr": 11,
+  "ordner": "massiv_11_annapurna",
+  "name": "Annapurna",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 581612,
+  "routen": 60,
+  "mb": 87.7,
+  "version": 1
+ },
+ {
   "nr": 13,
   "ordner": "massiv_13_nanga_parbat",
   "name": "Nanga Parbat",
