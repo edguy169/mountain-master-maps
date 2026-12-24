@@ -649,6 +649,17 @@
   "version": 1
  },
  {
+  "nr": 226,
+  "ordner": "massiv_226_zion_canyon",
+  "name": "Zion Canyon",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 61437,
+  "routen": 23,
+  "mb": 23.6,
+  "version": 1
+ },
+ {
   "nr": 242,
   "ordner": "massiv_242_yulong_snow_mountains",
   "name": "Yulong Snow Mountains",
