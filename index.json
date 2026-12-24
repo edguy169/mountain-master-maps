@@ -1474,6 +1474,17 @@
   "version": 1
  },
  {
+  "nr": 193,
+  "ordner": "massiv_193_western_kokshaal_too",
+  "name": "Western Kokshaal-Too",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 212916,
+  "routen": 34,
+  "mb": 37.3,
+  "version": 1
+ },
+ {
   "nr": 195,
   "ordner": "massiv_195_bhutan_himalaya_gangkhar_puensum",
   "name": "Bhutan Himalaya, Gangkhar Puensum",

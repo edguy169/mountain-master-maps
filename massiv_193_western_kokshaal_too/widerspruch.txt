@@ -1,0 +1,17 @@
+Widersprüche im Massiv 193, 212916 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     37  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1273 (x 40258, y 4877) 3789 bis 3829 m, 52 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 65244 (x 37930, y 18880) 4145 bis 4179 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 114360 (x 22124, y 3360) 3709 bis 3755 m, 46 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 138024 (x 19350, y 15240) 5458 bis 5470 m, 51 Grad, Randkluft, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 208093 (x 28794, y 9117) 4010 bis 4030 m, 43 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    225  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3488 (x 32810, y 5585) 3842 bis 3866 m, 34 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 26399 (x 37347, y 11049) 4852 bis 4921 m, 50 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 3, Griffe 4, Haken 2, Lager 0
+             Feld 93362 (x 8890, y 14210) 5058 bis 5079 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 98376 (x 7620, y 15430) 4909 bis 4915 m, 35 Grad, Leichter Fels, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 209690 (x 25057, y 21237) 3810 bis 3846 m, 77 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Westgrat, vollständig vom Gletscher geht zwischendurch 263 m bergab
+HINWEIS        Route Nordnordostgrat (1998) geht zwischendurch 174 m bergab
+WIDERSPRUCHSFREI: ja
