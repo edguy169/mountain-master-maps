@@ -38,9 +38,20 @@
   "name": "Fitz Roy und Cerro Torre",
   "art": "Massiv",
   "welle": 1,
-  "felder": 114735,
+  "felder": 114579,
   "routen": 343,
   "mb": 28.5,
+  "version": 2
+ },
+ {
+  "nr": 15,
+  "ordner": "massiv_15_torres_del_paine",
+  "name": "Torres del Paine",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 102324,
+  "routen": 71,
+  "mb": 24.4,
   "version": 1
  },
  {

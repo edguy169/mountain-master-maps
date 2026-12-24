@@ -1,0 +1,17 @@
+Widersprüche im Massiv 15, 102324 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      8  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 6578 (x 14251, y 16661) 1212 bis 1277 m, 33 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 7, Griffe 0, Haken 0, Lager 0
+             Feld 11805 (x 19642, y 7692) 1332 bis 1385 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18595 (x 23345, y 11165) 1236 bis 1240 m, 36 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 19775 (x 25198, y 11771) 998 bis 1038 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 101902 (x 5108, y 14695) 1654 bis 1706 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    127  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3149 (x 16985, y 13409) 1405 bis 1442 m, 46 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 29257 (x 19687, y 16163) 2412 bis 2453 m, 41 Grad, Firngrat, Boden Firn, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 46845 (x 10172, y 19170) 2862 bis 2884 m, 35 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 86971 (x 15271, y 14685) 1942 bis 1990 m, 68 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 101578 (x 6991, y 17914) 1342 bis 1370 m, 60 Grad, Verschneidung, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Línea de Libertad (Südwand im Winter) geht zwischendurch 223 m bergab
+HINWEIS        Route Ruta Italiana (Westseite, erste Besteigung) geht zwischendurch 155 m bergab
+WIDERSPRUCHSFREI: ja
