@@ -1,0 +1,17 @@
+Widersprüche im Massiv 220, 40476 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     12  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2039 (x 10973, y 3961) 5248 bis 5293 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 15327 (x 11170, y 8346) 5795 bis 5826 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 20545 (x 15785, y 9798) 5411 bis 5460 m, 60 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 27588 (x 8162, y 11955) 5602 bis 5642 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 35163 (x 9285, y 16190) 5079 bis 5095 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     96  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3056 (x 13597, y 4265) 5684 bis 5742 m, 45 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 9786 (x 8458, y 6821) 6260 bis 6333 m, 47 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 10902 (x 8481, y 7162) 6585 bis 6638 m, 40 Grad, Firnhang, Boden Firn, Fels 1, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 32847 (x 6596, y 14620) 4976 bis 5001 m, 37 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 40351 (x 3463, y 10760) 5302 bis 5346 m, 76 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Nordwand (Erkundung Ruttledge 1926) geht zwischendurch 235 m bergab
+HINWEIS        Route Südostgrat (Wilson und Tseten 1926) geht zwischendurch 195 m bergab
+WIDERSPRUCHSFREI: ja

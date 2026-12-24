@@ -1199,6 +1199,17 @@
   "version": 1
  },
  {
+  "nr": 220,
+  "ordner": "massiv_220_gangdise_kailash_range",
+  "name": "Gangdise / Kailash Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 40476,
+  "routen": 5,
+  "mb": 6.6,
+  "version": 1
+ },
+ {
   "nr": 226,
   "ordner": "massiv_226_zion_canyon",
   "name": "Zion Canyon",
