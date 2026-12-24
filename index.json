@@ -22,6 +22,17 @@
   "version": 1
  },
  {
+  "nr": 6,
+  "ordner": "massiv_06_bluemlisalp",
+  "name": "Blüemlisalp, Balmhorn und Wildstrubel",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 451921,
+  "routen": 38,
+  "mb": 115.2,
+  "version": 1
+ },
+ {
   "nr": 9,
   "ordner": "massiv_09_yosemite",
   "name": "Yosemite-Tal",
@@ -52,6 +63,17 @@
   "felder": 102324,
   "routen": 71,
   "mb": 24.4,
+  "version": 1
+ },
+ {
+  "nr": 35,
+  "ordner": "massiv_35_gran_paradiso",
+  "name": "Gran Paradiso",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 59007,
+  "routen": 16,
+  "mb": 20.6,
   "version": 1
  },
  {

@@ -1,0 +1,19 @@
+Widersprüche im Massiv 303, 451921 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    297  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2222 (x 9350, y 28255) 1903 bis 1940 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 90852 (x 21705, y 26200) 2716 bis 2725 m, 54 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 172005 (x 13279, y 23648) 1975 bis 1997 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 285895 (x 31645, y 6590) 824 bis 832 m, 52 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 444665 (x 35844, y 18087) 2610 bis 2626 m, 37 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    200  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 4703 (x 8905, y 29725) 2397 bis 2424 m, 41 Grad, Platte, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 68693 (x 33087, y 23940) 2586 bis 2594 m, 34 Grad, Fels mit Schnee und Eis, Boden Moräne, Fels 1, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 317322 (x 8625, y 19405) 1965 bis 1971 m, 45 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 372385 (x 39923, y 18693) 2993 bis 3020 m, 39 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 448420 (x 39334, y 18692) 3258 bis 3290 m, 58 Grad, Quergang, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Von der Geltenhütte über den Col du Brochet und den Südgrat geht zwischendurch 181 m bergab
+HINWEIS        Route Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat) geht zwischendurch 234 m bergab
+HINWEIS        Route Von der Wildstrubelhütte über den Gletscher der Plaine Morte und den Südwestgrat geht zwischendurch 336 m bergab
+HINWEIS        Route Südwestgrat geht zwischendurch 167 m bergab
+WIDERSPRUCHSFREI: ja
