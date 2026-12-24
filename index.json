@@ -275,6 +275,17 @@
   "version": 2
  },
  {
+  "nr": 132,
+  "ordner": "massiv_132_tahquitz",
+  "name": "Tahquitz",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 37036,
+  "routen": 20,
+  "mb": 16.5,
+  "version": 1
+ },
+ {
   "nr": 148,
   "ordner": "massiv_148_eldorado_flatirons",
   "name": "Eldorado Canyon und Flatirons",

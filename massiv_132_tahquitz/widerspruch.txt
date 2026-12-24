@@ -1,0 +1,15 @@
+Widersprüche im Massiv 132_tahquitz, 37036 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     16  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 12612 (x 8064, y 2208) 2118 bis 2123 m, 51 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 16478 (x 8144, y 4808) 2403 bis 2418 m, 37 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 23252 (x 6176, y 6556) 1863 bis 1871 m, 47 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 30551 (x 14928, y 7400) 2535 bis 2542 m, 48 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 35416 (x 19337, y 9401) 1195 bis 1234 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     77  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2073 (x 11357, y 7890) 2379 bis 2416 m, 31 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 31659 (x 16645, y 7955) 1709 bis 1730 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 36769 (x 11395, y 7804) 2263 bis 2291 m, 62 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 5, Haken 1, Lager 0
+             Feld 36849 (x 11281, y 7973) 2273 bis 2303 m, 75 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 2, Haken 2, Lager 0
+             Feld 36991 (x 13346, y 8243) 2550 bis 2578 m, 83 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
+WIDERSPRUCHSFREI: ja
