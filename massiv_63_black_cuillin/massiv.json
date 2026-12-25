@@ -4,7 +4,7 @@
  "name": "Black Cuillin",
  "ordner": "massiv_63_black_cuillin",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32629,
  "ursprung": [
   659102.5,
@@ -397,18 +397,18 @@
  "waende": [],
  "felder": 22008,
  "felder_gelaende": 21988,
- "routen": 15,
+ "routen": 16,
  "bau": {
-  "sekunden": 141,
-  "speicher_mb": 2688,
+  "sekunden": 169,
+  "speicher_mb": 1113,
   "einheiten": [
    {
     "nr": 1,
     "n0": 21200,
     "nf": 21220,
     "nw": 1,
-    "sekunden": 132,
-    "speicher_mb": 2688
+    "sekunden": 159,
+    "speicher_mb": 1113
    },
    {
     "nr": 2,
@@ -416,7 +416,7 @@
     "nf": 788,
     "nw": 0,
     "sekunden": 6,
-    "speicher_mb": 621
+    "speicher_mb": 315
    }
   ]
  },

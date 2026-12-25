@@ -4,7 +4,7 @@
 2. Gipfel Sgùrr Alasdair           echt   992 Modell   992 
 2. Gipfel Sgùrr Dearg - Inaccessible Pinnacle echt   986 Modell   986 
 2. Gipfel Sgùrr nan Gillean        echt   964 Modell   964 
-3. Routen 11 (belegt 5, teilweise 6, geschätzt 0, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 4, davon fehlerhaft 0
+3. Routen 12 (belegt 6, teilweise 6, geschätzt 0, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 4, davon fehlerhaft 0
 4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
 7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
