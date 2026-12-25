@@ -330,6 +330,17 @@
   "version": 2
  },
  {
+  "nr": 36,
+  "ordner": "massiv_36_cottische_alpen",
+  "name": "Cottische Alpen",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 82140,
+  "routen": 11,
+  "mb": 27.3,
+  "version": 1
+ },
+ {
   "nr": 38,
   "ordner": "massiv_38_mount_whitney",
   "name": "High Sierra, Mount Whitney",
