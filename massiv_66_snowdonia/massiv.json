@@ -4,7 +4,7 @@
  "name": "Snowdonia",
  "ordner": "massiv_66_snowdonia",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32630,
  "ursprung": [
   418102.5,
@@ -1013,24 +1013,24 @@
  "felder_gelaende": 38378,
  "routen": 22,
  "bau": {
-  "sekunden": 216,
-  "speicher_mb": 2741,
+  "sekunden": 225,
+  "speicher_mb": 2771,
   "einheiten": [
    {
     "nr": 1,
     "n0": 19531,
     "nf": 19829,
     "nw": 19,
-    "sekunden": 93,
-    "speicher_mb": 2595
+    "sekunden": 96,
+    "speicher_mb": 2593
    },
    {
     "nr": 2,
     "n0": 18847,
     "nf": 19068,
     "nw": 25,
-    "sekunden": 117,
-    "speicher_mb": 2741
+    "sekunden": 123,
+    "speicher_mb": 2771
    }
   ]
  },

@@ -22,7 +22,7 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | | |
 |---|---|
 | Lawinen | 91,1 % / 8,7 % / 0,2 % / 0,0 % |
-| Steinschlag | 89,5 % / 8,4 % / 1,9 % / 0,2 % |
+| Steinschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
@@ -36,4 +36,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Alle Linien hat das Programm selbst gelegt, der Verlauf in den Wänden ist geschätzt, vor allem am Clogwyn Du'r Arddu, wo zehn Routen eng nebeneinander liegen.
 - The Wrinkled Retainer liegt rund 55 m östlich der Direct Route am Milestone Buttress, weil beide sonst auf denselben Feldern lagen und die Route aus der Karte fiel. Die Lage ist geschätzt. Später nachsehen.
 - Die Lageprüfung meldet zwei Routen, beide sind richtig. West Indian Face ist ein Routenname und keine Himmelsrichtung, die Route liegt in der Nordwand des Clogwyn Du'r Arddu. Beim Crib Goch meint Ostgrat den Grat des Crib Goch, die Route folgt dem Pfad der Landkarte vom Pen-y-Pass.
-- Gestein Rhyolith, fest, nach der Recherche. Baumgrenze 550 m und Schneegrenze 2.250 m sind geschätzt, es gibt kein Eis.
+- Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2).
