@@ -1,0 +1,1494 @@
+{
+ "format": 1,
+ "nr": 34,
+ "name": "Vercors und Chartreuse, Dent de Crolles",
+ "ordner": "massiv_34_vercors_und_chartreuse_dent_de_crolles",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32631,
+ "ursprung": [
+  717502.5,
+  5026697.5
+ ],
+ "groesse": [
+  13135.0,
+  12935.0
+ ],
+ "zmin": 220.9617462158203,
+ "zmax": 2082.086669921875,
+ "halbkugel": "N",
+ "hauptwind_grad": 292,
+ "baumgrenze": 1700,
+ "schneegrenze": 3000,
+ "raster": {
+  "res": 5.0,
+  "nx": 2628,
+  "ny": 2588
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 210.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 657,
+    "ny": 647
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1314,
+    "ny": 1294
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 2628,
+    "ny": 2588
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.806,
+    "mittel": 0.189,
+    "grob": 0.005
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 9,
+     "ohne_eigene_hoehe": 0.274
+    },
+    {
+     "stufe": 2,
+     "kacheln": 29,
+     "ohne_eigene_hoehe": 0.492
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.213,
+  0.198,
+  0.167
+ ],
+ "stueck": {
+  "nr": "29.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 55.5,
+  "einheiten": 1,
+  "nebengipfel": 3
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016",
+  "e01a017",
+  "e01a018",
+  "e01a019",
+  "e01a020",
+  "e01a021",
+  "e01a022",
+  "e01a023",
+  "e01a024",
+  "e01a025",
+  "e01a026",
+  "e01a027",
+  "e01a028",
+  "e01a029",
+  "e01a030",
+  "e01a031",
+  "e01a032",
+  "e01a033",
+  "e01a034",
+  "e01a035",
+  "e01a036",
+  "e01a037",
+  "e01a038",
+  "e01a039",
+  "e01a040",
+  "e01a041",
+  "e01a042",
+  "e01a043",
+  "e01a044",
+  "e01a045",
+  "e01a046",
+  "e01a047",
+  "e01a048",
+  "e01a049",
+  "e01a050",
+  "e01a051",
+  "e01a052",
+  "e01a053",
+  "e01a054",
+  "e01a055",
+  "e01a056",
+  "e01a057",
+  "e01a058",
+  "e01a059",
+  "e01a060",
+  "e01a061",
+  "e01a062",
+  "e01a063",
+  "e01a064",
+  "e01a065",
+  "e01a066",
+  "e01a067",
+  "e01a068",
+  "e01a069"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    8440.1,
+    6580.2,
+    802.2
+   ],
+   "felder_von": 20866,
+   "felder": 532
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    10035.7,
+    4866.9,
+    788.3
+   ],
+   "felder_von": 21398,
+   "felder": 249
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    6925.4,
+    8186.1,
+    736.3
+   ],
+   "felder_von": 21647,
+   "felder": 92
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    6504.9,
+    5364.0,
+    1846.1
+   ],
+   "felder_von": 21739,
+   "felder": 353
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    6298.8,
+    3723.5,
+    1504.7
+   ],
+   "felder_von": 22092,
+   "felder": 76
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    5983.2,
+    4828.0,
+    1862.2
+   ],
+   "felder_von": 22168,
+   "felder": 119
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    7096.3,
+    4408.4,
+    1809.9
+   ],
+   "felder_von": 22287,
+   "felder": 174
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    3166.7,
+    9724.8,
+    1399.7
+   ],
+   "felder_von": 22461,
+   "felder": 115
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    6342.8,
+    8142.5,
+    823.5
+   ],
+   "felder_von": 22576,
+   "felder": 53
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    2957.0,
+    10287.6,
+    1069.2
+   ],
+   "felder_von": 22629,
+   "felder": 66
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    6016.3,
+    6096.9,
+    1437.9
+   ],
+   "felder_von": 22695,
+   "felder": 62
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    6046.0,
+    4232.6,
+    1648.3
+   ],
+   "felder_von": 22757,
+   "felder": 54
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    10498.0,
+    4165.5,
+    558.0
+   ],
+   "felder_von": 22811,
+   "felder": 54
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    4953.3,
+    8886.1,
+    933.1
+   ],
+   "felder_von": 22865,
+   "felder": 35
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    4401.1,
+    6948.0,
+    1493.6
+   ],
+   "felder_von": 22900,
+   "felder": 45
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    4199.8,
+    7005.2,
+    1582.9
+   ],
+   "felder_von": 22945,
+   "felder": 40
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    6095.3,
+    8568.1,
+    589.3
+   ],
+   "felder_von": 22985,
+   "felder": 45
+  },
+  {
+   "kurz": "e01a017",
+   "datei": 0,
+   "ort": [
+    4935.6,
+    4606.9,
+    1700.0
+   ],
+   "felder_von": 23030,
+   "felder": 38
+  },
+  {
+   "kurz": "e01a018",
+   "datei": 0,
+   "ort": [
+    7597.5,
+    7532.5,
+    587.8
+   ],
+   "felder_von": 23068,
+   "felder": 56
+  },
+  {
+   "kurz": "e01a019",
+   "datei": 0,
+   "ort": [
+    5609.5,
+    8729.8,
+    935.2
+   ],
+   "felder_von": 23124,
+   "felder": 32
+  },
+  {
+   "kurz": "e01a020",
+   "datei": 0,
+   "ort": [
+    10216.7,
+    4198.3,
+    810.1
+   ],
+   "felder_von": 23156,
+   "felder": 37
+  },
+  {
+   "kurz": "e01a021",
+   "datei": 0,
+   "ort": [
+    7744.7,
+    7077.3,
+    831.6
+   ],
+   "felder_von": 23193,
+   "felder": 49
+  },
+  {
+   "kurz": "e01a022",
+   "datei": 0,
+   "ort": [
+    7785.5,
+    7359.3,
+    567.0
+   ],
+   "felder_von": 23242,
+   "felder": 39
+  },
+  {
+   "kurz": "e01a023",
+   "datei": 0,
+   "ort": [
+    6095.0,
+    5734.7,
+    1770.7
+   ],
+   "felder_von": 23281,
+   "felder": 34
+  },
+  {
+   "kurz": "e01a024",
+   "datei": 0,
+   "ort": [
+    3999.3,
+    7380.3,
+    1479.0
+   ],
+   "felder_von": 23315,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a025",
+   "datei": 0,
+   "ort": [
+    5907.6,
+    8316.2,
+    858.7
+   ],
+   "felder_von": 23339,
+   "felder": 28
+  },
+  {
+   "kurz": "e01a026",
+   "datei": 0,
+   "ort": [
+    3972.2,
+    9023.6,
+    950.9
+   ],
+   "felder_von": 23367,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a027",
+   "datei": 0,
+   "ort": [
+    6156.2,
+    4089.8,
+    1750.0
+   ],
+   "felder_von": 23387,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a028",
+   "datei": 0,
+   "ort": [
+    4274.4,
+    7218.7,
+    1324.7
+   ],
+   "felder_von": 23414,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a029",
+   "datei": 0,
+   "ort": [
+    3744.3,
+    8715.0,
+    1210.1
+   ],
+   "felder_von": 23432,
+   "felder": 17
+  },
+  {
+   "kurz": "e01a030",
+   "datei": 0,
+   "ort": [
+    5732.7,
+    5823.9,
+    1575.3
+   ],
+   "felder_von": 23449,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a031",
+   "datei": 0,
+   "ort": [
+    4758.2,
+    4020.7,
+    1617.3
+   ],
+   "felder_von": 23469,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a032",
+   "datei": 0,
+   "ort": [
+    5354.7,
+    8761.7,
+    1005.6
+   ],
+   "felder_von": 23483,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a033",
+   "datei": 0,
+   "ort": [
+    7047.9,
+    8025.1,
+    777.3
+   ],
+   "felder_von": 23499,
+   "felder": 2
+  },
+  {
+   "kurz": "e01a034",
+   "datei": 0,
+   "ort": [
+    5800.3,
+    8572.3,
+    904.2
+   ],
+   "felder_von": 23501,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a035",
+   "datei": 0,
+   "ort": [
+    6914.2,
+    4677.5,
+    1890.0
+   ],
+   "felder_von": 23517,
+   "felder": 25
+  },
+  {
+   "kurz": "e01a036",
+   "datei": 0,
+   "ort": [
+    4011.7,
+    8706.1,
+    981.2
+   ],
+   "felder_von": 23542,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a037",
+   "datei": 0,
+   "ort": [
+    4293.7,
+    6912.0,
+    1672.9
+   ],
+   "felder_von": 23556,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a038",
+   "datei": 0,
+   "ort": [
+    3933.4,
+    9267.4,
+    985.8
+   ],
+   "felder_von": 23566,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a039",
+   "datei": 0,
+   "ort": [
+    6264.5,
+    3250.5,
+    1160.9
+   ],
+   "felder_von": 23580,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a040",
+   "datei": 0,
+   "ort": [
+    10513.0,
+    3897.4,
+    482.6
+   ],
+   "felder_von": 23588,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a041",
+   "datei": 0,
+   "ort": [
+    2655.1,
+    10298.6,
+    1355.3
+   ],
+   "felder_von": 23598,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a042",
+   "datei": 0,
+   "ort": [
+    5234.5,
+    8749.2,
+    1063.1
+   ],
+   "felder_von": 23610,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a043",
+   "datei": 0,
+   "ort": [
+    4219.4,
+    7365.5,
+    1275.6
+   ],
+   "felder_von": 23619,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a044",
+   "datei": 0,
+   "ort": [
+    6693.1,
+    5758.5,
+    1406.9
+   ],
+   "felder_von": 23630,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a045",
+   "datei": 0,
+   "ort": [
+    5830.5,
+    3313.9,
+    1219.1
+   ],
+   "felder_von": 23637,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a046",
+   "datei": 0,
+   "ort": [
+    5855.5,
+    8496.2,
+    879.2
+   ],
+   "felder_von": 23646,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a047",
+   "datei": 0,
+   "ort": [
+    5903.3,
+    3222.3,
+    1174.8
+   ],
+   "felder_von": 23654,
+   "felder": 5
+  },
+  {
+   "kurz": "e01a048",
+   "datei": 0,
+   "ort": [
+    6219.4,
+    8452.7,
+    510.4
+   ],
+   "felder_von": 23659,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a049",
+   "datei": 0,
+   "ort": [
+    4053.1,
+    7887.6,
+    1190.5
+   ],
+   "felder_von": 23670,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a050",
+   "datei": 0,
+   "ort": [
+    7422.4,
+    7381.7,
+    819.4
+   ],
+   "felder_von": 23674,
+   "felder": 83
+  },
+  {
+   "kurz": "e01a051",
+   "datei": 0,
+   "ort": [
+    9386.7,
+    5388.9,
+    833.9
+   ],
+   "felder_von": 23757,
+   "felder": 57
+  },
+  {
+   "kurz": "e01a052",
+   "datei": 0,
+   "ort": [
+    6535.0,
+    3842.7,
+    1648.1
+   ],
+   "felder_von": 23814,
+   "felder": 25
+  },
+  {
+   "kurz": "e01a053",
+   "datei": 0,
+   "ort": [
+    9670.5,
+    5534.9,
+    594.2
+   ],
+   "felder_von": 23839,
+   "felder": 20
+  },
+  {
+   "kurz": "e01a054",
+   "datei": 0,
+   "ort": [
+    8636.4,
+    6569.3,
+    680.1
+   ],
+   "felder_von": 23859,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a055",
+   "datei": 0,
+   "ort": [
+    5996.4,
+    5234.6,
+    1971.5
+   ],
+   "felder_von": 23868,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a056",
+   "datei": 0,
+   "ort": [
+    8168.0,
+    6840.3,
+    906.3
+   ],
+   "felder_von": 23884,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a057",
+   "datei": 0,
+   "ort": [
+    5961.0,
+    8114.5,
+    841.8
+   ],
+   "felder_von": 23898,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a058",
+   "datei": 0,
+   "ort": [
+    10002.8,
+    5079.3,
+    662.6
+   ],
+   "felder_von": 23908,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a059",
+   "datei": 0,
+   "ort": [
+    8212.6,
+    6898.0,
+    788.6
+   ],
+   "felder_von": 23916,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a060",
+   "datei": 0,
+   "ort": [
+    8551.9,
+    6682.7,
+    637.6
+   ],
+   "felder_von": 23927,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a061",
+   "datei": 0,
+   "ort": [
+    8767.5,
+    6434.1,
+    620.3
+   ],
+   "felder_von": 23935,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a062",
+   "datei": 0,
+   "ort": [
+    9964.9,
+    5080.7,
+    699.5
+   ],
+   "felder_von": 23939,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a063",
+   "datei": 0,
+   "ort": [
+    6090.9,
+    8101.2,
+    723.2
+   ],
+   "felder_von": 23947,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a064",
+   "datei": 0,
+   "ort": [
+    8709.3,
+    6391.9,
+    694.2
+   ],
+   "felder_von": 23951,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a065",
+   "datei": 0,
+   "ort": [
+    7208.5,
+    8049.7,
+    620.6
+   ],
+   "felder_von": 23955,
+   "felder": 28
+  },
+  {
+   "kurz": "e01a066",
+   "datei": 0,
+   "ort": [
+    7154.1,
+    7858.6,
+    866.2
+   ],
+   "felder_von": 23983,
+   "felder": 40
+  },
+  {
+   "kurz": "e01a067",
+   "datei": 0,
+   "ort": [
+    7422.4,
+    7789.7,
+    679.9
+   ],
+   "felder_von": 24023,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a068",
+   "datei": 0,
+   "ort": [
+    8692.4,
+    6503.5,
+    646.3
+   ],
+   "felder_von": 24033,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a069",
+   "datei": 0,
+   "ort": [
+    4075.6,
+    7583.6,
+    1284.7
+   ],
+   "felder_von": 24037,
+   "felder": 5
+  }
+ ],
+ "waende": [
+  {
+   "name": "Dent de Crolles, Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    8440.1,
+    6580.2,
+    802.2
+   ],
+   "blick_grad": 0,
+   "breite": 2116,
+   "hoehe": 460,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Südostwand",
+   "wand": "e01a001",
+   "mitte": [
+    10035.7,
+    4866.9,
+    788.3
+   ],
+   "blick_grad": 0,
+   "breite": 1380,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Südostwand 2",
+   "wand": "e01a002",
+   "mitte": [
+    6925.4,
+    8186.1,
+    736.3
+   ],
+   "blick_grad": 0,
+   "breite": 444,
+   "hoehe": 324,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Dent de Crolles, Südostwand 2",
+   "wand": "e01a003",
+   "mitte": [
+    6504.9,
+    5364.0,
+    1846.1
+   ],
+   "blick_grad": 0,
+   "breite": 1360,
+   "hoehe": 396,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Dent de Crolles, Nordwestwand",
+   "wand": "e01a004",
+   "mitte": [
+    6298.8,
+    3723.5,
+    1504.7
+   ],
+   "blick_grad": 0,
+   "breite": 480,
+   "hoehe": 328,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Dent de Crolles, Westwand",
+   "wand": "e01a005",
+   "mitte": [
+    5983.2,
+    4828.0,
+    1862.2
+   ],
+   "blick_grad": 0,
+   "breite": 736,
+   "hoehe": 324,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  },
+  {
+   "name": "Dent de Crolles, Ostwand",
+   "wand": "e01a006",
+   "mitte": [
+    7096.3,
+    4408.4,
+    1809.9
+   ],
+   "blick_grad": 0,
+   "breite": 772,
+   "hoehe": 312,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 6
+  },
+  {
+   "name": "Südostwand 3",
+   "wand": "e01a007",
+   "mitte": [
+    3166.7,
+    9724.8,
+    1399.7
+   ],
+   "blick_grad": 0,
+   "breite": 1300,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 7
+  },
+  {
+   "name": "Südwand",
+   "wand": "e01a008",
+   "mitte": [
+    6342.8,
+    8142.5,
+    823.5
+   ],
+   "blick_grad": 0,
+   "breite": 756,
+   "hoehe": 224,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 8
+  },
+  {
+   "name": "Südostwand 4",
+   "wand": "e01a009",
+   "mitte": [
+    2957.0,
+    10287.6,
+    1069.2
+   ],
+   "blick_grad": 0,
+   "breite": 396,
+   "hoehe": 196,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 9
+  },
+  {
+   "name": "Dent de Crolles, Südwestwand",
+   "wand": "e01a010",
+   "mitte": [
+    6016.3,
+    6096.9,
+    1437.9
+   ],
+   "blick_grad": 0,
+   "breite": 608,
+   "hoehe": 244,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 10
+  },
+  {
+   "name": "Dent de Crolles, Westwand 2",
+   "wand": "e01a011",
+   "mitte": [
+    6046.0,
+    4232.6,
+    1648.3
+   ],
+   "blick_grad": 0,
+   "breite": 568,
+   "hoehe": 172,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 11
+  },
+  {
+   "name": "Nordostwand",
+   "wand": "e01a012",
+   "mitte": [
+    10498.0,
+    4165.5,
+    558.0
+   ],
+   "blick_grad": 0,
+   "breite": 432,
+   "hoehe": 276,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 12
+  },
+  {
+   "name": "Dent de Crolles, Südostwand 3",
+   "wand": "e01a014",
+   "mitte": [
+    4401.1,
+    6948.0,
+    1493.6
+   ],
+   "blick_grad": 0,
+   "breite": 316,
+   "hoehe": 228,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 13
+  },
+  {
+   "name": "Ostwand",
+   "wand": "e01a016",
+   "mitte": [
+    6095.3,
+    8568.1,
+    589.3
+   ],
+   "blick_grad": 0,
+   "breite": 364,
+   "hoehe": 284,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 14
+  },
+  {
+   "name": "Dent de Crolles, Ostwand 3",
+   "wand": "e01a018",
+   "mitte": [
+    7597.5,
+    7532.5,
+    587.8
+   ],
+   "blick_grad": 0,
+   "breite": 504,
+   "hoehe": 164,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 15
+  },
+  {
+   "name": "Dent de Crolles, Südwestwand 2",
+   "wand": "e01a021",
+   "mitte": [
+    7744.7,
+    7077.3,
+    831.6
+   ],
+   "blick_grad": 0,
+   "breite": 412,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 16
+  },
+  {
+   "name": "Dent de Crolles, Südostwand 6",
+   "wand": "e01a050",
+   "mitte": [
+    7422.4,
+    7381.7,
+    819.4
+   ],
+   "blick_grad": 0,
+   "breite": 772,
+   "hoehe": 188,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 17
+  },
+  {
+   "name": "Südwand 6",
+   "wand": "e01a051",
+   "mitte": [
+    9386.7,
+    5388.9,
+    833.9
+   ],
+   "blick_grad": 0,
+   "breite": 704,
+   "hoehe": 116,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 18
+  }
+ ],
+ "felder": 24042,
+ "felder_gelaende": 20866,
+ "routen": 9,
+ "bau": {
+  "sekunden": 90,
+  "speicher_mb": 684,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 20866,
+    "nf": 24042,
+    "nw": 70,
+    "sekunden": 87,
+    "speicher_mb": 684
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

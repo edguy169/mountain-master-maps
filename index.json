@@ -386,6 +386,17 @@
  },
  {
   "nr": 34,
+  "ordner": "massiv_34_vercors_und_chartreuse_dent_de_crolles",
+  "name": "Vercors und Chartreuse, Dent de Crolles",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 24042,
+  "routen": 9,
+  "mb": 7.9,
+  "version": 1
+ },
+ {
+  "nr": 34,
   "ordner": "massiv_34_vercors_und_chartreuse_grand_veymont",
   "name": "Vercors und Chartreuse, Grand Veymont",
   "art": "Massiv",
