@@ -2200,6 +2200,17 @@
   "version": 1
  },
  {
+  "nr": 228,
+  "ordner": "massiv_228_costa_rica",
+  "name": "Costa Rica",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 21915,
+  "routen": 4,
+  "mb": 6.3,
+  "version": 1
+ },
+ {
   "nr": 233,
   "ordner": "massiv_233_jayawijaya_mountains_puncak_mandala",
   "name": "Jayawijaya Mountains, Puncak Mandala",
