@@ -1,0 +1,18 @@
+Widersprüche im Massiv 112, 53768 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     10  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 17312 (x 17570, y 11035) 5153 bis 5169 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18408 (x 22010, y 11310) 4459 bis 4469 m, 37 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18997 (x 13356, y 11500) 5244 bis 5287 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 40596 (x 19385, y 7930) 5494 bis 5518 m, 52 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 44712 (x 21705, y 10180) 4499 bis 4512 m, 37 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    148  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 101 (x 6104, y 4138) 4239 bis 4252 m, 23 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 11473 (x 12914, y 9581) 6846 bis 6877 m, 31 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 16360 (x 13850, y 10848) 5264 bis 5335 m, 60 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 39030 (x 15840, y 7220) 6263 bis 6275 m, 51 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 52735 (x 18414, y 6887) 6562 bis 6606 m, 68 Grad, Eiswand, Boden Firn, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
+HINWEIS        Route Ostgrat über die White Needle geht zwischendurch 180 m bergab
+HINWEIS        Route Nordwand geht zwischendurch 379 m bergab
+HINWEIS        Route Nordostgrat geht zwischendurch 285 m bergab
+WIDERSPRUCHSFREI: ja

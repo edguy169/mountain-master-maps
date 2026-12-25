@@ -1067,6 +1067,17 @@
   "version": 1
  },
  {
+  "nr": 112,
+  "ordner": "massiv_112_kashmir_himalaya_nun",
+  "name": "Kashmir Himalaya, Nun",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 53768,
+  "routen": 15,
+  "mb": 10.1,
+  "version": 1
+ },
+ {
   "nr": 115,
   "ordner": "massiv_115_victorian_alps",
   "name": "Victorian Alps",
