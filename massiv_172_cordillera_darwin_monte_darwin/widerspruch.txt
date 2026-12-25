@@ -1,0 +1,10 @@
+Widersprüche im Massiv 172, 26026 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     72  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1081 (x 13550, y 4110) 229 bis 234 m, 45 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 7773 (x 10208, y 9385) 1077 bis 1121 m, 45 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 18907 (x 9930, y 17942) 591 bis 630 m, 45 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 23566 (x 9682, y 16513) 518 bis 550 m, 69 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 25796 (x 12570, y 3555) 294 bis 322 m, 64 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Erkundung von John Shipton 2002 über den Cuevas Gletscher geht zwischendurch 440 m bergab
+WIDERSPRUCHSFREI: ja

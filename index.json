@@ -1750,6 +1750,17 @@
  },
  {
   "nr": 172,
+  "ordner": "massiv_172_cordillera_darwin_monte_darwin",
+  "name": "Cordillera Darwin, Monte Darwin",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 26026,
+  "routen": 5,
+  "mb": 8.7,
+  "version": 1
+ },
+ {
+  "nr": 172,
   "ordner": "massiv_172_cordillera_darwin_monte_sarmiento",
   "name": "Cordillera Darwin, Monte Sarmiento",
   "art": "Massiv",
