@@ -1,15 +1,16 @@
 Widersprüche im Massiv 14, 264595 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS      4  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 140499 (x 38390, y 26280) 1878 bis 1892 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 200416 (x 56030, y 14030) 1655 bis 1664 m, 36 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 201999 (x 60591, y 16038) 1831 bis 1856 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 218821 (x 20143, y 10300) 1489 bis 1513 m, 38 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    206  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 260506 (x 8295, y 14574) 2086 bis 2126 m, 67 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS    210  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7517 (x 33135, y 8150) 2096 bis 2119 m, 46 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 74058 (x 53036, y 19065) 1761 bis 1825 m, 25 Grad, Steiles und dünnes Eis, Boden Moräne, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 1
-             Feld 151813 (x 20115, y 13580) 1714 bis 1727 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 186219 (x 8816, y 13947) 2144 bis 2213 m, 46 Grad, Felsgrat, Boden Firn, Fels 4, Eis 1, Griffe 4, Haken 0, Lager 0
+             Feld 73794 (x 54422, y 18900) 2653 bis 2663 m, 19 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 5, Eis 2, Griffe 5, Haken 0, Lager 1
+             Feld 139505 (x 43130, y 25920) 2224 bis 2236 m, 46 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 186180 (x 8853, y 13931) 2179 bis 2241 m, 46 Grad, Felsgrat, Boden Firn, Fels 4, Eis 1, Griffe 4, Haken 0, Lager 0
              Feld 261981 (x 3923, y 13400) 2306 bis 2342 m, 68 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS        Route Südpfeiler vom Susitna-Gletscher zum Südgipfel und über den Verbindungsgrat geht zwischendurch 912 m bergab
 HINWEIS        Route Thicker Than Thieves, Nordostwand zum Südpfeiler (2014) geht zwischendurch 922 m bergab
