@@ -4,17 +4,17 @@
  "name": "Orkney",
  "ordner": "massiv_133_orkney",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32630,
  "ursprung": [
-  470102.5,
-  6534997.5
+  470002.5,
+  6535097.5
  ],
  "groesse": [
-  11415.0,
-  13655.0
+  11515.0,
+  14265.0
  ],
- "zmin": -2.2387919425964355,
+ "zmin": -2.395963191986084,
  "zmax": 479.89471435546875,
  "halbkugel": "N",
  "hauptwind_grad": 229,
@@ -22,8 +22,8 @@
  "schneegrenze": 1700,
  "raster": {
   "res": 5.0,
-  "nx": 2284,
-  "ny": 2732
+  "nx": 2304,
+  "ny": 2854
  },
  "pyramide": {
   "kachel": 512,
@@ -34,20 +34,20 @@
    {
     "stufe": 0,
     "res": 20.0,
-    "nx": 571,
-    "ny": 683
+    "nx": 576,
+    "ny": 714
    },
    {
     "stufe": 1,
     "res": 10.0,
-    "nx": 1142,
-    "ny": 1366
+    "nx": 1152,
+    "ny": 1427
    },
    {
     "stufe": 2,
     "res": 5.0,
-    "nx": 2284,
-    "ny": 2732
+    "nx": 2304,
+    "ny": 2854
    }
   ],
   "vorhanden": {
@@ -224,9 +224,9 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.149,
-    "mittel": 0.12,
-    "grob": 0.731
+    "fein": 0.136,
+    "mittel": 0.108,
+    "grob": 0.756
    },
    "je_stufe": [
     {
@@ -237,12 +237,12 @@
     {
      "stufe": 1,
      "kacheln": 9,
-     "ohne_eigene_hoehe": 0.77
+     "ohne_eigene_hoehe": 0.786
     },
     {
      "stufe": 2,
      "kacheln": 28,
-     "ohne_eigene_hoehe": 0.9
+     "ohne_eigene_hoehe": 0.905
     }
    ]
   }
@@ -256,16 +256,16 @@
  "maske": "gelaende/maske.png",
  "maske_ansicht": "gelaende/maske_ansicht.png",
  "felsfarbe": [
-  0.129,
   0.128,
-  0.098
+  0.127,
+  0.097
  ],
  "stueck": {
   "nr": "167.1",
   "gebiet": "gelaende/gebiet.png",
   "rand": "rand.json",
   "rand_felder": "rand.bin",
-  "flaeche_km2": 48.3,
+  "flaeche_km2": 53.0,
   "einheiten": 1,
   "nebengipfel": 3
  },
@@ -327,462 +327,462 @@
    "kurz": "e01a000",
    "datei": 0,
    "ort": [
-    5568.8,
-    6184.5,
-    124.2
+    5668.8,
+    6283.8,
+    124.3
    ],
-   "felder_von": 3677,
-   "felder": 321
+   "felder_von": 3863,
+   "felder": 320
   },
   {
    "kurz": "e01a001",
    "datei": 0,
    "ort": [
-    6323.0,
-    4302.8,
-    138.0
+    6422.9,
+    4402.6,
+    137.8
    ],
-   "felder_von": 3998,
-   "felder": 152
+   "felder_von": 4183,
+   "felder": 156
   },
   {
    "kurz": "e01a002",
    "datei": 0,
    "ort": [
-    6903.7,
-    3767.9,
-    187.6
+    7003.2,
+    3868.0,
+    187.0
    ],
-   "felder_von": 4150,
-   "felder": 92
+   "felder_von": 4339,
+   "felder": 94
   },
   {
    "kurz": "e01a003",
    "datei": 0,
    "ort": [
-    6116.6,
-    9247.4,
+    6216.4,
+    9347.2,
     77.7
    ],
-   "felder_von": 4242,
-   "felder": 92
+   "felder_von": 4433,
+   "felder": 97
   },
   {
    "kurz": "e01a004",
    "datei": 0,
    "ort": [
-    5223.6,
-    7766.2,
-    54.1
+    5291.5,
+    7942.1,
+    52.7
    ],
-   "felder_von": 4334,
-   "felder": 33
+   "felder_von": 4530,
+   "felder": 46
   },
   {
    "kurz": "e01a005",
    "datei": 0,
    "ort": [
-    4841.0,
-    8919.5,
-    44.0
+    4976.8,
+    9181.4,
+    39.0
    ],
-   "felder_von": 4367,
-   "felder": 68
+   "felder_von": 4576,
+   "felder": 39
   },
   {
    "kurz": "e01a006",
    "datei": 0,
    "ort": [
-    4881.0,
-    8244.6,
-    47.7
+    4981.2,
+    8344.4,
+    47.5
    ],
-   "felder_von": 4435,
-   "felder": 38
+   "felder_von": 4615,
+   "felder": 35
   },
   {
    "kurz": "e01a007",
    "datei": 0,
    "ort": [
-    7776.4,
-    3500.7,
-    32.2
+    7880.2,
+    3599.5,
+    32.1
    ],
-   "felder_von": 4473,
+   "felder_von": 4650,
    "felder": 20
   },
   {
    "kurz": "e01a008",
    "datei": 0,
    "ort": [
-    5617.3,
-    9089.2,
-    40.6
+    5717.8,
+    9189.1,
+    40.8
    ],
-   "felder_von": 4493,
-   "felder": 35
+   "felder_von": 4670,
+   "felder": 37
   },
   {
    "kurz": "e01a009",
    "datei": 0,
    "ort": [
-    6606.4,
-    4023.7,
-    179.9
+    6707.5,
+    4116.3,
+    175.2
    ],
-   "felder_von": 4528,
-   "felder": 14
+   "felder_von": 4707,
+   "felder": 15
   },
   {
    "kurz": "e01a010",
    "datei": 0,
    "ort": [
-    6700.5,
-    3785.7,
+    6800.5,
+    3885.7,
     64.0
    ],
-   "felder_von": 4542,
+   "felder_von": 4722,
    "felder": 13
   },
   {
    "kurz": "e01a011",
    "datei": 0,
    "ort": [
-    6561.6,
-    9396.5,
-    54.0
+    6661.0,
+    9496.5,
+    53.9
    ],
-   "felder_von": 4555,
-   "felder": 18
+   "felder_von": 4735,
+   "felder": 17
   },
   {
    "kurz": "e01a012",
    "datei": 0,
    "ort": [
-    6934.7,
-    3654.6,
-    52.5
+    7033.9,
+    3755.1,
+    52.4
    ],
-   "felder_von": 4573,
-   "felder": 11
+   "felder_von": 4752,
+   "felder": 10
   },
   {
    "kurz": "e01a013",
    "datei": 0,
    "ort": [
-    6542.5,
-    4021.7,
-    60.6
+    6642.7,
+    4121.4,
+    60.7
    ],
-   "felder_von": 4584,
+   "felder_von": 4762,
    "felder": 12
   },
   {
    "kurz": "e01a014",
    "datei": 0,
    "ort": [
-    5052.8,
-    7499.2,
-    45.3
+    5153.2,
+    7598.8,
+    46.7
    ],
-   "felder_von": 4596,
+   "felder_von": 4774,
    "felder": 3
   },
   {
    "kurz": "e01a015",
    "datei": 0,
    "ort": [
-    4793.5,
-    8541.1,
-    51.8
+    4893.5,
+    8640.6,
+    51.5
    ],
-   "felder_von": 4599,
+   "felder_von": 4777,
    "felder": 12
   },
   {
    "kurz": "e01a016",
    "datei": 0,
    "ort": [
-    7196.3,
-    3416.9,
-    52.8
+    7296.6,
+    3517.4,
+    52.0
    ],
-   "felder_von": 4611,
-   "felder": 11
+   "felder_von": 4789,
+   "felder": 9
   },
   {
    "kurz": "e01a017",
    "datei": 0,
    "ort": [
-    4811.5,
-    8450.5,
-    60.5
+    5909.4,
+    9226.2,
+    43.0
    ],
-   "felder_von": 4622,
-   "felder": 4
+   "felder_von": 4798,
+   "felder": 3
   },
   {
    "kurz": "e01a018",
    "datei": 0,
    "ort": [
-    5815.3,
-    5484.3,
-    180.2
+    4911.6,
+    8551.0,
+    60.1
    ],
-   "felder_von": 4626,
-   "felder": 110
+   "felder_von": 4801,
+   "felder": 4
   },
   {
    "kurz": "e01a019",
    "datei": 0,
    "ort": [
-    6010.3,
-    4886.2,
-    175.9
+    5915.8,
+    5583.1,
+    180.1
    ],
-   "felder_von": 4736,
-   "felder": 80
+   "felder_von": 4805,
+   "felder": 109
   },
   {
    "kurz": "e01a020",
    "datei": 0,
    "ort": [
-    5843.8,
-    5153.9,
-    144.7
+    6110.5,
+    4985.8,
+    176.0
    ],
-   "felder_von": 4816,
-   "felder": 84
+   "felder_von": 4914,
+   "felder": 78
   },
   {
    "kurz": "e01a021",
    "datei": 0,
    "ort": [
-    5438.7,
-    7199.7,
-    46.3
+    5943.9,
+    5253.8,
+    144.7
    ],
-   "felder_von": 4900,
-   "felder": 27
+   "felder_von": 4992,
+   "felder": 85
   },
   {
    "kurz": "e01a022",
    "datei": 0,
    "ort": [
-    7325.5,
-    3492.0,
-    72.6
+    5539.1,
+    7296.7,
+    44.6
    ],
-   "felder_von": 4927,
-   "felder": 46
+   "felder_von": 5077,
+   "felder": 27
   },
   {
    "kurz": "e01a023",
    "datei": 0,
    "ort": [
-    6067.5,
-    4635.1,
-    80.7
+    7426.0,
+    3592.1,
+    72.4
    ],
-   "felder_von": 4973,
-   "felder": 36
+   "felder_von": 5104,
+   "felder": 48
   },
   {
    "kurz": "e01a024",
    "datei": 0,
    "ort": [
-    5881.5,
-    5264.9,
-    220.5
+    6167.8,
+    4736.2,
+    81.8
    ],
-   "felder_von": 5009,
-   "felder": 16
+   "felder_von": 5152,
+   "felder": 32
   },
   {
    "kurz": "e01a025",
    "datei": 0,
    "ort": [
-    5109.7,
-    8025.8,
-    49.7
+    5982.0,
+    5364.9,
+    220.5
    ],
-   "felder_von": 5025,
-   "felder": 16
+   "felder_von": 5184,
+   "felder": 13
   },
   {
    "kurz": "e01a026",
    "datei": 0,
    "ort": [
-    5948.4,
-    5065.2,
-    250.3
+    4896.4,
+    8822.8,
+    48.9
    ],
-   "felder_von": 5041,
-   "felder": 17
+   "felder_von": 5197,
+   "felder": 24
   },
   {
    "kurz": "e01a027",
    "datei": 0,
    "ort": [
-    5606.6,
-    6118.6,
-    229.4
+    6048.5,
+    5165.1,
+    249.4
    ],
-   "felder_von": 5058,
-   "felder": 11
+   "felder_von": 5221,
+   "felder": 17
   },
   {
    "kurz": "e01a028",
    "datei": 0,
    "ort": [
-    5527.0,
-    6877.9,
-    88.7
+    5706.5,
+    6218.3,
+    229.2
    ],
-   "felder_von": 5069,
-   "felder": 7
+   "felder_von": 5238,
+   "felder": 12
   },
   {
    "kurz": "e01a029",
    "datei": 0,
    "ort": [
-    5600.7,
-    7024.9,
-    121.0
+    5623.3,
+    6975.4,
+    81.8
    ],
-   "felder_von": 5076,
-   "felder": 9
+   "felder_von": 5250,
+   "felder": 10
   },
   {
    "kurz": "e01a030",
    "datei": 0,
    "ort": [
-    7611.5,
-    3593.6,
-    46.0
+    7707.1,
+    3694.8,
+    44.3
    ],
-   "felder_von": 5085,
-   "felder": 11
+   "felder_von": 5260,
+   "felder": 9
   },
   {
    "kurz": "e01a031",
    "datei": 0,
    "ort": [
-    5533.7,
-    6910.7,
-    80.9
+    5701.5,
+    7125.4,
+    121.7
    ],
-   "felder_von": 5096,
-   "felder": 6
+   "felder_von": 5269,
+   "felder": 9
   },
   {
    "kurz": "e01a032",
    "datei": 0,
    "ort": [
-    5571.1,
-    6103.2,
-    220.5
+    5633.2,
+    7010.2,
+    80.2
    ],
-   "felder_von": 5102,
-   "felder": 5
+   "felder_von": 5278,
+   "felder": 4
   },
   {
    "kurz": "e01a033",
    "datei": 0,
    "ort": [
-    5848.7,
-    5596.6,
-    246.3
+    5671.1,
+    6203.3,
+    220.2
    ],
-   "felder_von": 5107,
-   "felder": 9
+   "felder_von": 5282,
+   "felder": 5
   },
   {
    "kurz": "e01a034",
    "datei": 0,
    "ort": [
-    5077.5,
-    7516.3,
-    54.1
+    5948.8,
+    5696.6,
+    246.3
    ],
-   "felder_von": 5116,
-   "felder": 8
+   "felder_von": 5287,
+   "felder": 9
   },
   {
    "kurz": "e01a035",
    "datei": 0,
    "ort": [
-    5566.9,
-    6756.8,
-    146.4
+    5178.0,
+    7616.9,
+    55.7
    ],
-   "felder_von": 5124,
-   "felder": 8
+   "felder_von": 5296,
+   "felder": 10
   },
   {
    "kurz": "e01a036",
    "datei": 0,
    "ort": [
-    5818.4,
-    9113.0,
-    55.6
+    5665.6,
+    6857.4,
+    146.2
    ],
-   "felder_von": 5132,
-   "felder": 7
+   "felder_von": 5306,
+   "felder": 8
   },
   {
    "kurz": "e01a037",
    "datei": 0,
    "ort": [
-    6651.5,
-    4050.2,
-    202.0
+    6749.3,
+    4150.5,
+    201.1
    ],
-   "felder_von": 5139,
-   "felder": 7
+   "felder_von": 5314,
+   "felder": 5
   },
   {
    "kurz": "e01a038",
    "datei": 0,
    "ort": [
-    5867.7,
-    5616.8,
-    267.0
+    5969.6,
+    5717.1,
+    267.3
    ],
-   "felder_von": 5146,
+   "felder_von": 5319,
    "felder": 3
   },
   {
    "kurz": "e01a039",
    "datei": 0,
    "ort": [
-    5546.9,
-    6964.3,
-    88.2
+    5648.6,
+    7064.3,
+    91.8
    ],
-   "felder_von": 5149,
-   "felder": 13
+   "felder_von": 5322,
+   "felder": 11
   },
   {
    "kurz": "e01a040",
    "datei": 0,
    "ort": [
-    5739.3,
-    5512.1,
-    43.4
+    5839.7,
+    5613.3,
+    43.6
    ],
-   "felder_von": 5162,
-   "felder": 4
+   "felder_von": 5333,
+   "felder": 6
   },
   {
    "kurz": "e01a041",
    "datei": 0,
    "ort": [
-    5815.3,
-    5617.7,
-    230.0
+    5915.8,
+    5718.0,
+    232.4
    ],
-   "felder_von": 5166,
+   "felder_von": 5339,
    "felder": 8
   }
  ],
@@ -791,9 +791,9 @@
    "name": "St John's Head, Westwand",
    "wand": "e01a000",
    "mitte": [
-    5568.8,
-    6184.5,
-    124.2
+    5668.8,
+    6283.8,
+    124.3
    ],
    "blick_grad": 0,
    "breite": 1212,
@@ -808,12 +808,12 @@
    "name": "St John's Head, Nordwestwand",
    "wand": "e01a001",
    "mitte": [
-    6323.0,
-    4302.8,
-    138.0
+    6422.9,
+    4402.6,
+    137.8
    ],
    "blick_grad": 0,
-   "breite": 728,
+   "breite": 724,
    "hoehe": 260,
    "s": [
     -1000000000.0,
@@ -825,9 +825,9 @@
    "name": "St John's Head, Nordwand",
    "wand": "e01a002",
    "mitte": [
-    6903.7,
-    3767.9,
-    187.6
+    7003.2,
+    3868.0,
+    187.0
    ],
    "blick_grad": 0,
    "breite": 708,
@@ -842,8 +842,8 @@
    "name": "Old Man of Hoy, Südwand",
    "wand": "e01a003",
    "mitte": [
-    6116.6,
-    9247.4,
+    6216.4,
+    9347.2,
     77.7
    ],
    "blick_grad": 0,
@@ -856,29 +856,12 @@
    "bild": 3
   },
   {
-   "name": "Old Man of Hoy, Südwestwand",
-   "wand": "e01a005",
-   "mitte": [
-    4841.0,
-    8919.5,
-    44.0
-   ],
-   "blick_grad": 0,
-   "breite": 660,
-   "hoehe": 96,
-   "s": [
-    -1000000000.0,
-    1000000000.0
-   ],
-   "bild": 4
-  },
-  {
    "name": "St John's Head, Nordwestwand 4",
-   "wand": "e01a018",
+   "wand": "e01a019",
    "mitte": [
-    5815.3,
-    5484.3,
-    180.2
+    5915.8,
+    5583.1,
+    180.1
    ],
    "blick_grad": 0,
    "breite": 560,
@@ -887,31 +870,31 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 5
+   "bild": 4
   },
   {
    "name": "St John's Head, Nordwestwand 5",
-   "wand": "e01a019",
+   "wand": "e01a020",
    "mitte": [
-    6010.3,
-    4886.2,
-    175.9
+    6110.5,
+    4985.8,
+    176.0
    ],
    "blick_grad": 0,
-   "breite": 396,
+   "breite": 392,
    "hoehe": 324,
    "s": [
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 6
+   "bild": 5
   },
   {
    "name": "St John's Head, Westwand 4",
-   "wand": "e01a020",
+   "wand": "e01a021",
    "mitte": [
-    5843.8,
-    5153.9,
+    5943.9,
+    5253.8,
     144.7
    ],
    "blick_grad": 0,
@@ -921,23 +904,23 @@
     -1000000000.0,
     1000000000.0
    ],
-   "bild": 7
+   "bild": 6
   }
  ],
- "felder": 5174,
- "felder_gelaende": 3677,
+ "felder": 5347,
+ "felder_gelaende": 3863,
  "routen": 12,
  "bau": {
-  "sekunden": 52,
-  "speicher_mb": 604,
+  "sekunden": 61,
+  "speicher_mb": 629,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 3677,
-    "nf": 5174,
+    "n0": 3863,
+    "nf": 5347,
     "nw": 42,
-    "sekunden": 51,
-    "speicher_mb": 604
+    "sekunden": 59,
+    "speicher_mb": 629
    }
   ]
  },

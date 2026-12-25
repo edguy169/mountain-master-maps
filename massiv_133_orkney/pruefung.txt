@@ -1,16 +1,16 @@
-1. Felder 5174, Punkte im Gelände 10789929, Punkte in Wandnetzen 77439
+1. Felder 5347, Punkte im Gelände 10789929, Punkte in Wandnetzen 77356
    Stück 167.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
-2. Gipfel St John's Head           echt   346 Modell   358 
+2. Gipfel St John's Head           echt   346 Modell   364 
 2. Gipfel Old Man of Hoy           echt   137 Modell   132 
 3. Routen 9 (belegt 6, teilweise 3, geschätzt 0, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 3, davon fehlerhaft 0
 4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
 7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
-   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 6 in selbst gefundenen | Löcher: 0 und 0
-   Bilder von vorn für selbst gefundene Wände: 8, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 56 %
-8. Weitab große Felder: 200, im Mittel 43248 m² (alle anderen Felder im Gelände von oben: 3477, im Mittel 11587 m²)
-9. Rand des Stücks 167.1: Randlinie mit 202 Punkten, geschlossen ja | Randfelder 174, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 5 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 7, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 58 %
+8. Weitab große Felder: 204, im Mittel 43875 m² (alle anderen Felder im Gelände von oben: 3659, im Mittel 12201 m²)
+9. Rand des Stücks 167.1: Randlinie mit 206 Punkten, geschlossen ja | Randfelder 175, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 3 (mit Namen 3, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 2.1 MB
+6. Datenmenge 2.2 MB
 FERTIG: ja

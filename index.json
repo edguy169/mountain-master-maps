@@ -1886,10 +1886,10 @@
   "name": "Orkney",
   "art": "Massiv",
   "welle": 3,
-  "felder": 5174,
+  "felder": 5347,
   "routen": 12,
   "mb": 2.0,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 134,
