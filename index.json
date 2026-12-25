@@ -1870,6 +1870,17 @@
   "version": 1
  },
  {
+  "nr": 145,
+  "ordner": "massiv_145_calanques",
+  "name": "Calanques",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 14600,
+  "routen": 24,
+  "mb": 3.7,
+  "version": 1
+ },
+ {
   "nr": 146,
   "ordner": "massiv_146_cornwall",
   "name": "Cornwall",
