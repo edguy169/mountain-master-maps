@@ -1089,6 +1089,17 @@
   "version": 1
  },
  {
+  "nr": 109,
+  "ordner": "massiv_109_himachal_himalaya_indrasan",
+  "name": "Himachal Himalaya, Indrasan",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 37041,
+  "routen": 12,
+  "mb": 6.0,
+  "version": 1
+ },
+ {
   "nr": 111,
   "ordner": "massiv_111_oregon_cascades_mount_hood",
   "name": "Oregon Cascades, Mount Hood",
