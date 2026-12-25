@@ -2200,6 +2200,17 @@
   "version": 1
  },
  {
+  "nr": 179,
+  "ordner": "massiv_179_high_hindu_kush_baba_tangi",
+  "name": "High Hindu Kush, Baba Tangi",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 43531,
+  "routen": 4,
+  "mb": 12.0,
+  "version": 1
+ },
+ {
   "nr": 180,
   "ordner": "massiv_180_central_hindu_kush_koh_e_bandaka",
   "name": "Central Hindu Kush, Koh-e Bandaka",
