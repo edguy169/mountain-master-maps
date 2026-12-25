@@ -341,6 +341,17 @@
   "version": 1
  },
  {
+  "nr": 31,
+  "ordner": "massiv_31_urner_alpen_wendenstoecke",
+  "name": "Urner Alpen, Wendenstöcke",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 336276,
+  "routen": 68,
+  "mb": 83.6,
+  "version": 1
+ },
+ {
   "nr": 32,
   "ordner": "massiv_32_alpstein",
   "name": "Alpstein",
