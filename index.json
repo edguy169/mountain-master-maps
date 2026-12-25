@@ -1419,6 +1419,17 @@
   "version": 1
  },
  {
+  "nr": 157,
+  "ordner": "massiv_157_peak_district",
+  "name": "Peak District",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 721,
+  "routen": 36,
+  "mb": 1.6,
+  "version": 1
+ },
+ {
   "nr": 159,
   "ordner": "massiv_159_pfaelzer_felsenland",
   "name": "Pfälzer Felsenland",
