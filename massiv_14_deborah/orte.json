@@ -15,7 +15,7 @@
 },
 {
 "art": "lager",
-"name": "Basislager am Hayes-Gletscher (4.900 Fuß, Lage aus dem Gitter)",
+"name": "Basislager am Hayes-Gletscher (4.900 Fuß)",
 "x": 36897.9,
 "y": 7896.8,
 "z": 1494,
@@ -30,7 +30,7 @@
 },
 {
 "art": "lager",
-"name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)",
+"name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß)",
 "x": 40306.1,
 "y": 16293.4,
 "z": 2134,
@@ -45,7 +45,7 @@
 },
 {
 "art": "markant",
-"name": "Levi's Bump auf dem Ostgrat (9.800 Fuß, Lage aus dem Gitter)",
+"name": "Levi's Bump auf dem Ostgrat (9.800 Fuß)",
 "x": 39157.4,
 "y": 14683.6,
 "z": 2987,
@@ -60,7 +60,7 @@
 },
 {
 "art": "markant",
-"name": "Notch Camp am Einschnitt im Nordgrat (Höhe geschätzt)",
+"name": "Notch Camp am Einschnitt im Nordgrat",
 "x": 37561.8,
 "y": 12573.9,
 "z": 3050,
@@ -75,7 +75,7 @@
 },
 {
 "art": "scharte",
-"name": "Sattel zwischen Südgipfel und Hauptgipfel (Lage und Höhe aus dem Gitter)",
+"name": "Sattel zwischen Südgipfel und Hauptgipfel",
 "x": 40867.2,
 "y": 19131.7,
 "z": 2880,
@@ -104,7 +104,7 @@
 },
 {
 "art": "lager",
-"name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+"name": "Hochlager zwischen Seracs (9.700 Fuß)",
 "x": 51690.9,
 "y": 19388.0,
 "z": 2957,
@@ -119,7 +119,7 @@
 },
 {
 "art": "markant",
-"name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+"name": "Schulter auf 8.100 Fuß",
 "x": 51483.4,
 "y": 18387.0,
 "z": 2469,
@@ -134,7 +134,7 @@
 },
 {
 "art": "scharte",
-"name": "Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)",
+"name": "Sattel am Fuß des Westgrats",
 "x": 46718.8,
 "y": 25111.3,
 "z": 2792,
@@ -149,7 +149,7 @@
 },
 {
 "art": "markant",
-"name": "Südgipfel (Höhe geschätzt, Gitter 3.728 m)",
+"name": "Südgipfel",
 "x": 43170.2,
 "y": 22294.0,
 "z": 3750,
@@ -164,7 +164,7 @@
 },
 {
 "art": "lager",
-"name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+"name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß)",
 "x": 51412.7,
 "y": 15991.8,
 "z": 1453,
@@ -223,7 +223,7 @@
 },
 {
 "art": "lager",
-"name": "Lager I auf dem Westpfeiler (8.500 Fuß, Lage aus dem Gitter)",
+"name": "Lager I auf dem Westpfeiler (8.500 Fuß)",
 "x": 9220.0,
 "y": 14412.5,
 "z": 2591,
@@ -238,7 +238,7 @@
 },
 {
 "art": "lager",
-"name": "Lager II in der geschützten Mulde (10.200 Fuß, Lage aus dem Gitter)",
+"name": "Lager II in der geschützten Mulde (10.200 Fuß)",
 "x": 9961.1,
 "y": 14972.8,
 "z": 3109,
@@ -253,7 +253,7 @@
 },
 {
 "art": "lager",
-"name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß, Lage aus dem Gitter)",
+"name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß)",
 "x": 8178.4,
 "y": 14574.8,
 "z": 1951,
@@ -268,7 +268,7 @@
 },
 {
 "art": "lager",
-"name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+"name": "Lager auf 9.000 Fuß über dem Eisbruch",
 "x": 10420.0,
 "y": 12960.0,
 "z": 2743,
