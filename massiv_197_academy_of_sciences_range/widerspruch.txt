@@ -4,23 +4,23 @@ HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 115145 (x 15578, y 7246) 4950 bis 4974 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 160696 (x 19363, y 15476) 4696 bis 4752 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 174610 (x 30165, y 19421) 4545 bis 4586 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    192  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    201  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 823 (x 17180, y 15920) 4756 bis 4763 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 36201 (x 20175, y 21590) 7107 bis 7139 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
-             Feld 113561 (x 18993, y 7016) 6112 bis 6118 m, 13 Grad, Randkluft, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 135826 (x 18697, y 11172) 5310 bis 5345 m, 37 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 37881 (x 23488, y 21760) 5877 bis 5916 m, 35 Grad, Felsgrat, Boden Firn, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 117633 (x 22791, y 7637) 4778 bis 4803 m, 19 Grad, Firngrat, Boden Eis, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 137931 (x 17351, y 11579) 4458 bis 4551 m, 36 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
              Feld 236547 (x 23345, y 35941) 5402 bis 5438 m, 67 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Borodkin-Rippe über das Firnplateau (Klassiker) geht zwischendurch 379 m bergab
 HINWEIS        Route Burewestnik-Rippe vom Fortambek-Gletscher geht zwischendurch 182 m bergab
 HINWEIS        Route Ostgrat (Erstbesteigung 1933) geht zwischendurch 544 m bergab
 HINWEIS        Route Über den Pik Kuibyschew (Kusmin 1957) geht zwischendurch 376 m bergab
 HINWEIS        Route Südgrat vom Biwatschny-Gletscher (Tamm 1961) geht zwischendurch 244 m bergab
-HINWEIS        Route Nordwestrippe des Pik Russland (Belawin und Nekrassow) geht zwischendurch 852 m bergab
+HINWEIS        Route Nordwestrippe des Pik Russland (Belawin und Nekrassow) geht zwischendurch 826 m bergab
 HINWEIS        Route Südostgrat vom Biwatschny-Gletscher (Kustowski 1967) geht zwischendurch 544 m bergab
 HINWEIS        Route Östlicher Sporn (Budanow 1968) geht zwischendurch 544 m bergab
 HINWEIS        Route Nordostsporn vom Biwatschny (Woronin 1970) geht zwischendurch 544 m bergab
 HINWEIS        Route Überschreitung vom Pik Leningrad (Jefimow 1970) geht zwischendurch 921 m bergab
-HINWEIS        Route Überschreitung vom Pik Garmo (Kusmin 1969) geht zwischendurch 1118 m bergab
+HINWEIS        Route Überschreitung vom Pik Garmo (Kusmin 1969) geht zwischendurch 971 m bergab
 HINWEIS        Route Von Norden auf das Plateau, rechts des Trampolingletschers (Getman 1971) geht zwischendurch 388 m bergab
 HINWEIS        Route Nordsporn über den Pik Kirow (Kaspirowitsch 1973) geht zwischendurch 634 m bergab
 HINWEIS        Route Überschreitung vom Pik Kalinin (Boschukow 1974) geht zwischendurch 813 m bergab
@@ -31,5 +31,5 @@ HINWEIS        Route Zentraler Pfeiler der Westwand (Putinzew 1980) geht zwische
 HINWEIS        Route Mitte der Westwand (Troschtschinenko 1980) geht zwischendurch 262 m bergab
 HINWEIS        Route Dreieck der Westwand (Petrow 1988) geht zwischendurch 262 m bergab
 HINWEIS        Route Überschreitung vom Pik Tschetyrech (Budanow 1966) geht zwischendurch 571 m bergab
-HINWEIS        Route Südgrat vom RGO-Gletscher (Georgier 1957) geht zwischendurch 247 m bergab
+HINWEIS        Route Südgrat vom RGO-Gletscher (Georgier 1957) geht zwischendurch 231 m bergab
 WIDERSPRUCHSFREI: ja
