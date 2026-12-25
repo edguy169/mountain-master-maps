@@ -1,0 +1,12 @@
+Widersprüche im Massiv 203, 42562 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     87  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 48 (x 6091, y 2315) 2239 bis 2302 m, 34 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11451 (x 9980, y 7689) 3281 bis 3313 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 15814 (x 8351, y 9985) 4270 bis 4312 m, 29 Grad, Firngrat, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 25610 (x 8633, y 13821) 2751 bis 2807 m, 30 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 42236 (x 5008, y 7306) 2866 bis 2890 m, 60 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Normalweg: Delone-Pass, Berel-Sattel und Berel-Grat geht zwischendurch 304 m bergab
+HINWEIS        Route Überschreitung West- und Ostgipfel geht zwischendurch 323 m bergab
+HINWEIS        Route Nordostgrat (Abalakow 1933) geht zwischendurch 260 m bergab
+WIDERSPRUCHSFREI: ja

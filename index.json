@@ -2508,6 +2508,17 @@
   "version": 1
  },
  {
+  "nr": 203,
+  "ordner": "massiv_203_altai_belukha",
+  "name": "Altai, Belukha",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 42562,
+  "routen": 10,
+  "mb": 9.8,
+  "version": 1
+ },
+ {
   "nr": 204,
   "ordner": "massiv_204_black_canyon_of_the_gunnison",
   "name": "Black Canyon of the Gunnison",
