@@ -6,12 +6,12 @@ HINWEIS    260  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 276754 (x 4390, y 24020) 348 bis 369 m, 59 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 393019 (x 50016, y 21952) 2516 bis 2555 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 557263 (x 26024, y 18225) 2650 bis 2666 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    294  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    310  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 514 (x 40612, y 10337) 2340 bis 2380 m, 47 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 15935 (x 42172, y 16952) 3754 bis 3792 m, 34 Grad, Leichter Fels, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 15956 (x 42059, y 16949) 3661 bis 3694 m, 34 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 2, Lager 0
              Feld 189109 (x 30721, y 29335) 3400 bis 3455 m, 53 Grad, Eiswand, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
-             Feld 486419 (x 42014, y 16576) 3574 bis 3614 m, 67 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 559149 (x 40956, y 17517) 3911 bis 3929 m, 47 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 486421 (x 42037, y 16611) 3586 bis 3634 m, 77 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 559149 (x 40956, y 17517) 3911 bis 3929 m, 47 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Überschreitung Ost nach West geht zwischendurch 271 m bergab
 HINWEIS        Route Westwand des Piz Spinas (Corti) geht zwischendurch 245 m bergab
 HINWEIS        Route Ostwand (Corti und Battaglia) geht zwischendurch 179 m bergab
