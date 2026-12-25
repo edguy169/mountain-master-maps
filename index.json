@@ -1705,6 +1705,17 @@
   "version": 1
  },
  {
+  "nr": 178,
+  "ordner": "massiv_178_mackenzie_mountains",
+  "name": "Mackenzie Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 51607,
+  "routen": 6,
+  "mb": 15.2,
+  "version": 1
+ },
+ {
   "nr": 181,
   "ordner": "massiv_181_central_volcanic_zone_llullaillaco",
   "name": "Central Volcanic Zone, Llullaillaco",
