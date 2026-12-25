@@ -2794,6 +2794,17 @@
   "version": 1
  },
  {
+  "nr": 243,
+  "ordner": "massiv_243_admiralty_mountains",
+  "name": "Admiralty Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 24846,
+  "routen": 3,
+  "mb": 6.3,
+  "version": 1
+ },
+ {
   "nr": 244,
   "ordner": "massiv_244_hoggar_ahaggar",
   "name": "Hoggar / Ahaggar",
