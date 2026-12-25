@@ -704,6 +704,17 @@
   "version": 1
  },
  {
+  "nr": 85,
+  "ordner": "massiv_85_bariloche_mit_frey_tronador",
+  "name": "Bariloche mit Frey, Tronador",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 46741,
+  "routen": 10,
+  "mb": 11.4,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",

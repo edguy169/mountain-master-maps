@@ -1,0 +1,14 @@
+Widersprüche im Massiv 85, 46741 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 8470 (x 10945, y 5448) 1894 bis 1913 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     79  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 528 (x 5693, y 2646) 1629 bis 1696 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 13462 (x 8343, y 6846) 2915 bis 2965 m, 48 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 15232 (x 8262, y 7387) 3025 bis 3075 m, 44 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 18283 (x 7736, y 8512) 2888 bis 2932 m, 40 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 46145 (x 2951, y 6164) 1418 bis 1438 m, 60 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Direkter Ausstieg über das Promontorio (heutiger Normalweg zum Internacional) geht zwischendurch 157 m bergab
+HINWEIS        Route Generación Descartable (Variante an der Claussen-Seite) geht zwischendurch 190 m bergab
+HINWEIS        Route Pico Argentino, Normalweg (Ostseite) geht zwischendurch 202 m bergab
+WIDERSPRUCHSFREI: ja
