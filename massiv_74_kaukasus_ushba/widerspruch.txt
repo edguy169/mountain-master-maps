@@ -1,0 +1,30 @@
+Widersprüche im Massiv 74, 278649 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 72372 (x 62533, y 29238) 3439 bis 3464 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 143049 (x 26435, y 14593) 1794 bis 1814 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 151665 (x 43481, y 16848) 2902 bis 2953 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 168849 (x 40222, y 21013) 3112 bis 3151 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 202127 (x 4126, y 29000) 3268 bis 3313 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    337  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 12637 (x 53416, y 17129) 2778 bis 2806 m, 29 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 38926 (x 51286, y 22888) 4878 bis 4921 m, 30 Grad, Firngrat, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 104084 (x 19605, y 11342) 3257 bis 3307 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 1, Griffe 2, Haken 0, Lager 0
+             Feld 243250 (x 63286, y 18522) 4500 bis 4549 m, 51 Grad, Platte, Boden Firn, Fels 6, Eis 5, Griffe 3, Haken 3, Lager 0
+             Feld 278381 (x 62616, y 19845) 4098 bis 4134 m, 64 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 2, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Überschreitung vom Koschtan-Tau zum Dych-Tau geht zwischendurch 1060 m bergab
+HINWEIS        Route Besingi-Mauer von Ost nach West (Belezki) geht zwischendurch 304 m bergab
+HINWEIS        Route Besingi-Mauer von West nach Ost (Kusmin) geht zwischendurch 233 m bergab
+HINWEIS        Route Überschreitung von der Schchara zur Ost-Dschanga (Saratow) geht zwischendurch 411 m bergab
+HINWEIS        Route Überschreitung Dych-Tau bis Koschtan-Tau (Abalakow) geht zwischendurch 1142 m bergab
+HINWEIS        Route Überschreitung der Besengi Wand von Ost nach West geht zwischendurch 494 m bergab
+HINWEIS        Route Überschreitung der Besengi Wand von West nach Ost geht zwischendurch 365 m bergab
+HINWEIS        Route Überschreitung von der Zurungala (Japaridse) geht zwischendurch 873 m bergab
+HINWEIS        Route Überschreitung beider Gipfel 1903 (Distel, Leuchs, Pfann) geht zwischendurch 164 m bergab
+HINWEIS        Route Von Twiberi über den Tschischdi-Pass geht zwischendurch 286 m bergab
+HINWEIS        Route Südgrat und Ostgrat (Woolley) geht zwischendurch 165 m bergab
+HINWEIS        Route Ostgrat (Garf) geht zwischendurch 166 m bergab
+HINWEIS        Route Nordostwand zum Nordgrat (Owtscharow) geht zwischendurch 379 m bergab
+HINWEIS        Route Überschreitung Pik Tichonow bis Koschtan-Tau (Abalakow) geht zwischendurch 303 m bergab
+HINWEIS        Route Über die Südwand des Pik Tichonow zum Koschtan-Tau (Krainow) geht zwischendurch 815 m bergab
+WIDERSPRUCHSFREI: ja
