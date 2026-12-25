@@ -6,11 +6,11 @@ HINWEIS    109  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 32279 (x 14339, y 11271) 2972 bis 2981 m, 44 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 63700 (x 12608, y 10672) 3396 bis 3400 m, 49 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 87791 (x 13704, y 12900) 3742 bis 3782 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    129  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    148  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2400 (x 8000, y 9360) 3813 bis 3822 m, 47 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 6452 (x 10853, y 11301) 4025 bis 4075 m, 36 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 38206 (x 13166, y 13141) 3523 bis 3543 m, 37 Grad, Leichter Fels, Boden Moräne, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 81591 (x 12246, y 9612) 3498 bis 3534 m, 64 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 6506 (x 9517, y 11310) 4208 bis 4266 m, 57 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 40054 (x 14504, y 13852) 3623 bis 3667 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 81596 (x 12175, y 9668) 3530 bis 3570 m, 67 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 88726 (x 17086, y 15889) 3830 bis 3870 m, 77 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Thunderbolt–Sill Traverse geht zwischendurch 161 m bergab
 WIDERSPRUCHSFREI: ja
