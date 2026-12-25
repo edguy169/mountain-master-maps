@@ -1529,6 +1529,17 @@
   "version": 1
  },
  {
+  "nr": 141,
+  "ordner": "massiv_141_sierra_madre_oriental",
+  "name": "Sierra Madre Oriental",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 10721,
+  "routen": 19,
+  "mb": 3.0,
+  "version": 1
+ },
+ {
   "nr": 142,
   "ordner": "massiv_142_adersbach_und_teplitz",
   "name": "Adersbach und Teplitz",

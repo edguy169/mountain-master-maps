@@ -1,0 +1,382 @@
+{
+ "format": 1,
+ "nr": 141,
+ "name": "Sierra Madre Oriental",
+ "ordner": "massiv_141_sierra_madre_oriental",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32614,
+ "ursprung": [
+  394802.5,
+  2301897.5
+ ],
+ "groesse": [
+  13405.0,
+  14195.0
+ ],
+ "zmin": 1802.0814208984375,
+ "zmax": 2598.289794921875,
+ "halbkugel": "N",
+ "hauptwind_grad": 245,
+ "baumgrenze": 1700,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 5.0,
+  "nx": 2682,
+  "ny": 2840
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1760.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 671,
+    "ny": 710
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1341,
+    "ny": 1420
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 2682,
+    "ny": 2840
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.346,
+    "mittel": 0.317,
+    "grob": 0.337
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 9,
+     "ohne_eigene_hoehe": 0.713
+    },
+    {
+     "stufe": 2,
+     "kacheln": 32,
+     "ohne_eigene_hoehe": 0.826
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2020 bis 2023"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.274,
+  0.237,
+  0.193
+ ],
+ "stueck": {
+  "nr": "174.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 67.9,
+  "einheiten": 1,
+  "nebengipfel": 2
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    6658.0,
+    7091.4,
+    2329.4
+   ],
+   "felder_von": 10584,
+   "felder": 47
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    6800.3,
+    7102.3,
+    2354.4
+   ],
+   "felder_von": 10631,
+   "felder": 40
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    6761.1,
+    7216.1,
+    2383.1
+   ],
+   "felder_von": 10671,
+   "felder": 33
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    6650.3,
+    7204.8,
+    2379.4
+   ],
+   "felder_von": 10704,
+   "felder": 17
+  }
+ ],
+ "waende": [],
+ "felder": 10721,
+ "felder_gelaende": 10584,
+ "routen": 19,
+ "bau": {
+  "sekunden": 70,
+  "speicher_mb": 1701,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 10584,
+    "nf": 10721,
+    "nw": 4,
+    "sekunden": 68,
+    "speicher_mb": 1701
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
