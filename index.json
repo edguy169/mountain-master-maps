@@ -880,6 +880,17 @@
   "version": 1
  },
  {
+  "nr": 80,
+  "ordner": "massiv_80_white_mountains_und_maine_mount_washington",
+  "name": "White Mountains und Maine, Mount Washington",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 13753,
+  "routen": 18,
+  "mb": 6.1,
+  "version": 1
+ },
+ {
   "nr": 81,
   "ordner": "massiv_81_ala_archa_kyrgyz_ala_too",
   "name": "Ala Archa / Kyrgyz Ala-Too",

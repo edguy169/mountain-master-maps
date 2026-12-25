@@ -1,0 +1,16 @@
+Widersprüche im Massiv 80, 13753 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2229 (x 6300, y 4345) 1256 bis 1263 m, 48 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 4661 (x 10180, y 5880) 935 bis 943 m, 54 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 7336 (x 11180, y 7165) 801 bis 809 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 9215 (x 10211, y 8179) 668 bis 699 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 12594 (x 8945, y 10530) 1037 bis 1044 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     71  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3478 (x 11057, y 5281) 792 bis 803 m, 47 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 5829 (x 7644, y 6471) 1531 bis 1592 m, 46 Grad, Rinne, Boden Fels, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 6365 (x 7637, y 6739) 1522 bis 1576 m, 49 Grad, Kamin, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 8554 (x 6988, y 7800) 1455 bis 1519 m, 52 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 13752 (x 7694, y 6618) 1502 bis 1542 m, 75 Grad, Eiswand, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Abstieg über den Lion Head Trail geht zwischendurch 596 m bergab
+WIDERSPRUCHSFREI: ja
