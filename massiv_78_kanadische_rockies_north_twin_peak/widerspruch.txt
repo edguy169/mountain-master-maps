@@ -2,11 +2,11 @@ Widersprüche im Massiv 78, 115205 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
 HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 81101 (x 9670, y 28962) 1716 bis 1759 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    264  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    283  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 773 (x 24054, y 18180) 1973 bis 1975 m, 4 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 3
-             Feld 9528 (x 23360, y 21595) 3274 bis 3319 m, 36 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
-             Feld 40165 (x 9520, y 15414) 2884 bis 2935 m, 44 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 91695 (x 7717, y 8573) 2778 bis 2830 m, 56 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
+             Feld 9657 (x 23409, y 21625) 3282 bis 3322 m, 30 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 40382 (x 9145, y 15523) 2929 bis 2965 m, 46 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 92233 (x 7910, y 8765) 3127 bis 3176 m, 44 Grad, Felsgrat, Boden Firn, Fels 4, Eis 1, Griffe 2, Haken 0, Lager 0
              Feld 114875 (x 7717, y 8506) 2662 bis 2698 m, 66 Grad, Eiswand, Boden Eis, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Südostgrat geht zwischendurch 285 m bergab
 HINWEIS        Route Nordwand (Regular Route) geht zwischendurch 186 m bergab
