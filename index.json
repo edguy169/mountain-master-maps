@@ -462,6 +462,17 @@
   "version": 1
  },
  {
+  "nr": 51,
+  "ordner": "massiv_51_tanigawa_gebirge",
+  "name": "Tanigawa-Gebirge",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 61694,
+  "routen": 22,
+  "mb": 15.2,
+  "version": 1
+ },
+ {
   "nr": 54,
   "ordner": "massiv_54_fuji",
   "name": "Fuji",
