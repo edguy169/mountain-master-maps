@@ -1743,10 +1743,10 @@
   "name": "Kebnekaise Massif",
   "art": "Massiv",
   "welle": 3,
-  "felder": 26924,
+  "felder": 26766,
   "routen": 7,
-  "mb": 8.8,
-  "version": 1
+  "mb": 8.7,
+  "version": 2
  },
  {
   "nr": 118,
