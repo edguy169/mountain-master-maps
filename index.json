@@ -2189,6 +2189,17 @@
   "version": 1
  },
  {
+  "nr": 247,
+  "ordner": "massiv_247_schweizerland",
+  "name": "Schweizerland",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 22912,
+  "routen": 9,
+  "mb": 4.9,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
