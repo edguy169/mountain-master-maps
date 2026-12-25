@@ -1375,6 +1375,17 @@
   "version": 1
  },
  {
+  "nr": 113,
+  "ordner": "massiv_113_southern_carpathians_moldoveanu",
+  "name": "Southern Carpathians, Moldoveanu",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 30224,
+  "routen": 5,
+  "mb": 7.5,
+  "version": 1
+ },
+ {
   "nr": 115,
   "ordner": "massiv_115_victorian_alps",
   "name": "Victorian Alps",
