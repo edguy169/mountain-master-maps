@@ -1,0 +1,16 @@
+[
+{
+"art": "gipfel",
+"name": "Mount Terror",
+"x": 15310.0,
+"y": 5055.0,
+"z": 3262,
+"feld": 1687,
+"hoehe_echt": 3262,
+"hoehe_modell": 3262,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+}
+]

@@ -2860,6 +2860,17 @@
   "version": 1
  },
  {
+  "nr": 223,
+  "ordner": "massiv_223_ross_island_mount_terror",
+  "name": "Ross Island, Mount Terror",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 8510,
+  "routen": 4,
+  "mb": 4.6,
+  "version": 1
+ },
+ {
   "nr": 225,
   "ordner": "massiv_225_vatnajoekull_oerfi",
   "name": "Vatnajökull / Öræfi",
