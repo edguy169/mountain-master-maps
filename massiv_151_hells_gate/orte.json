@@ -1,0 +1,30 @@
+[
+{
+"art": "gipfel",
+"name": "Fischer’s Tower",
+"x": 341.0,
+"y": 306.0,
+"z": 1978,
+"feld": 65,
+"hoehe_echt": 1978,
+"hoehe_modell": 1978,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Fischer's Cliff, großer Pfeiler westlich",
+"x": 296.6,
+"y": 296.1,
+"z": 1958,
+"feld": 16,
+"hoehe_echt": 1958,
+"hoehe_modell": 1936,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280",
+"herkunft": "geschätzt"
+}
+]

@@ -1584,6 +1584,17 @@
   "version": 1
  },
  {
+  "nr": 151,
+  "ordner": "massiv_151_hells_gate",
+  "name": "Hell’s Gate",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 72,
+  "routen": 12,
+  "mb": 0.1,
+  "version": 1
+ },
+ {
   "nr": 152,
   "ordner": "massiv_152_joshua_tree",
   "name": "Joshua Tree",
