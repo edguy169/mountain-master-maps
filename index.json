@@ -385,6 +385,17 @@
   "version": 1
  },
  {
+  "nr": 34,
+  "ordner": "massiv_34_vercors_und_chartreuse_grand_veymont",
+  "name": "Vercors und Chartreuse, Grand Veymont",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 28806,
+  "routen": 17,
+  "mb": 9.3,
+  "version": 1
+ },
+ {
   "nr": 35,
   "ordner": "massiv_35_gran_paradiso",
   "name": "Gran Paradiso",
