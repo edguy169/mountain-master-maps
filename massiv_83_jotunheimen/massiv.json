@@ -4,7 +4,7 @@
  "name": "Jotunheimen",
  "ordner": "massiv_83_jotunheimen",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32632,
  "ursprung": [
   429902.5,
@@ -9114,16 +9114,16 @@
  "felder_gelaende": 118032,
  "routen": 15,
  "bau": {
-  "sekunden": 1001,
-  "speicher_mb": 3476,
+  "sekunden": 983,
+  "speicher_mb": 1530,
   "einheiten": [
    {
     "nr": 1,
     "n0": 27063,
     "nf": 30036,
     "nw": 102,
-    "sekunden": 230,
-    "speicher_mb": 3476
+    "sekunden": 242,
+    "speicher_mb": 1530
    },
    {
     "nr": 2,
@@ -9131,47 +9131,47 @@
     "nf": 16944,
     "nw": 38,
     "sekunden": 168,
-    "speicher_mb": 3176
+    "speicher_mb": 1358
    },
    {
     "nr": 3,
     "n0": 14107,
     "nf": 15433,
     "nw": 52,
-    "sekunden": 90,
-    "speicher_mb": 1985
+    "sekunden": 92,
+    "speicher_mb": 883
    },
    {
     "nr": 4,
     "n0": 16922,
     "nf": 21393,
     "nw": 124,
-    "sekunden": 130,
-    "speicher_mb": 2488
+    "sekunden": 127,
+    "speicher_mb": 1016
    },
    {
     "nr": 5,
     "n0": 10925,
     "nf": 11341,
     "nw": 16,
-    "sekunden": 117,
-    "speicher_mb": 1952
+    "sekunden": 105,
+    "speicher_mb": 861
    },
    {
     "nr": 6,
     "n0": 12587,
     "nf": 13269,
     "nw": 30,
-    "sekunden": 78,
-    "speicher_mb": 1710
+    "sekunden": 73,
+    "speicher_mb": 720
    },
    {
     "nr": 7,
     "n0": 14161,
     "nf": 17753,
     "nw": 118,
-    "sekunden": 110,
-    "speicher_mb": 1958
+    "sekunden": 101,
+    "speicher_mb": 874
    },
    {
     "nr": 8,
@@ -9179,7 +9179,7 @@
     "nf": 8206,
     "nw": 64,
     "sekunden": 48,
-    "speicher_mb": 1296
+    "speicher_mb": 592
    }
   ]
  },

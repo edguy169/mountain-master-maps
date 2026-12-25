@@ -36,3 +36,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Spiterstulen liegt knapp am Ostrand der Karte.
 - Alle Linien am Store Skagastølstind hat das Programm selbst gelegt, sie sind geschätzt.
 - Gestein überall Gabbro mit Festigkeit 1. Die Recherche nennt den Store Skagastølstind fest und den Galdhøpiggen normal. Baumgrenze 1000 m und Schneegrenze 1900 m sind geschätzt.
+- Version 2. Die Route Juvasshytta und Styggebreen geht am Ufer des Juvvatnet entlang. Geschätzt.
