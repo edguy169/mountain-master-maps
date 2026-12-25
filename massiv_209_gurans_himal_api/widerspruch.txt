@@ -1,0 +1,19 @@
+Widersprüche im Massiv 209, 137676 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     34  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 249 (x 8926, y 2516) 3527 bis 3554 m, 47 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 24629 (x 8272, y 10438) 4443 bis 4463 m, 45 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 30118 (x 9300, y 11860) 4517 bis 4537 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 61554 (x 3676, y 16965) 3609 bis 3671 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 137279 (x 21684, y 19765) 5942 bis 5986 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    150  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 45 (x 9078, y 2232) 3312 bis 3360 m, 37 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 37146 (x 18235, y 13495) 5099 bis 5106 m, 11 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
+             Feld 54362 (x 14417, y 16041) 5020 bis 5077 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 73441 (x 16866, y 18348) 4656 bis 4707 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 137227 (x 20439, y 22220) 5298 bis 5358 m, 68 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Nordwestflanke und Nordwestgrat (Japaner 1960) geht zwischendurch 372 m bergab
+HINWEIS        Route Südwand und Ostgrat (Italiener 1978) geht zwischendurch 257 m bergab
+HINWEIS        Route Gletscher westlich des Nordgrats (Japaner 2001) geht zwischendurch 184 m bergab
+HINWEIS        Route Westgrat (Japaner 1973, Versuch) geht zwischendurch 629 m bergab
+WIDERSPRUCHSFREI: ja

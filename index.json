@@ -2915,6 +2915,17 @@
   "version": 1
  },
  {
+  "nr": 209,
+  "ordner": "massiv_209_gurans_himal_api",
+  "name": "Gurans Himal, Api",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 137676,
+  "routen": 10,
+  "mb": 21.8,
+  "version": 1
+ },
+ {
   "nr": 211,
   "ordner": "massiv_211_meili_snow_mountains",
   "name": "Meili Snow Mountains",
