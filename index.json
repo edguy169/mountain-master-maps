@@ -749,6 +749,17 @@
  },
  {
   "nr": 85,
+  "ordner": "massiv_85_bariloche_mit_frey_cerro_catedral",
+  "name": "Bariloche mit Frey, Cerro Catedral",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 20413,
+  "routen": 29,
+  "mb": 5.6,
+  "version": 1
+ },
+ {
+  "nr": 85,
   "ordner": "massiv_85_bariloche_mit_frey_tronador",
   "name": "Bariloche mit Frey, Tronador",
   "art": "Massiv",
