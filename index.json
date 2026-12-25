@@ -2398,6 +2398,17 @@
   "version": 1
  },
  {
+  "nr": 230,
+  "ordner": "massiv_230_guatemalan_highlands",
+  "name": "Guatemalan Highlands",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 33912,
+  "routen": 5,
+  "mb": 8.6,
+  "version": 1
+ },
+ {
   "nr": 233,
   "ordner": "massiv_233_jayawijaya_mountains_puncak_mandala",
   "name": "Jayawijaya Mountains, Puncak Mandala",

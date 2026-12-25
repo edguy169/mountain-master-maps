@@ -1,0 +1,63 @@
+[
+{
+"art": "gipfel",
+"name": "Volcán Tajumulco",
+"x": 6970.0,
+"y": 8495.0,
+"z": 4203,
+"feld": 19394,
+"hoehe_echt": 4203,
+"hoehe_modell": 4208,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "ort",
+"name": "Tuichán / Llano de la Guardia",
+"x": 10533.1,
+"y": 5086.4,
+"z": 3030,
+"feld": 7855,
+"hoehe_echt": 3030,
+"hoehe_modell": 3034,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://summitpost.org/llano-de-la-guardia/162656",
+"herkunft": "geschätzt"
+},
+{
+"art": "lager",
+"name": "Lagerplätze am Sattel",
+"x": 7247.6,
+"y": 8208.3,
+"z": 3970,
+"feld": 18223,
+"hoehe_echt": 3970,
+"hoehe_modell": 3957,
+"baujahr": null,
+"lager": 2,
+"unterkunft": null,
+"quelle": "https://www.summitpost.org/tajumulco/150286",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 3.499",
+"x": 10820.0,
+"y": 8515.0,
+"z": 3499,
+"feld": 19513,
+"hoehe_echt": 3499,
+"hoehe_modell": 3499,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_MEXICO_CENTRAL_AMERICA_GUATEMALAN_HIGHLANDS_VOLCAN_TAJUMULCO",
+"schartenhoehe": 106,
+"hoehe_karte": null
+}
+]

@@ -1,0 +1,10 @@
+Widersprüche im Massiv 230, 33912 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     35  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6394 (x 6704, y 4743) 2444 bis 2462 m, 45 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 20398 (x 6703, y 8695) 4060 bis 4109 m, 39 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 22538 (x 7830, y 9336) 3702 bis 3762 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 25031 (x 9414, y 10265) 3028 bis 3053 m, 45 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 33853 (x 12366, y 9005) 3166 bis 3210 m, 66 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Normalweg von Tuichán (Llano de la Guardia) geht zwischendurch 162 m bergab
+WIDERSPRUCHSFREI: ja
