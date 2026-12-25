@@ -473,6 +473,17 @@
   "version": 1
  },
  {
+  "nr": 58,
+  "ordner": "massiv_58_vulkane_der_nordinsel_ruapehu",
+  "name": "Vulkane der Nordinsel, Ruapehu",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 34454,
+  "routen": 21,
+  "mb": 9.8,
+  "version": 1
+ },
+ {
   "nr": 60,
   "ordner": "massiv_60_ben_nevis_und_glencoe",
   "name": "Ben Nevis und Glencoe",
