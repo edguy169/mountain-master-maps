@@ -1243,6 +1243,17 @@
   "version": 1
  },
  {
+  "nr": 110,
+  "ordner": "massiv_110_lofoten",
+  "name": "Lofoten",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 43960,
+  "routen": 15,
+  "mb": 11.7,
+  "version": 1
+ },
+ {
   "nr": 111,
   "ordner": "massiv_111_oregon_cascades_mount_hood",
   "name": "Oregon Cascades, Mount Hood",
