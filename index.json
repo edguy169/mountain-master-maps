@@ -2398,6 +2398,17 @@
   "version": 1
  },
  {
+  "nr": 244,
+  "ordner": "massiv_244_hoggar_ahaggar",
+  "name": "Hoggar / Ahaggar",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 3766,
+  "routen": 4,
+  "mb": 2.9,
+  "version": 1
+ },
+ {
   "nr": 247,
   "ordner": "massiv_247_schweizerland",
   "name": "Schweizerland",
