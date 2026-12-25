@@ -148,17 +148,17 @@
 {
 "art": "scharte",
 "name": "Winchell Col",
-"x": 9418.7,
-"y": 10967.5,
-"z": 4013,
-"feld": 82194,
-"hoehe_echt": 4013,
-"hoehe_modell": 4018,
+"x": 8947.0,
+"y": 10901.0,
+"z": 3950,
+"feld": 5559,
+"hoehe_echt": 3950,
+"hoehe_modell": 3977,
 "baujahr": null,
 "lager": null,
 "unterkunft": null,
-"quelle": "https://www.summitpost.org/route/161858/northwest-ridge.html",
-"herkunft": "geschätzt"
+"quelle": "OpenStreetMap",
+"herkunft": "belegt"
 },
 {
 "art": "scharte",

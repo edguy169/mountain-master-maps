@@ -1,4 +1,4 @@
-Widersprüche im Massiv 38_mount_whitney, 149604 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 38, 149604 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
 HINWEIS    101  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 1394 (x 17922, y 12429) 2240 bis 2293 m, 44 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0

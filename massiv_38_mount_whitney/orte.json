@@ -45,17 +45,17 @@
 {
 "art": "scharte",
 "name": "Whitney Russell Col",
-"x": 13282.4,
-"y": 18360.5,
-"z": 3911,
-"feld": 29457,
-"hoehe_echt": 3911,
-"hoehe_modell": 3911,
+"x": 13648.0,
+"y": 18585.0,
+"z": 4000,
+"feld": 29934,
+"hoehe_echt": 4000,
+"hoehe_modell": 4013,
 "baujahr": null,
 "lager": null,
 "unterkunft": null,
-"quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-"herkunft": "geschätzt"
+"quelle": "OpenStreetMap",
+"herkunft": "belegt"
 },
 {
 "art": "scharte",
