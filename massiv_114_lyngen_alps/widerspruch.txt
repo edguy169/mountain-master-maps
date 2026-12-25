@@ -1,0 +1,19 @@
+Widersprüche im Massiv 114, 53753 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 371 (x 4480, y 7322) 58 bis 94 m, 66 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 13098 (x 14528, y 12421) 527 bis 562 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 20771 (x 8355, y 14185) 1397 bis 1404 m, 52 Grad, Randkluft, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 45363 (x 9885, y 14770) 1034 bis 1058 m, 59 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 1
+             Feld 52083 (x 9547, y 6050) 1150 bis 1162 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    112  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 408 (x 4820, y 7503) 57 bis 105 m, 15 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 1
+             Feld 10708 (x 9434, y 11947) 730 bis 789 m, 36 Grad, Gletscherbruch, Boden Eis, Fels 1, Eis 1, Griffe 2, Haken 0, Lager 0
+             Feld 18204 (x 11706, y 13718) 801 bis 857 m, 33 Grad, Flacher Gletscher, Boden Eis, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 40249 (x 10312, y 8210) 1076 bis 1086 m, 31 Grad, Firnhang, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 53624 (x 8975, y 6222) 1442 bis 1482 m, 75 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Von Westen über den Holmbukttinden (Normalweg) geht zwischendurch 215 m bergab
+HINWEIS        Route Direkt über den Blåisen geht zwischendurch 733 m bergab
+HINWEIS        Route Über den Fugledalsbreen und die Kveita geht zwischendurch 340 m bergab
+HINWEIS        Route Von Norden über den Fornesbreen geht zwischendurch 356 m bergab
+WIDERSPRUCHSFREI: ja

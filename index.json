@@ -1540,6 +1540,17 @@
   "version": 1
  },
  {
+  "nr": 114,
+  "ordner": "massiv_114_lyngen_alps",
+  "name": "Lyngen Alps",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 53753,
+  "routen": 8,
+  "mb": 17.7,
+  "version": 1
+ },
+ {
   "nr": 115,
   "ordner": "massiv_115_victorian_alps",
   "name": "Victorian Alps",
