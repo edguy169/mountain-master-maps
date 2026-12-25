@@ -231,6 +231,17 @@
   "version": 1
  },
  {
+  "nr": 19,
+  "ordner": "massiv_19_berchtesgadener_alpen",
+  "name": "Berchtesgadener Alpen",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 318923,
+  "routen": 34,
+  "mb": 84.9,
+  "version": 1
+ },
+ {
   "nr": 20,
   "ordner": "massiv_20_allgaeuer_und_lechtaler_alpen",
   "name": "Allgäuer und Lechtaler Alpen",
