@@ -341,6 +341,17 @@
   "version": 1
  },
  {
+  "nr": 32,
+  "ordner": "massiv_32_alpstein",
+  "name": "Alpstein",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 98306,
+  "routen": 37,
+  "mb": 26.2,
+  "version": 1
+ },
+ {
   "nr": 33,
   "ordner": "massiv_33_ecrins",
   "name": "Écrins",
