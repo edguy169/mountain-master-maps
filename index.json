@@ -309,6 +309,17 @@
  },
  {
   "nr": 26,
+  "ordner": "massiv_26_gesaeuse_und_hochschwab_planspitze",
+  "name": "Gesäuse und Hochschwab, Planspitze",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 64390,
+  "routen": 18,
+  "mb": 18.9,
+  "version": 1
+ },
+ {
+  "nr": 26,
   "ordner": "massiv_26_hochschwab",
   "name": "Hochschwab",
   "art": "Massiv",

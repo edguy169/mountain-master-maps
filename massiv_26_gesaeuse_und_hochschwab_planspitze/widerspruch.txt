@@ -1,0 +1,16 @@
+Widersprüche im Massiv 26, 64390 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     34  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 30 (x 10476, y 3957) 541 bis 555 m, 46 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 15453 (x 7610, y 7050) 1609 bis 1617 m, 51 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 31734 (x 7377, y 10375) 1287 bis 1295 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 48419 (x 14846, y 9172) 989 bis 1002 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 63080 (x 13154, y 7147) 1410 bis 1446 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS     78  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3412 (x 6413, y 4994) 903 bis 928 m, 45 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 13840 (x 11039, y 6741) 1216 bis 1237 m, 62 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 43321 (x 16264, y 7173) 1170 bis 1177 m, 21 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 51796 (x 6577, y 5975) 1922 bis 1942 m, 69 Grad, Quergang, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 60429 (x 7304, y 4597) 810 bis 858 m, 66 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Schneelochweg von Johnsbach geht zwischendurch 209 m bergab
+WIDERSPRUCHSFREI: ja
