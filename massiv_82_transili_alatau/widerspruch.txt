@@ -1,0 +1,16 @@
+Widersprüche im Massiv 82, 99635 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     56  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 523 (x 20688, y 2816) 2650 bis 2685 m, 59 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 31847 (x 3485, y 6745) 2414 bis 2433 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 35893 (x 7905, y 8585) 2775 bis 2781 m, 42 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 65312 (x 10230, y 4612) 2588 bis 2599 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 98019 (x 14483, y 9717) 3890 bis 3902 m, 36 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS     94  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 532 (x 22390, y 2810) 3331 bis 3337 m, 45 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 15105 (x 27442, y 7693) 3871 bis 3936 m, 37 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 37530 (x 8990, y 9010) 2619 bis 2624 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 61717 (x 10153, y 3508) 2369 bis 2392 m, 46 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 99283 (x 19266, y 4102) 3410 bis 3438 m, 64 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Nordostgrat über die Nordspitze geht zwischendurch 152 m bergab
+WIDERSPRUCHSFREI: ja

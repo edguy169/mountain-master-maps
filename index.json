@@ -617,17 +617,6 @@
  },
  {
   "nr": 75,
-  "ordner": "massiv_75_north_cascades_mount_baker",
-  "name": "North Cascades, Mount Baker",
-  "art": "Massiv",
-  "welle": 3,
-  "felder": 286874,
-  "routen": 28,
-  "mb": 72.2,
-  "version": 1
- },
- {
-  "nr": 75,
   "ordner": "massiv_75_north_cascades_early_winters_spires",
   "name": "North Cascades, Early Winters Spires",
   "art": "Massiv",
@@ -635,6 +624,17 @@
   "felder": 114425,
   "routen": 37,
   "mb": 37.1,
+  "version": 1
+ },
+ {
+  "nr": 75,
+  "ordner": "massiv_75_north_cascades_mount_baker",
+  "name": "North Cascades, Mount Baker",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 286874,
+  "routen": 28,
+  "mb": 72.2,
   "version": 1
  },
  {
@@ -723,6 +723,17 @@
   "felder": 53009,
   "routen": 53,
   "mb": 16.7,
+  "version": 1
+ },
+ {
+  "nr": 82,
+  "ordner": "massiv_82_transili_alatau",
+  "name": "Transili-Alatau",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 99635,
+  "routen": 8,
+  "mb": 31.4,
   "version": 1
  },
  {
