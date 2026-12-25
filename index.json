@@ -715,6 +715,17 @@
   "version": 1
  },
  {
+  "nr": 86,
+  "ordner": "massiv_86_cordon_del_plata",
+  "name": "Cordón del Plata",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 37619,
+  "routen": 17,
+  "mb": 8.8,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",
