@@ -16,7 +16,7 @@ HINWEIS        Route Cassin Ridge (Erstbegehung 1961) geht zwischendurch 152 m b
 HINWEIS        Route South Buttress (Erstbegehung 1954, Thayer-Route) geht zwischendurch 528 m bergab
 HINWEIS        Route Denali Diamond (Erstbegehung 1983) geht zwischendurch 152 m bergab
 HINWEIS        Route Ridge of No Return (Erstbegehung 1984, Solo) geht zwischendurch 586 m bergab
-HINWEIS        Route Nordgrat vom Brooks-Gletscher über den Silverthrone Col geht zwischendurch 322 m bergab
+HINWEIS        Route Nordgrat vom Brooks-Gletscher über den Silverthrone Col geht zwischendurch 307 m bergab
 HINWEIS        Route Westgrat vom Foraker-Gletscher (Parks und Hancock 1997, im Abstieg) geht zwischendurch 166 m bergab
 HINWEIS        Route Sultana Ridge (Nordostgrat über den Mount Crosson, 1979) geht zwischendurch 496 m bergab
 HINWEIS        Route West Ridge (Erstbesteigung 1934) geht zwischendurch 516 m bergab
