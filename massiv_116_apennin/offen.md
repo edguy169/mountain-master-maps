@@ -4,11 +4,11 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Was | Wert |
 |---|---|
-| Fläche | 68,6 km² |
-| Felder | 20.226, davon 18.712 im Gelände |
+| Fläche | 77,6 km² |
+| Felder | 22.640, davon 21.120 im Gelände |
 | Routen | 6 mit eigener Linie, dazu 2 Verweise |
-| Nebengipfel | 6 |
-| Datenmenge | 7,1 MB |
+| Nebengipfel | 7 |
+| Datenmenge | 7,4 MB |
 
 ## Routen je Berg
 
@@ -20,10 +20,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 84,0 % / 12,3 % / 2,9 % / 0,8 % |
-| Steinschlag | 74,8 % / 12,9 % / 7,8 % / 4,5 % |
+| Lawinen | 85,6 % / 11,1 % / 2,5 % / 0,8 % |
+| Steinschlag | 98,1 % / 1,5 % / 0,4 % / 0,1 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
-| Spalten auf Gletscher | 74,1 % / 0,0 % / 25,9 % / 0,0 % |
+| Spalten auf Gletscher | 81,0 % / 0,0 % / 19,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
 
@@ -34,3 +34,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 139 m verschoben), die Lagen bleiben geschätzt. Der Gipfel ist 15 m auf die höchste Stelle gerückt.
 - Annahme. Das Rifugio Franchetti liegt 203 m neben der Landkarte, das bleibt so (kein Fehler laut Prüfung).
 - Annahme. Gestein Dolomit, brüchig (Stufe 2) nach der Recherche. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt.
+- Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2).

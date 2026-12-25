@@ -1677,10 +1677,10 @@
   "name": "Apennin",
   "art": "Massiv",
   "welle": 3,
-  "felder": 20226,
+  "felder": 22640,
   "routen": 8,
-  "mb": 6.9,
-  "version": 1
+  "mb": 7.3,
+  "version": 2
  },
  {
   "nr": 117,

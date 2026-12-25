@@ -4,17 +4,17 @@
  "name": "Apennin",
  "ordner": "massiv_116_apennin",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32633,
  "ursprung": [
   376802.5,
-  4712797.5
+  4712897.5
  ],
  "groesse": [
-  12325.0,
-  19425.0
+  12445.0,
+  19525.0
  ],
- "zmin": 390.3599853515625,
+ "zmin": 390.35992431640625,
  "zmax": 2906.09814453125,
  "halbkugel": "N",
  "hauptwind_grad": 279,
@@ -22,32 +22,32 @@
  "schneegrenze": 3400,
  "raster": {
   "res": 5.0,
-  "nx": 2466,
-  "ny": 3886
+  "nx": 2490,
+  "ny": 3906
  },
  "pyramide": {
   "kachel": 512,
   "format": "MMK2",
-  "z0": 360.0,
+  "z0": 350.0,
   "zschritt": 0.1,
   "stufen": [
    {
     "stufe": 0,
     "res": 20.0,
-    "nx": 617,
-    "ny": 972
+    "nx": 623,
+    "ny": 977
    },
    {
     "stufe": 1,
     "res": 10.0,
-    "nx": 1233,
-    "ny": 1943
+    "nx": 1245,
+    "ny": 1953
    },
    {
     "stufe": 2,
     "res": 5.0,
-    "nx": 2466,
-    "ny": 3886
+    "nx": 2490,
+    "ny": 3906
    }
   ],
   "vorhanden": {
@@ -130,6 +130,10 @@
     ],
     [
      2,
+     0
+    ],
+    [
+     3,
      0
     ],
     [
@@ -272,9 +276,9 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.694,
-    "mittel": 0.25,
-    "grob": 0.056
+    "fein": 0.702,
+    "mittel": 0.247,
+    "grob": 0.052
    },
    "je_stufe": [
     {
@@ -285,11 +289,11 @@
     {
      "stufe": 1,
      "kacheln": 12,
-     "ohne_eigene_hoehe": 0.348
+     "ohne_eigene_hoehe": 0.352
     },
     {
      "stufe": 2,
-     "kacheln": 37,
+     "kacheln": 38,
      "ohne_eigene_hoehe": 0.519
     }
    ]
@@ -304,7 +308,7 @@
  "maske": "gelaende/maske.png",
  "maske_ansicht": "gelaende/maske_ansicht.png",
  "felsfarbe": [
-  0.443,
+  0.442,
   0.403,
   0.355
  ],
@@ -313,9 +317,9 @@
   "gebiet": "gelaende/gebiet.png",
   "rand": "rand.json",
   "rand_felder": "rand.bin",
-  "flaeche_km2": 68.6,
+  "flaeche_km2": 77.6,
   "einheiten": 1,
-  "nebengipfel": 6
+  "nebengipfel": 7
  },
  "wandnetze": [
   "e01a000",
@@ -357,8 +361,7 @@
   "e01a036",
   "e01a037",
   "e01a038",
-  "e01a039",
-  "e01a040"
+  "e01a039"
  ],
  "wandnetze_dateien": [
   "waende/netze_01.mmw"
@@ -375,76 +378,76 @@
    "datei": 0,
    "ort": [
     6361.6,
-    9359.7,
-    1769.3
+    9459.9,
+    1769.5
    ],
-   "felder_von": 18712,
-   "felder": 329
+   "felder_von": 21120,
+   "felder": 325
   },
   {
    "kurz": "e01a001",
    "datei": 0,
    "ort": [
     6188.3,
-    9870.9,
+    9970.9,
     2310.6
    ],
-   "felder_von": 19041,
+   "felder_von": 21445,
    "felder": 180
   },
   {
    "kurz": "e01a002",
    "datei": 0,
    "ort": [
-    6639.2,
-    10370.0,
-    1700.0
+    6638.9,
+    10470.7,
+    1700.1
    ],
-   "felder_von": 19221,
-   "felder": 146
+   "felder_von": 21625,
+   "felder": 144
   },
   {
    "kurz": "e01a003",
    "datei": 0,
    "ort": [
-    5850.7,
-    9212.2,
-    2419.1
+    5850.6,
+    9311.7,
+    2418.5
    ],
-   "felder_von": 19367,
-   "felder": 136
+   "felder_von": 21769,
+   "felder": 132
   },
   {
    "kurz": "e01a004",
    "datei": 0,
    "ort": [
-    5933.4,
-    9567.8,
-    2580.1
+    5932.7,
+    9666.9,
+    2580.4
    ],
-   "felder_von": 19503,
-   "felder": 64
+   "felder_von": 21901,
+   "felder": 65
   },
   {
    "kurz": "e01a005",
    "datei": 0,
    "ort": [
     4952.1,
-    8812.8,
+    8912.8,
     2490.2
    ],
-   "felder_von": 19567,
+   "felder_von": 21966,
    "felder": 72
   },
   {
    "kurz": "e01a006",
    "datei": 0,
    "ort": [
-    6018.3,
-    10043.8,
-    2474.3
+    6018.4,
+    10144.1,
+    2474.2
    ],
-   "felder_von": 19639,
+   "felder_von": 22038,
    "felder": 43
   },
   {
@@ -452,374 +455,363 @@
    "datei": 0,
    "ort": [
     3813.5,
-    8505.8,
-    1806.5
+    8605.6,
+    1806.4
    ],
-   "felder_von": 19682,
-   "felder": 40
+   "felder_von": 22081,
+   "felder": 39
   },
   {
    "kurz": "e01a008",
    "datei": 0,
    "ort": [
-    6235.8,
-    10485.0,
-    1992.3
+    6235.7,
+    10585.4,
+    1991.8
    ],
-   "felder_von": 19722,
-   "felder": 39
+   "felder_von": 22120,
+   "felder": 37
   },
   {
    "kurz": "e01a009",
    "datei": 0,
    "ort": [
-    4068.5,
-    8433.7,
+    4068.9,
+    8533.3,
     2018.6
    ],
-   "felder_von": 19761,
-   "felder": 37
+   "felder_von": 22157,
+   "felder": 36
   },
   {
    "kurz": "e01a010",
    "datei": 0,
    "ort": [
-    6711.6,
-    10608.5,
+    6711.5,
+    10708.5,
     1591.9
    ],
-   "felder_von": 19798,
+   "felder_von": 22193,
    "felder": 36
   },
   {
    "kurz": "e01a011",
    "datei": 0,
    "ort": [
-    5919.6,
-    10125.9,
-    2492.8
+    5919.7,
+    10225.9,
+    2492.7
    ],
-   "felder_von": 19834,
-   "felder": 24
+   "felder_von": 22229,
+   "felder": 25
   },
   {
    "kurz": "e01a012",
    "datei": 0,
    "ort": [
-    7130.3,
-    10720.3,
-    1548.8
+    7130.8,
+    10820.4,
+    1548.9
    ],
-   "felder_von": 19858,
+   "felder_von": 22254,
    "felder": 27
   },
   {
    "kurz": "e01a013",
    "datei": 0,
    "ort": [
-    4317.6,
-    9610.8,
-    2273.0
+    4318.5,
+    9710.7,
+    2273.4
    ],
-   "felder_von": 19885,
-   "felder": 28
+   "felder_von": 22281,
+   "felder": 26
   },
   {
    "kurz": "e01a014",
    "datei": 0,
    "ort": [
-    5471.8,
-    9911.1,
-    2795.1
+    8201.9,
+    5373.6,
+    1246.3
    ],
-   "felder_von": 19913,
-   "felder": 19
+   "felder_von": 22307,
+   "felder": 26
   },
   {
    "kurz": "e01a015",
    "datei": 0,
    "ort": [
-    5383.7,
-    10093.0,
-    2752.9
+    5471.8,
+    10010.8,
+    2795.5
    ],
-   "felder_von": 19932,
-   "felder": 13
+   "felder_von": 22333,
+   "felder": 23
   },
   {
    "kurz": "e01a016",
    "datei": 0,
    "ort": [
-    6962.6,
-    10668.1,
-    1550.1
+    5384.0,
+    10193.1,
+    2752.1
    ],
-   "felder_von": 19945,
-   "felder": 20
+   "felder_von": 22356,
+   "felder": 13
   },
   {
    "kurz": "e01a017",
    "datei": 0,
    "ort": [
-    6118.8,
-    10046.7,
-    2429.2
+    6963.9,
+    10769.1,
+    1550.6
    ],
-   "felder_von": 19965,
-   "felder": 16
+   "felder_von": 22369,
+   "felder": 23
   },
   {
    "kurz": "e01a018",
    "datei": 0,
    "ort": [
-    5582.5,
-    9740.8,
-    2821.1
+    6118.9,
+    10146.7,
+    2429.1
    ],
-   "felder_von": 19981,
-   "felder": 20
+   "felder_von": 22392,
+   "felder": 16
   },
   {
    "kurz": "e01a019",
    "datei": 0,
    "ort": [
-    7356.9,
-    10711.9,
-    1545.1
+    5582.8,
+    9840.4,
+    2821.0
    ],
-   "felder_von": 20001,
-   "felder": 18
+   "felder_von": 22408,
+   "felder": 20
   },
   {
    "kurz": "e01a020",
    "datei": 0,
    "ort": [
-    6850.6,
-    10653.0,
-    1602.6
+    7357.0,
+    10811.9,
+    1545.0
    ],
-   "felder_von": 20019,
-   "felder": 13
+   "felder_von": 22428,
+   "felder": 18
   },
   {
    "kurz": "e01a021",
    "datei": 0,
    "ort": [
-    4089.8,
-    8576.2,
-    2029.6
+    6851.3,
+    10752.6,
+    1601.4
    ],
-   "felder_von": 20032,
-   "felder": 16
+   "felder_von": 22446,
+   "felder": 13
   },
   {
    "kurz": "e01a022",
    "datei": 0,
    "ort": [
-    5701.3,
-    9159.8,
-    2538.3
+    4089.8,
+    8676.2,
+    2029.4
    ],
-   "felder_von": 20048,
-   "felder": 16
+   "felder_von": 22459,
+   "felder": 19
   },
   {
    "kurz": "e01a023",
    "datei": 0,
    "ort": [
-    3951.6,
-    8059.2,
-    1743.9
+    5701.0,
+    9260.2,
+    2539.1
    ],
-   "felder_von": 20064,
-   "felder": 18
+   "felder_von": 22478,
+   "felder": 13
   },
   {
    "kurz": "e01a024",
    "datei": 0,
    "ort": [
-    6620.7,
-    9853.5,
-    1722.8
+    3950.8,
+    8159.8,
+    1744.0
    ],
-   "felder_von": 20082,
-   "felder": 15
+   "felder_von": 22491,
+   "felder": 17
   },
   {
    "kurz": "e01a025",
    "datei": 0,
    "ort": [
-    5598.1,
-    8231.2,
-    1953.5
+    6620.6,
+    9953.7,
+    1722.6
    ],
-   "felder_von": 20097,
-   "felder": 6
+   "felder_von": 22508,
+   "felder": 12
   },
   {
    "kurz": "e01a026",
    "datei": 0,
    "ort": [
-    6776.2,
-    10643.5,
-    1644.5
+    5596.9,
+    8330.7,
+    1955.1
    ],
-   "felder_von": 20103,
-   "felder": 8
+   "felder_von": 22520,
+   "felder": 5
   },
   {
    "kurz": "e01a027",
    "datei": 0,
    "ort": [
-    5411.7,
-    9858.3,
-    2842.6
+    6777.1,
+    10743.4,
+    1642.8
    ],
-   "felder_von": 20111,
-   "felder": 14
+   "felder_von": 22525,
+   "felder": 7
   },
   {
    "kurz": "e01a028",
    "datei": 0,
    "ort": [
-    4536.8,
-    8726.8,
-    2309.1
+    5410.3,
+    9958.5,
+    2842.5
    ],
-   "felder_von": 20125,
-   "felder": 8
+   "felder_von": 22532,
+   "felder": 15
   },
   {
    "kurz": "e01a029",
    "datei": 0,
    "ort": [
-    6069.4,
-    9304.9,
-    2151.7
+    4536.9,
+    8825.5,
+    2309.7
    ],
-   "felder_von": 20133,
-   "felder": 11
+   "felder_von": 22547,
+   "felder": 8
   },
   {
    "kurz": "e01a030",
    "datei": 0,
    "ort": [
-    3760.3,
-    7750.5,
-    1511.9
+    6069.4,
+    9404.8,
+    2151.7
    ],
-   "felder_von": 20144,
-   "felder": 12
+   "felder_von": 22555,
+   "felder": 11
   },
   {
    "kurz": "e01a031",
    "datei": 0,
    "ort": [
-    6313.5,
-    10386.7,
-    2040.1
+    3761.0,
+    7850.2,
+    1512.2
    ],
-   "felder_von": 20156,
-   "felder": 10
+   "felder_von": 22566,
+   "felder": 12
   },
   {
    "kurz": "e01a032",
    "datei": 0,
    "ort": [
-    5868.8,
-    9065.5,
-    2168.6
+    6313.0,
+    10487.2,
+    2040.3
    ],
-   "felder_von": 20166,
-   "felder": 7
+   "felder_von": 22578,
+   "felder": 11
   },
   {
    "kurz": "e01a033",
    "datei": 0,
    "ort": [
-    5728.5,
-    9511.2,
-    2758.4
+    5868.6,
+    9164.9,
+    2167.7
    ],
-   "felder_von": 20173,
-   "felder": 9
+   "felder_von": 22589,
+   "felder": 7
   },
   {
    "kurz": "e01a034",
    "datei": 0,
    "ort": [
-    6260.2,
-    9264.8,
-    1855.9
+    5730.1,
+    9611.0,
+    2758.6
    ],
-   "felder_von": 20182,
-   "felder": 7
+   "felder_von": 22596,
+   "felder": 8
   },
   {
    "kurz": "e01a035",
    "datei": 0,
    "ort": [
-    5786.1,
-    9511.3,
-    2747.4
+    6260.2,
+    9365.3,
+    1856.2
    ],
-   "felder_von": 20189,
+   "felder_von": 22604,
    "felder": 8
   },
   {
    "kurz": "e01a036",
    "datei": 0,
    "ort": [
-    5860.2,
-    9373.7,
-    2538.9
+    5786.0,
+    9610.9,
+    2746.8
    ],
-   "felder_von": 20197,
-   "felder": 9
+   "felder_von": 22612,
+   "felder": 7
   },
   {
    "kurz": "e01a037",
    "datei": 0,
    "ort": [
-    6118.2,
-    8953.6,
-    1849.3
+    5860.9,
+    9474.2,
+    2537.2
    ],
-   "felder_von": 20206,
-   "felder": 7
+   "felder_von": 22619,
+   "felder": 9
   },
   {
    "kurz": "e01a038",
    "datei": 0,
    "ort": [
-    5337.9,
-    10083.2,
-    2787.5
+    6116.8,
+    9053.4,
+    1850.3
    ],
-   "felder_von": 20213,
-   "felder": 5
+   "felder_von": 22628,
+   "felder": 6
   },
   {
    "kurz": "e01a039",
    "datei": 0,
    "ort": [
-    3815.7,
-    8619.6,
-    1844.9
+    3815.4,
+    8719.1,
+    1845.4
    ],
-   "felder_von": 20218,
-   "felder": 5
-  },
-  {
-   "kurz": "e01a040",
-   "datei": 0,
-   "ort": [
-    5387.5,
-    10049.7,
-    2796.8
-   ],
-   "felder_von": 20223,
-   "felder": 3
+   "felder_von": 22634,
+   "felder": 6
   }
  ],
  "waende": [
@@ -828,11 +820,11 @@
    "wand": "e01a000",
    "mitte": [
     6361.6,
-    9359.7,
-    1769.3
+    9459.9,
+    1769.5
    ],
    "blick_grad": 0,
-   "breite": 1016,
+   "breite": 1012,
    "hoehe": 532,
    "s": [
     -1000000000.0,
@@ -845,7 +837,7 @@
    "wand": "e01a001",
    "mitte": [
     6188.3,
-    9870.9,
+    9970.9,
     2310.6
    ],
    "blick_grad": 0,
@@ -861,13 +853,13 @@
    "name": "Corno Grande, Ostwand 3",
    "wand": "e01a002",
    "mitte": [
-    6639.2,
-    10370.0,
-    1700.0
+    6638.9,
+    10470.7,
+    1700.1
    ],
    "blick_grad": 0,
-   "breite": 520,
-   "hoehe": 492,
+   "breite": 512,
+   "hoehe": 496,
    "s": [
     -1000000000.0,
     1000000000.0
@@ -878,12 +870,12 @@
    "name": "Corno Grande, Nordostwand",
    "wand": "e01a003",
    "mitte": [
-    5850.7,
-    9212.2,
-    2419.1
+    5850.6,
+    9311.7,
+    2418.5
    ],
    "blick_grad": 0,
-   "breite": 424,
+   "breite": 428,
    "hoehe": 476,
    "s": [
     -1000000000.0,
@@ -895,12 +887,12 @@
    "name": "Corno Grande, Nordostwand 2",
    "wand": "e01a004",
    "mitte": [
-    5933.4,
-    9567.8,
-    2580.1
+    5932.7,
+    9666.9,
+    2580.4
    ],
    "blick_grad": 0,
-   "breite": 244,
+   "breite": 248,
    "hoehe": 392,
    "s": [
     -1000000000.0,
@@ -913,7 +905,7 @@
    "wand": "e01a005",
    "mitte": [
     4952.1,
-    8812.8,
+    8912.8,
     2490.2
    ],
    "blick_grad": 0,
@@ -929,9 +921,9 @@
    "name": "Corno Grande, Ostwand 5",
    "wand": "e01a006",
    "mitte": [
-    6018.3,
-    10043.8,
-    2474.3
+    6018.4,
+    10144.1,
+    2474.2
    ],
    "blick_grad": 0,
    "breite": 276,
@@ -943,20 +935,20 @@
    "bild": 6
   }
  ],
- "felder": 20226,
- "felder_gelaende": 18712,
+ "felder": 22640,
+ "felder_gelaende": 21120,
  "routen": 8,
  "bau": {
-  "sekunden": 96,
-  "speicher_mb": 2068,
+  "sekunden": 90,
+  "speicher_mb": 2151,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 18712,
-    "nf": 20226,
-    "nw": 41,
-    "sekunden": 93,
-    "speicher_mb": 2068
+    "n0": 21120,
+    "nf": 22640,
+    "nw": 40,
+    "sekunden": 87,
+    "speicher_mb": 2151
    }
   ]
  },
