@@ -341,6 +341,17 @@
   "version": 1
  },
  {
+  "nr": 41,
+  "ordner": "massiv_41_silvretta",
+  "name": "Silvretta",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 33463,
+  "routen": 5,
+  "mb": 12.2,
+  "version": 1
+ },
+ {
   "nr": 43,
   "ordner": "massiv_43_wildspitze_stubai",
   "name": "Wildspitze und Stubaier Alpen",
