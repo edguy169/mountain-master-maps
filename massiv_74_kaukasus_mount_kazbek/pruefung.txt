@@ -1,0 +1,14 @@
+1. Felder 41414, Punkte im Gelände 20527182, Punkte in Wandnetzen 8958
+   Stück 72.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Mount Kazbek             echt  5054 Modell  5054 
+3. Routen 6 (belegt 0, teilweise 5, geschätzt 1, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 2, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 0 in selbst gefundenen | Löcher: 0 und 0
+8. Weitab große Felder: 2714, im Mittel 15952 m² (alle anderen Felder im Gelände von oben: 38549, im Mittel 3135 m²)
+9. Rand des Stücks 72.1: Randlinie mit 361 Punkten, geschlossen ja | Randfelder 721, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 10 (mit Namen 6, nach der Höhe benannt 4) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 10.7 MB
+FERTIG: ja
