@@ -1,0 +1,22 @@
+Widersprüche im Massiv 102, 35130 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1412 (x 12427, y 4773) 4219 bis 4258 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 2303 (x 10647, y 5142) 4553 bis 4611 m, 42 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 20083 (x 14740, y 10262) 5141 bis 5154 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 20295 (x 12502, y 10366) 4773 bis 4822 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 24977 (x 11173, y 12868) 4644 bis 4687 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    109  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 409 (x 14898, y 4380) 3691 bis 3740 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 13453 (x 15535, y 8445) 4758 bis 4766 m, 52 Grad, Firngrat, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 16813 (x 13834, y 9258) 5543 bis 5587 m, 28 Grad, Leichter Fels, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 21336 (x 15011, y 10847) 5014 bis 5059 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 35021 (x 14713, y 8742) 5094 bis 5134 m, 65 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Normalweg von Norden über den Colón-Gletscher und den Westgrat geht zwischendurch 486 m bergab
+HINWEIS        Route Hochüberschreitung über Pico Bolívar und die Scharte zum Colón geht zwischendurch 227 m bergab
+HINWEIS        Route Klassischer Weg von Norden über die Scharte und den Nordostgrat geht zwischendurch 227 m bergab
+HINWEIS        Route Hochüberschreitung über Pico Colón und die Scharte zum Bolívar geht zwischendurch 227 m bergab
+HINWEIS        Route Ayu, Südwand von der Scharte über die Bänder zum Ostgrat geht zwischendurch 529 m bergab
+HINWEIS        Route Südwandvariante direkt über die obere Felsstufe (Gilbertson) geht zwischendurch 541 m bergab
+HINWEIS        Route Ostwand rechts vom schrägen Kamin (Kallgren, McKinney) geht zwischendurch 186 m bergab
+WIDERSPRUCHSFREI: ja

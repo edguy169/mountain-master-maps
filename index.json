@@ -1178,6 +1178,17 @@
  },
  {
   "nr": 102,
+  "ordner": "massiv_102_colombian_andes_pico_simon_bolivar",
+  "name": "Colombian Andes, Pico Simón Bolívar",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 35130,
+  "routen": 17,
+  "mb": 10.4,
+  "version": 1
+ },
+ {
+  "nr": 102,
   "ordner": "massiv_102_colombian_andes_ritacuba_blanco",
   "name": "Colombian Andes, Ritacuba Blanco",
   "art": "Massiv",
