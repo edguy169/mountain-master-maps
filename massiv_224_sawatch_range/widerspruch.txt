@@ -1,0 +1,19 @@
+Widersprüche im Massiv 224, 20584 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     48  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 61 (x 5855, y 6335) 3070 bis 3093 m, 52 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 5320 (x 7722, y 10066) 3594 bis 3604 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 10464 (x 6329, y 12818) 3616 bis 3627 m, 45 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18228 (x 7689, y 3924) 2868 bis 2884 m, 46 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 19343 (x 6274, y 5681) 2965 bis 2982 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     65  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 366 (x 5200, y 7200) 3144 bis 3150 m, 46 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 5648 (x 4895, y 10244) 4104 bis 4154 m, 41 Grad, Rinne, Boden Fels, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 9553 (x 4292, y 12312) 3975 bis 3999 m, 55 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 14975 (x 6503, y 13319) 3803 bis 3869 m, 60 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 20576 (x 8666, y 3087) 3006 bis 3038 m, 59 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Nordgrat (Normalweg) geht zwischendurch 269 m bergab
+HINWEIS        Route Cross Couloir (Ostrinne, das Kreuz) geht zwischendurch 269 m bergab
+HINWEIS        Route Angelica Couloir geht zwischendurch 269 m bergab
+HINWEIS        Route Teardrop Couloir geht zwischendurch 269 m bergab
+WIDERSPRUCHSFREI: ja

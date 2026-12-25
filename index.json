@@ -3135,6 +3135,17 @@
   "version": 1
  },
  {
+  "nr": 224,
+  "ordner": "massiv_224_sawatch_range",
+  "name": "Sawatch Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 20584,
+  "routen": 7,
+  "mb": 11.7,
+  "version": 1
+ },
+ {
   "nr": 225,
   "ordner": "massiv_225_vatnajoekull_oerfi",
   "name": "Vatnajökull / Öræfi",
