@@ -759,6 +759,17 @@
   "version": 1
  },
  {
+  "nr": 83,
+  "ordner": "massiv_83_jotunheimen",
+  "name": "Jotunheimen",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 134375,
+  "routen": 15,
+  "mb": 46.1,
+  "version": 1
+ },
+ {
   "nr": 84,
   "ordner": "massiv_84_romsdal_alps",
   "name": "Romsdal Alps",
