@@ -1,16 +1,16 @@
 Widersprüche im Massiv 31, 336276 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS    199  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS    198  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 7912 (x 19637, y 23735) 2388 bis 2396 m, 46 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 100645 (x 33430, y 4460) 553 bis 569 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 190908 (x 29730, y 23910) 1458 bis 1465 m, 49 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 244969 (x 5497, y 15790) 828 bis 842 m, 59 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 190848 (x 29740, y 23892) 1454 bis 1466 m, 48 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 244524 (x 7631, y 15497) 983 bis 1012 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 331143 (x 5988, y 21012) 1202 bis 1226 m, 41 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    233  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    244  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2961 (x 14390, y 21392) 2817 bis 2822 m, 15 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
-             Feld 86959 (x 13803, y 25877) 3093 bis 3115 m, 47 Grad, Randkluft, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 87863 (x 10595, y 26165) 2267 bis 2275 m, 47 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 270391 (x 18378, y 19101) 3115 bis 3132 m, 47 Grad, Randkluft, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 307188 (x 25001, y 19811) 2798 bis 2830 m, 66 Grad, Kamin, Boden Fels, Fels 6, Eis 0, Griffe 5, Haken 1, Lager 0
+             Feld 307177 (x 24965, y 19832) 2746 bis 2774 m, 63 Grad, Kamin, Boden Fels, Fels 6, Eis 0, Griffe 5, Haken 1, Lager 0
              Feld 335340 (x 21184, y 21103) 2806 bis 2834 m, 60 Grad, Eiswand, Boden Firn, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
-HINWEIS        Route Leichtester Weg auf den Gross Wendenstock von Norden (Verlauf angenommen) geht zwischendurch 231 m bergab
+HINWEIS        Route Leichtester Weg auf den Gross Wendenstock von Norden geht zwischendurch 231 m bergab
 WIDERSPRUCHSFREI: ja
