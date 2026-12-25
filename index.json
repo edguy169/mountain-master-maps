@@ -693,6 +693,17 @@
   "version": 1
  },
  {
+  "nr": 74,
+  "ordner": "massiv_74_kaukasus_mount_elbrus",
+  "name": "Kaukasus, Mount Elbrus",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 34655,
+  "routen": 18,
+  "mb": 10.8,
+  "version": 1
+ },
+ {
   "nr": 75,
   "ordner": "massiv_75_north_cascades_early_winters_spires",
   "name": "North Cascades, Early Winters Spires",
