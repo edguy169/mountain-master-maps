@@ -1287,6 +1287,17 @@
   "version": 1
  },
  {
+  "nr": 103,
+  "ordner": "massiv_103_central_washington_cascades_mount_index",
+  "name": "Central Washington Cascades, Mount Index",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 39951,
+  "routen": 17,
+  "mb": 13.2,
+  "version": 1
+ },
+ {
   "nr": 104,
   "ordner": "massiv_104_rakaposhi_haramosh",
   "name": "Rakaposhi-Haramosh Mountains, Rakaposhi",
