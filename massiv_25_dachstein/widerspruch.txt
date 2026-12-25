@@ -6,11 +6,11 @@ HINWEIS    102  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 67443 (x 15385, y 9196) 1647 bis 1690 m, 52 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 80438 (x 22456, y 14976) 2095 bis 2115 m, 47 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 133076 (x 20838, y 18998) 1958 bis 1978 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    150  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    153  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4433 (x 14861, y 12637) 1576 bis 1601 m, 45 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 14084 (x 19635, y 16265) 2673 bis 2679 m, 36 Grad, Felsgrat, Boden Moräne, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 63403 (x 17932, y 7299) 1025 bis 1055 m, 59 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 113321 (x 18072, y 15589) 2694 bis 2742 m, 87 Grad, Dach und Überhang, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 13828 (x 18547, y 16214) 2054 bis 2108 m, 40 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 60619 (x 17305, y 5670) 1458 bis 1465 m, 49 Grad, Felsgrat, Boden Wald, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 113286 (x 18042, y 15599) 2674 bis 2702 m, 87 Grad, Dach und Überhang, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
              Feld 128539 (x 8707, y 9271) 1622 bis 1654 m, 63 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 3, Lager 0
 HINWEIS        Route Gratüberschreitung vom Donnerkogel geht zwischendurch 151 m bergab
 WIDERSPRUCHSFREI: ja

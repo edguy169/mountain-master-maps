@@ -13288,15 +13288,15 @@
  "felder_gelaende": 111841,
  "routen": 26,
  "bau": {
-  "sekunden": 586,
-  "speicher_mb": 1281,
+  "sekunden": 564,
+  "speicher_mb": 1282,
   "einheiten": [
    {
     "nr": 1,
     "n0": 23153,
     "nf": 32635,
     "nw": 280,
-    "sekunden": 131,
+    "sekunden": 128,
     "speicher_mb": 1008
    },
    {
@@ -13304,23 +13304,23 @@
     "n0": 35516,
     "nf": 42875,
     "nw": 322,
-    "sekunden": 185,
-    "speicher_mb": 1281
+    "sekunden": 181,
+    "speicher_mb": 1282
    },
    {
     "nr": 3,
     "n0": 12903,
     "nf": 13743,
     "nw": 42,
-    "sekunden": 74,
-    "speicher_mb": 766
+    "sekunden": 69,
+    "speicher_mb": 759
    },
    {
     "nr": 4,
     "n0": 19655,
     "nf": 24680,
     "nw": 159,
-    "sekunden": 106,
+    "sekunden": 102,
     "speicher_mb": 1053
    },
    {
@@ -13328,7 +13328,7 @@
     "n0": 14548,
     "nf": 16793,
     "nw": 93,
-    "sekunden": 51,
+    "sekunden": 49,
     "speicher_mb": 532
    },
    {
@@ -13336,8 +13336,8 @@
     "n0": 6066,
     "nf": 6085,
     "nw": 2,
-    "sekunden": 25,
-    "speicher_mb": 438
+    "sekunden": 23,
+    "speicher_mb": 439
    }
   ]
  },
