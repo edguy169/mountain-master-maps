@@ -1,0 +1,30 @@
+Widersprüche im Massiv 94, 638257 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    123  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 47761 (x 36370, y 14940) 5749 bis 5809 m, 59 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 184890 (x 37006, y 41450) 4732 bis 4780 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 334164 (x 22685, y 47835) 3819 bis 3839 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 435370 (x 25282, y 47034) 3095 bis 3157 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 634817 (x 35548, y 21447) 5902 bis 5938 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    167  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 9333 (x 27387, y 10043) 4986 bis 5061 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 72079 (x 25291, y 17638) 5806 bis 5842 m, 47 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 139208 (x 30343, y 32550) 5289 bis 5356 m, 32 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 313388 (x 20756, y 42893) 5322 bis 5339 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 634210 (x 39731, y 24370) 5890 bis 5930 m, 75 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Südostflanke und Ostgrat über Shipton Col, Erstbesteigung 1974 geht zwischendurch 389 m bergab
+HINWEIS        Route Nordwand (Cave und Murphy 1997) geht zwischendurch 306 m bergab
+HINWEIS        Route Nordwand, Verschneidungssystem (Versuch 1996 und 1997) geht zwischendurch 292 m bergab
+HINWEIS        Route Nordwand, Lightning Route (1998) geht zwischendurch 292 m bergab
+HINWEIS        Route Südwestgrat, Erstbesteigung 1939 (Schweizer) geht zwischendurch 248 m bergab
+HINWEIS        Route Südostrippe (Tasker und Renshaw 1975) geht zwischendurch 258 m bergab
+HINWEIS        Route Südflanke zum Sattel und Westgrat, Erstbesteigung 1975 (Japaner) geht zwischendurch 252 m bergab
+HINWEIS        Route Nordwand rechts zum Sattel und Westgrat (Tschechoslowaken 1977) geht zwischendurch 194 m bergab
+HINWEIS        Route Nordwand direkt, Bushido (2008) geht zwischendurch 292 m bergab
+HINWEIS        Route Ostgipfel Nordostgrat (unbestiegen, Versuch Moran und Thomas 2015 bis 6865 m) geht zwischendurch 939 m bergab
+HINWEIS        Route Gratüberschreitung vom Ostgipfel zum Hauptgipfel (1976) geht zwischendurch 381 m bergab
+HINWEIS        Route Westwand (Jugoslawen 1976) geht zwischendurch 631 m bergab
+HINWEIS        Route Südgrat vom Sattel zum Trisul II (Japaner 1978) geht zwischendurch 201 m bergab
+HINWEIS        Route Westwand, Aleš-Kunaver-Gedächtnisroute (1987) geht zwischendurch 764 m bergab
+HINWEIS        Route Südgrat über den Südostsporn (Japaner 1977) geht zwischendurch 310 m bergab
+WIDERSPRUCHSFREI: ja

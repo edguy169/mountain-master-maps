@@ -1254,6 +1254,17 @@
   "version": 1
  },
  {
+  "nr": 94,
+  "ordner": "massiv_94_nanda_devi_und_kumaon",
+  "name": "Nanda Devi und Kumaon",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 638257,
+  "routen": 56,
+  "mb": 93.4,
+  "version": 1
+ },
+ {
   "nr": 95,
   "ordner": "massiv_95_kangchenjunga",
   "name": "Kangchenjunga und Janak",
