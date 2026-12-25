@@ -1,0 +1,18 @@
+1. Felder 77505, Punkte im Gelände 43159716, Punkte in Wandnetzen 1370
+   Stück 223.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Incahuasi                echt  6621 Modell  6621 
+2. Gipfel Ojos del Salado          echt  6893 Modell  6893 
+2. Gipfel Cerro San Francisco      echt  6018 Modell  6028 
+2. Gipfel Nevado Tres Cruces Sur   echt  6748 Modell  6748 
+2. Gipfel Cerro El Muerto          echt  6488 Modell  6494 
+3. Routen 36 (belegt 11, teilweise 15, geschätzt 10, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 10, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 0 in selbst gefundenen | Löcher: 0 und 0
+8. Weitab große Felder: 38332, im Mittel 38473 m² (alle anderen Felder im Gelände von oben: 39151, im Mittel 5552 m²)
+9. Rand des Stücks 223.1: Randlinie mit 2182 Punkten, geschlossen ja | Randfelder 1176, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 42 (mit Namen 10, nach der Höhe benannt 32) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 19.2 MB
+FERTIG: ja

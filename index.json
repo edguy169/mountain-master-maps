@@ -1991,6 +1991,17 @@
   "version": 1
  },
  {
+  "nr": 181,
+  "ordner": "massiv_181_central_volcanic_zone_ojos_del_salado",
+  "name": "Central Volcanic Zone, Ojos del Salado",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 77505,
+  "routen": 46,
+  "mb": 18.4,
+  "version": 1
+ },
+ {
   "nr": 183,
   "ordner": "massiv_183_waddington_range",
   "name": "Waddington Range",

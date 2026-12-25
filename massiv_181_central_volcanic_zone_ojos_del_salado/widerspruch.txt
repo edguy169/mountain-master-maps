@@ -1,0 +1,14 @@
+Widersprüche im Massiv 181, 77505 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 27340 (x 9422, y 22885) 4481 bis 4524 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 28047 (x 17042, y 23758) 5638 bis 5686 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 77143 (x 34583, y 30060) 5496 bis 5525 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     95  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2209 (x 67382, y 18968) 6097 bis 6158 m, 33 Grad, Leichter Fels, Boden Eis, Fels 2, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 5865 (x 66372, y 21447) 6100 bis 6149 m, 51 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 28605 (x 19388, y 24167) 6407 bis 6455 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 50935 (x 19216, y 28012) 6429 bis 6455 m, 38 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 77504 (x 42417, y 29033) 6654 bis 6674 m, 64 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Überschreitung von Central nach Sur geht zwischendurch 690 m bergab
+WIDERSPRUCHSFREI: ja
