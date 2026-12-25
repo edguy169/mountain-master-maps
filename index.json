@@ -1710,10 +1710,10 @@
   "name": "Korsika",
   "art": "Massiv",
   "welle": 3,
-  "felder": 67534,
+  "felder": 67579,
   "routen": 7,
-  "mb": 19.0,
-  "version": 1
+  "mb": 19.1,
+  "version": 2
  },
  {
   "nr": 122,
