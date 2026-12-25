@@ -6,11 +6,11 @@ HINWEIS    122  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 338574 (x 21606, y 8802) 5829 bis 5876 m, 48 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 413275 (x 10597, y 28550) 4696 bis 4716 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 596606 (x 4324, y 15753) 5574 bis 5618 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    698  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    747  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 87 (x 26995, y 10223) 6274 bis 6297 m, 5 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 3
              Feld 74690 (x 25668, y 23334) 6044 bis 6092 m, 48 Grad, Felsgrat, Boden Firn, Fels 4, Eis 2, Griffe 4, Haken 0, Lager 0
-             Feld 204377 (x 17343, y 30602) 5582 bis 5658 m, 60 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 2
-             Feld 391271 (x 10726, y 19323) 5196 bis 5246 m, 41 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 7, Griffe 2, Haken 2, Lager 0
+             Feld 204064 (x 17416, y 30564) 5686 bis 5749 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 394293 (x 8972, y 21837) 4910 bis 4939 m, 35 Grad, Steiles und dünnes Eis, Boden Wald, Fels 2, Eis 5, Griffe 4, Haken 0, Lager 0
              Feld 601851 (x 53678, y 27447) 4798 bis 4846 m, 75 Grad, Eiswand, Boden Eis, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
 HINWEIS        Route Westwand des Nordsattels, Nordwestwand und Nordgrat zum Nordgipfel (Tschechen 1994, Zuordnung zum Eintrag West Col / Northwest Ridge) geht zwischendurch 736 m bergab
 HINWEIS        Route Nordgrat von Westen über die Kopfwand zum Nordsattel (Versuch der Amerikaner 1980, Nordgipfel nicht erreicht) geht zwischendurch 523 m bergab
@@ -19,14 +19,13 @@ HINWEIS        Route Ciao Patrick: Nordwestwand und Nordgrat zum Nordgipfel (Mor
 HINWEIS        Route Südwand direkt (Versuch Herbst 2000, abgebrochen bei 7000 m) geht zwischendurch 200 m bergab
 HINWEIS        Route Kanadische Variante: Nordsporn, Westgrat und Hornbein-Couloir geht zwischendurch 242 m bergab
 HINWEIS        Route Südwand, Mittelgrat (Erstbesteigung 1961, Bonington-Route) geht zwischendurch 193 m bergab
-HINWEIS        Route Westwand zum Nordwestgipfel (Humar und Jeglič 1997) geht zwischendurch 172 m bergab
 HINWEIS        Route Westgrat über den Südwestpfeiler (Versuch der Kanadier 1981, bis 6400 m) geht zwischendurch 243 m bergab
 HINWEIS        Route Makalu La Route (Erstbesteigung 1954): über das Nordwestkar zum Makalu La, dann kurze Südwand zum Gipfelgrat geht zwischendurch 258 m bergab
 HINWEIS        Route Südwand (Versuch der Spanier 1982, die Himalayan Database nennt sie die Route von Terray) geht zwischendurch 272 m bergab
 HINWEIS        Route Südwestpfeiler zum Südostgipfel (Tschechoslowaken 1976, CSSR-Pfeiler) geht zwischendurch 242 m bergab
 HINWEIS        Route Westpfeiler (Franzosen 1971) geht zwischendurch 198 m bergab
 HINWEIS        Route Westgrat (Franzosen 1971, gleiche Linie wie der Westpfeiler) geht zwischendurch 198 m bergab
-HINWEIS        Route Nordostgrat von Tibet (Japaner 1995), Anschluss an den Normalweg geht zwischendurch 709 m bergab
+HINWEIS        Route Nordostgrat von Tibet (Japaner 1995), Anschluss an den Normalweg geht zwischendurch 698 m bergab
 HINWEIS        Route Westwand, Versuch Kurtyka und MacIntyre (Herbst 1981) geht zwischendurch 213 m bergab
 HINWEIS        Route Südwand und Südostgrat, Versuch der Amerikaner (Kalifornier) 1954 geht zwischendurch 161 m bergab
 HINWEIS        Route Makalu La Seite, Versuch der Neuseeländer (Hillary) 1954 geht zwischendurch 229 m bergab
