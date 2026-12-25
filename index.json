@@ -660,6 +660,17 @@
   "version": 1
  },
  {
+  "nr": 77,
+  "ordner": "massiv_77_teton_range",
+  "name": "Teton Range",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 68745,
+  "routen": 34,
+  "mb": 20.4,
+  "version": 1
+ },
+ {
   "nr": 78,
   "ordner": "massiv_78_banff_und_bow_valley",
   "name": "Banff und Bow Valley",
