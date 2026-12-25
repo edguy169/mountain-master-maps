@@ -1,0 +1,16 @@
+Widersprüche im Massiv 200, 51711 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 9953 (x 8893, y 21739) 3239 bis 3270 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 28851 (x 17757, y 12740) 2709 bis 2714 m, 37 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 30212 (x 18145, y 13650) 3269 bis 3274 m, 38 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 30613 (x 17889, y 13933) 3056 bis 3117 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 51202 (x 8548, y 27732) 2470 bis 2515 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     28  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1347 (x 11712, y 15718) 3289 bis 3350 m, 33 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 24485 (x 9302, y 11819) 2991 bis 3038 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 1, Griffe 1, Haken 0, Lager 0
+             Feld 36531 (x 15399, y 16546) 3773 bis 3814 m, 41 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 46517 (x 9560, y 25340) 2671 bis 2675 m, 35 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 51686 (x 7789, y 13105) 2458 bis 2490 m, 68 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+HINWEIS        Route Nord-Süd-Überschreitung von Agouti (Aït Bouguemez) nach Süden geht zwischendurch 1375 m bergab
+WIDERSPRUCHSFREI: ja

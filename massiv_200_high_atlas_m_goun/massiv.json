@@ -1,0 +1,750 @@
+{
+ "format": 1,
+ "nr": 200,
+ "name": "High Atlas, M'Goun",
+ "ordner": "massiv_200_high_atlas_m_goun",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32629,
+ "ursprung": [
+  732802.5,
+  3507297.5
+ ],
+ "groesse": [
+  26305.0,
+  30195.0
+ ],
+ "zmin": 1461.2183837890625,
+ "zmax": 4071.0,
+ "halbkugel": "N",
+ "hauptwind_grad": 267,
+ "baumgrenze": 2800,
+ "schneegrenze": 5050,
+ "raster": {
+  "res": 5.0,
+  "nx": 5262,
+  "ny": 6040
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1380.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 40.0,
+    "nx": 658,
+    "ny": 755
+   },
+   {
+    "stufe": 1,
+    "res": 20.0,
+    "nx": 1316,
+    "ny": 1510
+   },
+   {
+    "stufe": 2,
+    "res": 10.0,
+    "nx": 2631,
+    "ny": 3020
+   },
+   {
+    "stufe": 3,
+    "res": 5.0,
+    "nx": 5262,
+    "ny": 6040
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "3": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.624,
+    "mittel": 0.187,
+    "grob": 0.189
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 8,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 27,
+     "ohne_eigene_hoehe": 0.29
+    },
+    {
+     "stufe": 3,
+     "kacheln": 86,
+     "ohne_eigene_hoehe": 0.444
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2020 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.316,
+  0.247,
+  0.185
+ ],
+ "stueck": {
+  "nr": "249.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 251.8,
+  "einheiten": 4,
+  "nebengipfel": 9
+ },
+ "wandnetze": [
+  "e02a000",
+  "e02a001",
+  "e03a000"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_02.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e02a000",
+   "datei": 0,
+   "ort": [
+    7965.5,
+    12946.1,
+    2492.0
+   ],
+   "felder_von": 51631,
+   "felder": 43
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 0,
+   "ort": [
+    7782.0,
+    13098.6,
+    2482.7
+   ],
+   "felder_von": 51674,
+   "felder": 26
+  },
+  {
+   "kurz": "e03a000",
+   "datei": 1,
+   "ort": [
+    17843.3,
+    13506.9,
+    2987.7
+   ],
+   "felder_von": 51700,
+   "felder": 11
+  }
+ ],
+ "waende": [
+  {
+   "name": "Nordwestwand",
+   "wand": "e02a000",
+   "mitte": [
+    7965.5,
+    12946.1,
+    2492.0
+   ],
+   "blick_grad": 0,
+   "breite": 308,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  }
+ ],
+ "felder": 51711,
+ "felder_gelaende": 51631,
+ "routen": 5,
+ "bau": {
+  "sekunden": 290,
+  "speicher_mb": 2633,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 11374,
+    "nf": 11374,
+    "nw": 0,
+    "sekunden": 63,
+    "speicher_mb": 1642
+   },
+   {
+    "nr": 2,
+    "n0": 17013,
+    "nf": 17082,
+    "nw": 2,
+    "sekunden": 101,
+    "speicher_mb": 2633
+   },
+   {
+    "nr": 3,
+    "n0": 13196,
+    "nf": 13207,
+    "nw": 1,
+    "sekunden": 80,
+    "speicher_mb": 1843
+   },
+   {
+    "nr": 4,
+    "n0": 10048,
+    "nf": 10048,
+    "nw": 0,
+    "sekunden": 33,
+    "speicher_mb": 1190
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
