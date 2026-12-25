@@ -2695,6 +2695,17 @@
   "version": 1
  },
  {
+  "nr": 198,
+  "ordner": "massiv_198_cordillera_occidental",
+  "name": "Cordillera Occidental",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 65954,
+  "routen": 26,
+  "mb": 18.4,
+  "version": 1
+ },
+ {
   "nr": 199,
   "ordner": "massiv_199_fenriskjeften",
   "name": "Fenriskjeften",

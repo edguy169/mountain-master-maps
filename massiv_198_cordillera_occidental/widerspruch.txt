@@ -1,0 +1,16 @@
+Widersprüche im Massiv 198, 65954 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 10078 (x 49531, y 13322) 4691 bis 4743 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 39260 (x 22847, y 10349) 5205 bis 5234 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     89  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 5232 (x 43961, y 10804) 5431 bis 5492 m, 31 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 8032 (x 43141, y 12411) 5895 bis 5967 m, 61 Grad, Rinne, Boden Fels, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 10045 (x 42397, y 13314) 5361 bis 5426 m, 37 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 19810 (x 19310, y 14775) 5737 bis 5741 m, 30 Grad, Firngrat, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 65951 (x 44091, y 12138) 6226 bis 6258 m, 63 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Nordwestgrat (Normalweg) geht zwischendurch 344 m bergab
+HINWEIS        Route Erstbesteigung vom Sattel geht zwischendurch 266 m bergab
+HINWEIS        Route Überschreitung Parinacota und Pomerape geht zwischendurch 1069 m bergab
+HINWEIS        Route Überschreitung Parinacota und Pomerape geht zwischendurch 1121 m bergab
+WIDERSPRUCHSFREI: ja
