@@ -6,10 +6,10 @@ HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 136661 (x 32075, y 20600) 5023 bis 5042 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 322890 (x 28146, y 15343) 4976 bis 4997 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 405136 (x 16281, y 40695) 5550 bis 5578 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    328  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    345  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 9019 (x 28205, y 23455) 6477 bis 6519 m, 61 Grad, Eiswand, Boden Firn, Fels 4, Eis 5, Griffe 3, Haken 0, Lager 0
-             Feld 92388 (x 14576, y 15413) 5187 bis 5225 m, 34 Grad, Rinne, Boden Geröll, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
-             Feld 141027 (x 25007, y 21459) 6984 bis 7030 m, 36 Grad, Rinne, Boden Firn, Fels 3, Eis 5, Griffe 4, Haken 0, Lager 0
+             Feld 90717 (x 14225, y 14980) 5047 bis 5057 m, 45 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 139744 (x 25206, y 21196) 7303 bis 7348 m, 41 Grad, Quergang, Boden Firn, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 309324 (x 16013, y 33723) 6582 bis 6606 m, 45 Grad, Fels mit Schnee und Eis, Boden Wald, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 423292 (x 20924, y 7377) 5638 bis 5678 m, 79 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
 HINWEIS        Route Südostgrat (Amerikanische Route): IHE-Sporn, Plateau, Südostgrat zum Gipfel geht zwischendurch 296 m bergab
@@ -20,8 +20,8 @@ HINWEIS        Route Versuch der Franzosen 2012 an Südwand und Südwestgrat, bi
 HINWEIS        Route Erstbesteigung des Ostgipfels (Baltoro Kangri V) 1934 durch Teilnehmer der Internationalen Himalaya-Expedition geht zwischendurch 179 m bergab
 HINWEIS        Route Erstbesteigung 1958 durch die Japaner: Eisbruch, Kondus-Sattel, Eisdom, Wechtengrat zum Nordostgipfel geht zwischendurch 191 m bergab
 HINWEIS        Route Zweitbesteigung 1986 über den Nordostgrat durch die Spanier geht zwischendurch 182 m bergab
-HINWEIS        Route Nordwestgrat-Überschreitung: Nordgipfel, Mittelgipfel und Hauptgipfel im Alpinstil geht zwischendurch 202 m bergab
-HINWEIS        Route Westcouloir zum Sattel zwischen Nord- und Mittelgipfel, Überschreitung des Mittelgipfels zum Hauptgipfel geht zwischendurch 202 m bergab
+HINWEIS        Route Nordwestgrat-Überschreitung: Nordgipfel, Mittelgipfel und Hauptgipfel im Alpinstil geht zwischendurch 263 m bergab
+HINWEIS        Route Westcouloir zum Sattel zwischen Nord- und Mittelgipfel, Überschreitung des Mittelgipfels zum Hauptgipfel geht zwischendurch 263 m bergab
 HINWEIS        Route West-Südwest-Sporn (Carsolio): Plateau, Sporn und Westwand direkt zum Vorgipfel, ohne Umweg über den Sattel geht zwischendurch 300 m bergab
 HINWEIS        Route Nordwestwand (unbegangen): Versuch 2022 von Livingstone und Česen bis 7800 m geht zwischendurch 212 m bergab
 HINWEIS        Route Edge of Entropy: Westgrat im Alpinstil, Abstieg über die Route von 1975 und die Normalroute des Gasherbrum II geht zwischendurch 212 m bergab
