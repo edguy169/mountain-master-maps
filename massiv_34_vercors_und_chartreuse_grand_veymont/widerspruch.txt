@@ -6,10 +6,10 @@ HINWEIS     15  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 23957 (x 4055, y 11475) 1717 bis 1723 m, 48 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 24094 (x 4015, y 11540) 1714 bis 1721 m, 54 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 27307 (x 12008, y 9770) 1426 bis 1442 m, 38 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS     99  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    100  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 69 (x 6803, y 2248) 1336 bis 1351 m, 45 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
              Feld 15310 (x 9919, y 8846) 1435 bis 1456 m, 45 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 20840 (x 6951, y 10371) 1913 bis 1942 m, 71 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 21334 (x 8030, y 10495) 1638 bis 1643 m, 39 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 26757 (x 8330, y 10215) 1890 bis 1926 m, 66 Grad, Steile Wand, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 1
              Feld 28234 (x 6056, y 3013) 1978 bis 2014 m, 71 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Ostwand, La Directe geht zwischendurch 200 m bergab
