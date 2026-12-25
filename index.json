@@ -3235,6 +3235,17 @@
  },
  {
   "nr": 241,
+  "ordner": "massiv_241_tibesti_emi_koussi",
+  "name": "Tibesti, Emi Koussi",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 25519,
+  "routen": 4,
+  "mb": 7.3,
+  "version": 1
+ },
+ {
+  "nr": 241,
   "ordner": "massiv_241_tibesti_tousside",
   "name": "Tibesti, Toussidé",
   "art": "Massiv",

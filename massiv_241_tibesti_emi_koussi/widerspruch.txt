@@ -1,0 +1,12 @@
+Widersprüche im Massiv 241, 25519 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 13939 (x 17556, y 14113) 3180 bis 3196 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     12  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1910 (x 24725, y 5280) 2695 bis 2706 m, 36 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 7900 (x 14670, y 10280) 2835 bis 2844 m, 35 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 13094 (x 24278, y 13599) 2957 bis 3002 m, 45 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 21518 (x 20554, y 27568) 1726 bis 1767 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 23766 (x 25316, y 5058) 2701 bis 2770 m, 60 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Von Westen durch den Pass in die Caldera und zum Südrand geht zwischendurch 267 m bergab
+WIDERSPRUCHSFREI: ja
