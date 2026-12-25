@@ -1331,6 +1331,17 @@
   "version": 1
  },
  {
+  "nr": 146,
+  "ordner": "massiv_146_cornwall",
+  "name": "Cornwall",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 747,
+  "routen": 24,
+  "mb": 1.6,
+  "version": 1
+ },
+ {
   "nr": 147,
   "ordner": "massiv_147_battert",
   "name": "Battert",

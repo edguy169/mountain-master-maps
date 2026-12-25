@@ -1,0 +1,58 @@
+[
+{
+"art": "gipfel",
+"name": "Bosigran",
+"x": 7620.0,
+"y": 332.0,
+"z": 89,
+"feld": 103,
+"hoehe_echt": 89,
+"hoehe_modell": 90,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Commando Ridge",
+"x": 7536.0,
+"y": 607.0,
+"z": 80,
+"feld": 304,
+"hoehe_echt": 80,
+"hoehe_modell": 80,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Land’s End, Hotel Buttress",
+"x": 346.0,
+"y": 12308.0,
+"z": 54,
+"feld": 404,
+"hoehe_echt": 54,
+"hoehe_modell": 55,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Land’s End, Longships Wall",
+"x": 385.0,
+"y": 12475.0,
+"z": 34,
+"feld": 526,
+"hoehe_echt": 34,
+"hoehe_modell": 35,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+}
+]
