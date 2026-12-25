@@ -1,14 +1,14 @@
 # Offen und geschätzt: Stück 118.1, Cordillera Real, Huayna Potosí
 
-Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 36 von 36 eingebauten Fehlern gefunden
+Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 36 von 36 eingebauten Fehlern gefunden
 
 | Was | Wert |
 |---|---|
-| Fläche | 237,3 km² |
-| Felder | 59.050, davon 58.200 im Gelände |
+| Fläche | 221,1 km² |
+| Felder | 54.792, davon 54.051 im Gelände |
 | Routen | 27 mit eigener Linie, dazu 6 Verweise |
-| Nebengipfel | 34 |
-| Datenmenge | 14,9 MB |
+| Nebengipfel | 31 |
+| Datenmenge | 14,0 MB |
 
 ## Routen je Berg
 
@@ -22,16 +22,17 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 70,1 % / 27,4 % / 2,4 % / 0,1 % |
-| Steinschlag | 82,9 % / 11,3 % / 5,0 % / 0,8 % |
-| Eisschlag | 97,9 % / 1,4 % / 0,7 % / 0,0 % |
-| Spalten auf Gletscher | 28,9 % / 5,6 % / 65,5 % / 0,0 % |
+| Lawinen | 70,3 % / 27,1 % / 2,4 % / 0,1 % |
+| Steinschlag | 83,8 % / 10,7 % / 4,8 % / 0,8 % |
+| Eisschlag | 97,9 % / 1,3 % / 0,7 % / 0,0 % |
+| Spalten auf Gletscher | 29,3 % / 5,4 % / 65,4 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
 
 - **Höhen.** Copernicus DEM GLO-30 (30 m) 100 %.
 - **Gipfel gerückt.** Huayna Potosí (auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste). Cabeza del Cóndor (auf die höchste Stelle der gemessenen Höhen gerückt, 39 m neben der Kartenliste). Pequeño Alpamayo (auf die höchste Stelle der gemessenen Höhen gerückt, 118 m neben der Kartenliste).
 - **Wegpunkte.** 343 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
+- **Eigene Linie daneben**, weil sie im Modell auf einer anderen Route lag: Südostgrat über die Ostwand (chilenische Gruppe).
 - Die Grenze ist ein Ring um alle Routen und Lager (237 km² statt 280 km² der Liste). Ohne Ring lief die Karte bis ins Tiefland der Yungas (1219 km²).
 - Der Gipfel des Huayna Potosí liegt nach Landkarte bei 16.2624 Süd, 68.1541 West. Die Kartenliste liegt 560 m weiter östlich, Vorschlag zur Berichtigung liegt bei.
 - Alle drei Gipfel stehen auf der höchsten Stelle der Höhendaten, am Pequeño Alpamayo 118 m neben dem Punkt der Landkarte.

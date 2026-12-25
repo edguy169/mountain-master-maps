@@ -1,18 +1,18 @@
-Widersprüche im Massiv 97, 59050 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 97, 54792 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 2755 (x 7907, y 5421) 4761 bis 4779 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 8277 (x 7023, y 7167) 5478 bis 5506 m, 20 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 7, Eis 6, Griffe 2, Haken 2, Lager 1
-             Feld 15303 (x 11134, y 9070) 4719 bis 4749 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 38673 (x 19430, y 16820) 4629 bis 4649 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 49975 (x 21723, y 19571) 4907 bis 4928 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    125  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 820 (x 10340, y 4085) 4548 bis 4616 m, 60 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 8244 (x 6607, y 7166) 5434 bis 5477 m, 39 Grad, Rinne, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 11436 (x 9612, y 8022) 5181 bis 5223 m, 29 Grad, Fels mit Schnee und Eis, Boden Eis, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
-             Feld 27765 (x 17138, y 12581) 4635 bis 4642 m, 11 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 58340 (x 10738, y 7280) 4866 bis 4910 m, 69 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
-HINWEIS        Route Südostgrat über die Ostwand (chilenische Gruppe) geht zwischendurch 290 m bergab
-HINWEIS        Route Ostwand: Danza de Cóndores (2015) geht zwischendurch 290 m bergab
+HINWEIS      8  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 6816 (x 7644, y 6141) 5030 bis 5068 m, 48 Grad, Steiles und dünnes Eis, Boden Eis, Fels 0, Eis 7, Griffe 0, Haken 0, Lager 0
+             Feld 8268 (x 7136, y 6523) 5454 bis 5499 m, 29 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 7, Eis 6, Griffe 2, Haken 2, Lager 1
+             Feld 19575 (x 6959, y 9639) 4780 bis 4829 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 29020 (x 11667, y 12313) 4976 bis 5015 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 50822 (x 22885, y 19611) 4735 bis 4783 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     97  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6737 (x 7342, y 6138) 5115 bis 5167 m, 42 Grad, Firnhang, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 8268 (x 7136, y 6523) 5454 bis 5499 m, 29 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 7, Eis 6, Griffe 2, Haken 2, Lager 1
+             Feld 14800 (x 9592, y 8296) 5248 bis 5280 m, 30 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 40030 (x 16039, y 16535) 5792 bis 5851 m, 54 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+             Feld 54687 (x 16795, y 12361) 4186 bis 4210 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Südostgrat über die Ostwand (chilenische Gruppe) geht zwischendurch 292 m bergab
+HINWEIS        Route Ostwand: Danza de Cóndores (2015) geht zwischendurch 292 m bergab
 HINWEIS        Route Überschreitung der Condoriri-Gruppe, Alcanzando el Cielo sin Morir (2015) geht zwischendurch 266 m bergab
 WIDERSPRUCHSFREI: ja
