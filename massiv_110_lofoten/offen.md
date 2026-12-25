@@ -5,10 +5,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | Was | Wert |
 |---|---|
 | Fläche | 125,5 km² |
-| Felder | 43.960, davon 38.455 im Gelände |
+| Felder | 43.069, davon 37.564 im Gelände |
 | Routen | 12 mit eigener Linie, dazu 3 Verweise |
 | Nebengipfel | 37 |
-| Datenmenge | 12,0 MB |
+| Datenmenge | 11,9 MB |
 
 ## Routen je Berg
 
@@ -21,8 +21,8 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 89,7 % / 10,1 % / 0,2 % / 0,0 % |
-| Steinschlag | 67,6 % / 21,1 % / 8,5 % / 2,9 % |
+| Lawinen | 89,0 % / 10,8 % / 0,2 % / 0,0 % |
+| Steinschlag | 90,8 % / 7,9 % / 1,2 % / 0,2 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
@@ -36,3 +36,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Alle Linien hat das Programm selbst gelegt, der Verlauf in der Westwand des Presten und an der Geita ist geschätzt.
 - Die Parkplätze unter dem Presten und in Festvåg sind in der Landkarte nicht als Ort zu finden, ihre Lage stammt aus der Recherche.
 - Höhen aus Norwegen (genau) für 58 Prozent, der Rest aus dem Arktis-Modell mit 2 m, das ist vor allem Meer und Küste. Schneegrenze 1.050 m geschätzt, es gibt kein Eis.
+- Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2).

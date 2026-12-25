@@ -1556,10 +1556,10 @@
   "name": "Lofoten",
   "art": "Massiv",
   "welle": 3,
-  "felder": 43960,
+  "felder": 43069,
   "routen": 15,
-  "mb": 11.7,
-  "version": 1
+  "mb": 11.6,
+  "version": 2
  },
  {
   "nr": 111,
