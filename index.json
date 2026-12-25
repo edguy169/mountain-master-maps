@@ -2475,6 +2475,17 @@
   "version": 1
  },
  {
+  "nr": 236,
+  "ordner": "massiv_236_mount_cameroon",
+  "name": "Mount Cameroon",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 26462,
+  "routen": 5,
+  "mb": 10.2,
+  "version": 1
+ },
+ {
   "nr": 238,
   "ordner": "massiv_238_namcha_barwa_himal",
   "name": "Namcha Barwa Himal",
