@@ -1145,6 +1145,17 @@
  },
  {
   "nr": 109,
+  "ordner": "massiv_109_himachal_himalaya_hanuman_tibba",
+  "name": "Himachal Himalaya, Hanuman Tibba",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 32664,
+  "routen": 7,
+  "mb": 5.6,
+  "version": 1
+ },
+ {
+  "nr": 109,
   "ordner": "massiv_109_himachal_himalaya_indrasan",
   "name": "Himachal Himalaya, Indrasan",
   "art": "Massiv",

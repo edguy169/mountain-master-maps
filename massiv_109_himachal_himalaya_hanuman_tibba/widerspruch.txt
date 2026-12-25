@@ -1,0 +1,17 @@
+Widersprüche im Massiv 109, 32664 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 4561 (x 10833, y 3843) 3778 bis 3794 m, 39 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 8771 (x 13723, y 4815) 3048 bis 3076 m, 46 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11356 (x 13195, y 5454) 3245 bis 3305 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18095 (x 11389, y 6667) 4028 bis 4075 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 28541 (x 8218, y 11008) 4752 bis 4806 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    112  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 360 (x 7166, y 2636) 4308 bis 4316 m, 11 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 10862 (x 15147, y 5310) 2999 bis 3022 m, 35 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 16463 (x 7251, y 6355) 5862 bis 5933 m, 53 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 23885 (x 9653, y 9016) 4884 bis 4891 m, 12 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 32489 (x 7209, y 6104) 5702 bis 5730 m, 65 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Südgrat über den Solang-Pass (1912) geht zwischendurch 438 m bergab
+HINWEIS        Route Südwand und Ostgrat (1966) geht zwischendurch 156 m bergab
+WIDERSPRUCHSFREI: ja
