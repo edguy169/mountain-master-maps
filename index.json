@@ -1749,6 +1749,17 @@
   "version": 1
  },
  {
+  "nr": 186,
+  "ordner": "massiv_186_siachen_muztagh_rimo_i",
+  "name": "Siachen Muztagh, Rimo I",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 105489,
+  "routen": 7,
+  "mb": 13.9,
+  "version": 1
+ },
+ {
   "nr": 187,
   "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
   "name": "Southern Patagonian Icefield, Cerro Mayo",
