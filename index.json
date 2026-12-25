@@ -100,6 +100,17 @@
  },
  {
   "nr": 8,
+  "ordner": "massiv_08_dolomiten_marmolada",
+  "name": "Dolomiten, Marmolada",
+  "art": "Massiv",
+  "welle": 1,
+  "felder": 658458,
+  "routen": 118,
+  "mb": 171.1,
+  "version": 1
+ },
+ {
+  "nr": 8,
   "ordner": "massiv_08_tre_cime",
   "name": "Dolomiten, Tre Cime di Lavaredo",
   "art": "Massiv",

@@ -1,0 +1,27 @@
+1. Felder 658458, Punkte im Gelände 118952388, Punkte in Wandnetzen 7699452
+   Stück 4.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Marmolada                echt  3343 Modell  3343 
+2. Gipfel Sass Rigais              echt  3025 Modell  3023 
+2. Gipfel Rosengartenspitze        echt  2981 Modell  2981 
+2. Gipfel Vajolet Towers           echt  2821 Modell  2810 
+2. Gipfel Delagoturm               echt  2790 Modell  2806 
+2. Gipfel Cima della Vezzana       echt  3192 Modell  3192 
+2. Gipfel Cimon della Pala         echt  3184 Modell  3183 
+2. Gipfel Sass Maor                echt  2812 Modell  2809 
+2. Gipfel Kesselkogel              echt  3004 Modell  2999 
+2. Gipfel Langkofel                echt  3181 Modell  3178 
+2. Gipfel Grohmannspitze           echt  3114 Modell  3111 
+2. Gipfel Fünffingerspitze         echt  2996 Modell  2995 
+2. Gipfel Piz Boè                  echt  3152 Modell  3151 
+3. Routen 92 (belegt 7, teilweise 36, geschätzt 49, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 26, davon fehlerhaft 0
+4. Bekannte Lagerplätze 17, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 371 in selbst gefundenen | Löcher: 0 und 5
+   Bilder von vorn für selbst gefundene Wände: 682, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 64 %
+8. Weitab große Felder: 1303, im Mittel 21197 m² (alle anderen Felder im Gelände von oben: 513696, im Mittel 2889 m²)
+9. Rand des Stücks 4.1: Randlinie mit 2052 Punkten, geschlossen ja | Randfelder 4575, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 4.2 (gebaut, 834 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 395 (mit Namen 377, nach der Höhe benannt 18) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 174.7 MB
+FERTIG: ja
