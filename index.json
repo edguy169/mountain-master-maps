@@ -2629,6 +2629,17 @@
   "version": 1
  },
  {
+  "nr": 203,
+  "ordner": "massiv_203_altai_khueiten_peak",
+  "name": "Altai, Khüiten Peak",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 16374,
+  "routen": 8,
+  "mb": 4.9,
+  "version": 1
+ },
+ {
   "nr": 204,
   "ordner": "massiv_204_black_canyon_of_the_gunnison",
   "name": "Black Canyon of the Gunnison",
