@@ -1068,6 +1068,17 @@
  },
  {
   "nr": 94,
+  "ordner": "massiv_94_garhwal_himalaya_meru_peak",
+  "name": "Garhwal Himalaya, Meru Peak",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 715327,
+  "routen": 106,
+  "mb": 125.7,
+  "version": 1
+ },
+ {
+  "nr": 94,
   "ordner": "massiv_94_garhwal_himalaya_panchachuli_ii",
   "name": "Garhwal Himalaya, Panchachuli II",
   "art": "Massiv",

@@ -1,0 +1,26 @@
+1. Felder 715327, Punkte im Gelände 40001688, Punkte in Wandnetzen 10062799
+   Stück 105.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Thalay Sagar             echt  6904 Modell  6904 
+2. Gipfel Meru Peak                echt  6660 Modell  6660 
+2. Gipfel Shivling                 echt  6543 Modell  6543 
+2. Gipfel Kamet                    echt  7756 Modell  7756 
+2. Gipfel Abi Gamin                echt  7355 Modell  7355 
+2. Gipfel Mana Peak                echt  7272 Modell  7272 
+2. Gipfel Nilkantha                echt  6596 Modell  6616 
+2. Gipfel Chaukhamba I             echt  7138 Modell  7138 
+2. Gipfel Kedar Dome               echt  6831 Modell  6831 
+2. Gipfel Bhagirathi I             echt  6856 Modell  6856 
+2. Gipfel Bhagirathi II            echt  6512 Modell  6512 
+2. Gipfel Bhagirathi III           echt  6454 Modell  6454 
+3. Routen 80 (belegt 0, teilweise 73, geschätzt 7, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 26, davon fehlerhaft 0
+4. Bekannte Lagerplätze 13, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 428 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 859, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 67 %
+8. Weitab große Felder: 10043, im Mittel 16113 m² (alle anderen Felder im Gelände von oben: 531888, im Mittel 3227 m²)
+9. Rand des Stücks 105.1: Randlinie mit 2044 Punkten, geschlossen ja | Randfelder 3418, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 161 (mit Namen 33, nach der Höhe benannt 128) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 128.8 MB
+FERTIG: ja

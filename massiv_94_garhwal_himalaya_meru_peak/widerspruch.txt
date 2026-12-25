@@ -1,0 +1,30 @@
+Widersprüche im Massiv 94, 715327 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    110  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 4049 (x 5013, y 6053) 3893 bis 3913 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 129989 (x 80991, y 16506) 5485 bis 5529 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 344818 (x 33030, y 35860) 3334 bis 3352 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 469536 (x 32314, y 22078) 5460 bis 5506 m, 48 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 706875 (x 28819, y 15915) 5782 bis 5826 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    320  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 775 (x 6810, y 3150) 3300 bis 3314 m, 45 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 41419 (x 16189, y 17367) 6282 bis 6328 m, 39 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 220400 (x 60350, y 36000) 2674 bis 2685 m, 45 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 501686 (x 24844, y 16824) 5541 bis 5590 m, 46 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 706846 (x 25523, y 14883) 6274 bis 6298 m, 63 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Nordostwand zum Südostgrat, niederländische Route (2003) geht zwischendurch 657 m bergab
+HINWEIS        Route Nordostgrat von Tibet (Anglo-Schweizer 1950) geht zwischendurch 231 m bergab
+HINWEIS        Route Westwand (Versuch 1983) geht zwischendurch 150 m bergab
+HINWEIS        Route Westgrat (indisch-französisch 1985) geht zwischendurch 235 m bergab
+HINWEIS        Route Gratroute von Süden (Smythe 1937) geht zwischendurch 152 m bergab
+HINWEIS        Route Westzugang zum Südwestgrat (Armee 1989) geht zwischendurch 152 m bergab
+HINWEIS        Route Ostseite über den Ost-Kamet-Gletscher (1995) geht zwischendurch 188 m bergab
+HINWEIS        Route Nordwand und Nordwestgrat (Versuch 1961) geht zwischendurch 159 m bergab
+HINWEIS        Route Westgrat (Moran 2000) geht zwischendurch 744 m bergab
+HINWEIS        Route Nordwand (Grenzpolizei 1974) geht zwischendurch 172 m bergab
+HINWEIS        Route Südwestwand Obscured Perception (USA 2017) geht zwischendurch 156 m bergab
+HINWEIS        Route Südwestwand (Bergschule Uttarkashi 1995) geht zwischendurch 159 m bergab
+HINWEIS        Route Nordwestgrat (Versuch 1995) geht zwischendurch 269 m bergab
+HINWEIS        Route Südgrat (Kirkus und Warren 1933) geht zwischendurch 194 m bergab
+HINWEIS        Route Südwestpfeiler, Schottenroute (1982) geht zwischendurch 218 m bergab
+WIDERSPRUCHSFREI: ja
