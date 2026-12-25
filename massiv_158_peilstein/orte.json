@@ -1,0 +1,30 @@
+[
+{
+"art": "gipfel",
+"name": "Peilstein",
+"x": 565.0,
+"y": 221.0,
+"z": 718.9,
+"feld": 67,
+"hoehe_echt": 718.9,
+"hoehe_modell": 719,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "huette",
+"name": "Peilsteinhaus",
+"x": 514.5,
+"y": 201.5,
+"z": 716,
+"feld": 42,
+"hoehe_echt": 716,
+"hoehe_modell": 714,
+"baujahr": null,
+"lager": null,
+"quelle": "https://www.bergsteigen.com/touren/klettern/cimone-und-vegetariersteig-peilstein/",
+"herkunft": "geschätzt"
+}
+]

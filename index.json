@@ -1529,6 +1529,17 @@
   "version": 1
  },
  {
+  "nr": 158,
+  "ordner": "massiv_158_peilstein",
+  "name": "Peilstein",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 304,
+  "routen": 10,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 159,
   "ordner": "massiv_159_pfaelzer_felsenland",
   "name": "Pfälzer Felsenland",
