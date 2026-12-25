@@ -561,6 +561,17 @@
   "version": 1
  },
  {
+  "nr": 62,
+  "ordner": "massiv_62_central_cairngorms",
+  "name": "Central Cairngorms",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 22971,
+  "routen": 12,
+  "mb": 7.1,
+  "version": 1
+ },
+ {
   "nr": 63,
   "ordner": "massiv_63_black_cuillin",
   "name": "Black Cuillin",
