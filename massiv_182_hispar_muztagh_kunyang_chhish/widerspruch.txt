@@ -1,0 +1,29 @@
+Widersprüche im Massiv 182, 369695 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     22  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 11824 (x 32810, y 26790) 5514 bis 5555 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 143756 (x 23810, y 1400) 3057 bis 3069 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 251549 (x 12346, y 28433) 4936 bis 4955 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 293480 (x 43973, y 26818) 4826 bis 4849 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 369278 (x 49943, y 38372) 5270 bis 5298 m, 74 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    136  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 173 (x 32533, y 20913) 4339 bis 4359 m, 41 Grad, Leichter Fels, Boden Moräne, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 75893 (x 22540, y 22645) 5505 bis 5585 m, 45 Grad, Randkluft, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 143679 (x 23796, y 1366) 3048 bis 3072 m, 47 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 269252 (x 40005, y 34160) 5738 bis 5763 m, 39 Grad, Felsgrat, Boden Firn, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 369666 (x 49835, y 37022) 5634 bis 5658 m, 83 Grad, Eiswand, Boden Firn, Fels 0, Eis 7, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Südostsattel und Südostgrat (Schweizer 1959), Versuch geht zwischendurch 279 m bergab
+HINWEIS        Route Von Süden über den Yazghil-Gletscher zum Gipfelgrat (Österreicher und Pakistani 1984, Erstbesteigung) geht zwischendurch 301 m bergab
+HINWEIS        Route Über den Sattel zum Yutmaru Sar und den Südgrat (Japaner und Pakistani 1984, zweite Besteigung) geht zwischendurch 222 m bergab
+HINWEIS        Route Langer Weg vom Kunyang-Gletscher über den oberen Yazghil (Japaner 1981), Versuch geht zwischendurch 1205 m bergab
+HINWEIS        Route Südostwand vom Yukshin-Gardan-Gletscher (Farrell und Jiduc 2015), Versuch geht zwischendurch 194 m bergab
+HINWEIS        Route Nordwestsporn zum Nordgrat (Briten 1988) geht zwischendurch 335 m bergab
+HINWEIS        Route Westgrat (Kazuo Tobita, Versuche bis 2003) geht zwischendurch 162 m bergab
+HINWEIS        Route Südgrat vom Hispar-Gletscher (Briten und Pakistaner 1962), Versuch geht zwischendurch 275 m bergab
+HINWEIS        Route Ganzer Südgrat (Japaner 1965), Versuch bis rund 7200 m geht zwischendurch 275 m bergab
+HINWEIS        Route Nordwand über den Malangutti-Gletscher (Briten 1998), Versuch geht zwischendurch 175 m bergab
+HINWEIS        Route Rampe durch die Südwand zum Südwestgrat (Österreicher 1964, Erstbesteigung) geht zwischendurch 532 m bergab
+HINWEIS        Route Ostgrat vom Sattel (Österreicher 1964), Versuch geht zwischendurch 182 m bergab
+HINWEIS        Route Nordwestgrat vom Trivor-Gletscher (Briten und Amerikaner 1960, Erstbesteigung) geht zwischendurch 162 m bergab
+HINWEIS        Route Vom Momhil-Gletscher über den Ostgrat des Momhil Sar zum Nordwestgrat (Japaner 1991, zweite Besteigung) geht zwischendurch 581 m bergab
+WIDERSPRUCHSFREI: ja

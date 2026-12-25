@@ -2607,6 +2607,17 @@
   "version": 1
  },
  {
+  "nr": 182,
+  "ordner": "massiv_182_hispar_muztagh_kunyang_chhish",
+  "name": "Hispar Muztagh, Kunyang Chhish",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 369695,
+  "routen": 45,
+  "mb": 58.7,
+  "version": 1
+ },
+ {
   "nr": 183,
   "ordner": "massiv_183_waddington_range",
   "name": "Waddington Range",
