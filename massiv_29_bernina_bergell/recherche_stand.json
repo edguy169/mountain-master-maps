@@ -1,0 +1,572 @@
+{
+"MM_NEU_BELLAVISTA_ABSTIEG": {
+"kopf": "1bfcf9a0dd08fa94",
+"linie": "ef127572eeec7088",
+"werte": "7149352fab6e019a"
+},
+"MM_NEU_BELLAVISTA_LEICHTESTER_WEG": {
+"kopf": "bdbdc4242f640e0f",
+"linie": "20487366bc0cc9f1",
+"werte": "7149352fab6e019a"
+},
+"MM_NEU_CRAST_AGUZZA_ABSTIEG": {
+"kopf": "1672e10c60ee6a95",
+"linie": "2c1997524efb9b7d",
+"werte": "0a715882af796c2f"
+},
+"MM_NEU_CRAST_AGUZZA_LEICHTESTER_WEG": {
+"kopf": "618dc71052fec729",
+"linie": "2c1997524efb9b7d",
+"werte": "0a715882af796c2f"
+},
+"MM_NEU_MONTE_DISGRAZIA_ABSTIEG": {
+"kopf": "3c275c56363580e3",
+"linie": "fcdd3211742ab689",
+"werte": "65df01b15f78625c"
+},
+"MM_NEU_MONTE_DISGRAZIA_CANALONE_SCHENATTI": {
+"kopf": "c7fa17c9c59601ef",
+"linie": "56cae78365e2d70c",
+"werte": "9e01c67aed48c0b7"
+},
+"MM_NEU_MONTE_DISGRAZIA_LEICHTESTER_WEG": {
+"kopf": "4a1e0e9d467938fd",
+"linie": "fcdd3211742ab689",
+"werte": "65df01b15f78625c"
+},
+"MM_NEU_MONTE_DISGRAZIA_NORDWAND_SCHENATTI": {
+"kopf": "5afab796cae0a4af",
+"linie": "3581a8fb12a81c93",
+"werte": "9290c8ec25703769"
+},
+"MM_NEU_MONTE_DISGRAZIA_SUEDWAND_DIRETTA": {
+"kopf": "7c24a82fd5c4b822",
+"linie": "a6d1df79d4557e3d",
+"werte": "819846bbb88575f9"
+},
+"MM_NEU_MONTE_DISGRAZIA_SUEDWESTGRAT_BARONI": {
+"kopf": "b43b2691ec435f2a",
+"linie": "04b404fc2804b3d5",
+"werte": "6d7884bc202dd236"
+},
+"MM_NEU_MONTE_DISGRAZIA_VIA_DEGLI_INGLESI": {
+"kopf": "7ec62108eb3c1a49",
+"linie": "0de861264ad1686c",
+"werte": "3cea6be6ecd55aad"
+},
+"MM_NEU_PIZ_BADILE_ABSTIEG": {
+"kopf": "9dcfd3fb630fe622",
+"linie": "1c3bc167476362f6",
+"werte": "42897c73931b0d8a"
+},
+"MM_NEU_PIZ_BADILE_BRAMANI_NORDWEST": {
+"kopf": "168d1b0ed8e0950c",
+"linie": "eb688855be787192",
+"werte": "54a2e61b1ba21c71"
+},
+"MM_NEU_PIZ_BADILE_CORTI_BATTAGLIA": {
+"kopf": "5665f43fa01a0218",
+"linie": "8b537c8b0fe4a622",
+"werte": "348ac848d3a922ca"
+},
+"MM_NEU_PIZ_BADILE_DIRITTO_D_AUTORE": {
+"kopf": "453e324864612ac7",
+"linie": "da5d2006ded37f39",
+"werte": "23208f6f85e329e1"
+},
+"MM_NEU_PIZ_BADILE_JUMAR_ISCARIOTA": {
+"kopf": "dcc36ed307158742",
+"linie": "0c979d466f336443",
+"werte": "41a94b0145cbf1b2"
+},
+"MM_NEU_PIZ_BADILE_LEICHTESTER_WEG": {
+"kopf": "c5d4592c99e0b692",
+"linie": "1c3bc167476362f6",
+"werte": "42897c73931b0d8a"
+},
+"MM_NEU_PIZ_BADILE_LINEA_BIANCA": {
+"kopf": "22ee8a1b13205f76",
+"linie": "eb1dcd4a00ef500a",
+"werte": "35e3d271b02a2b4c"
+},
+"MM_NEU_PIZ_BADILE_NEVERLAND": {
+"kopf": "ffc42a48b04fe086",
+"linie": "c62511eff5c4b540",
+"werte": "7c7293ac5a32332c"
+},
+"MM_NEU_PIZ_BADILE_RINGO_STAR": {
+"kopf": "013fcd8d1860c9a8",
+"linie": "931567dc8fb1ffac",
+"werte": "d2cf2756c70065ea"
+},
+"MM_NEU_PIZ_BADILE_VIA_DEI_FIORI": {
+"kopf": "c687b87307c63484",
+"linie": "c4698a8c95c2688a",
+"werte": "433a5ab971b9717d"
+},
+"MM_NEU_PIZ_BERNINA_ABSTIEG": {
+"kopf": "407c2a3014ad4a27",
+"linie": "fb0baeb0c8bb2ff7",
+"werte": "c3208323dc784b9b"
+},
+"MM_NEU_PIZ_BERNINA_LEICHTESTER_WEG": {
+"kopf": "9b81f5eb10afc126",
+"linie": "fb0baeb0c8bb2ff7",
+"werte": "c3208323dc784b9b"
+},
+"MM_NEU_PIZ_BERNINA_PORTA_ROSEG_GRAT": {
+"kopf": "60cfe460c8a7a682",
+"linie": "f218885e21c7539c",
+"werte": "6aa8bc25dca60cc3"
+},
+"MM_NEU_PIZ_BERNINA_SCERSCENSCHARTE": {
+"kopf": "cdd55c32d7e90212",
+"linie": "b616aceb2f946ce5",
+"werte": "710ad6f7153688f6"
+},
+"MM_NEU_PIZ_BERNINA_WESTWAND": {
+"kopf": "2951d28de17665b3",
+"linie": "d1b0f8b0422320f4",
+"werte": "0eee62dd232326cd"
+},
+"MM_NEU_PIZ_CENGALO_ABSTIEG": {
+"kopf": "e520884d1e9d9aed",
+"linie": "73edf7c397e8a10f",
+"werte": "02be131ce0b82f2b"
+},
+"MM_NEU_PIZ_CENGALO_BONACOSSA_POLVARA": {
+"kopf": "a27d0f4ee889fcb0",
+"linie": "98f489be99b16271",
+"werte": "541e82e6276a825a"
+},
+"MM_NEU_PIZ_CENGALO_BORGHESE": {
+"kopf": "a9eecd27b13fdcc5",
+"linie": "994c7ea1688d3d5f",
+"werte": "4a2dff54a14f5bc7"
+},
+"MM_NEU_PIZ_CENGALO_GUGIATTI_OSTWAND": {
+"kopf": "48f05db21a268a1a",
+"linie": "66c8d3cf5d223ca8",
+"werte": "27bd2dfe53c854c1"
+},
+"MM_NEU_PIZ_CENGALO_KASPER_KOCH": {
+"kopf": "ddfe840b1aeb24c8",
+"linie": "24ec1077b590d852",
+"werte": "aa844b00391d1f12"
+},
+"MM_NEU_PIZ_CENGALO_LEICHTESTER_WEG": {
+"kopf": "3fc8294a68a02547",
+"linie": "73edf7c397e8a10f",
+"werte": "02be131ce0b82f2b"
+},
+"MM_NEU_PIZ_CENGALO_SPIGOLO_VINCI": {
+"kopf": "3977ba31b67fba8f",
+"linie": "7fa24b915a613c18",
+"werte": "a98a221d389c895f"
+},
+"MM_NEU_PIZ_MORTERATSCH_ABSTIEG": {
+"kopf": "20c319a649befc16",
+"linie": "77f8ab3c758b5b1a",
+"werte": "d571ede8872ae282"
+},
+"MM_NEU_PIZ_MORTERATSCH_LEICHTESTER_WEG": {
+"kopf": "88c4bbcd111fd38c",
+"linie": "77f8ab3c758b5b1a",
+"werte": "d571ede8872ae282"
+},
+"MM_NEU_PIZ_MORTERATSCH_SUEDWESTGRAT": {
+"kopf": "381b218e50534c8a",
+"linie": "bd1b77d9c38c51bd",
+"werte": "faf266c527d10802"
+},
+"MM_NEU_PIZ_PALU_ABSTIEG": {
+"kopf": "8b4bcb47a9a9528d",
+"linie": "6ce17a4131109ac2",
+"werte": "57ae3498240b0265"
+},
+"MM_NEU_PIZ_PALU_COMINO": {
+"kopf": "97dd931fd64b89ae",
+"linie": "724c16669d587d7b",
+"werte": "fce18dfec61815b7"
+},
+"MM_NEU_PIZ_PALU_LEICHTESTER_WEG": {
+"kopf": "93cd5c5101434a25",
+"linie": "6ce17a4131109ac2",
+"werte": "57ae3498240b0265"
+},
+"MM_NEU_PIZ_PALU_NORDWESTWAND_CORTI": {
+"kopf": "b7380a0d4a5b0fc0",
+"linie": "3f1207173c9c6851",
+"werte": "bba5687f30662059"
+},
+"MM_NEU_PIZ_PALU_SORESINI": {
+"kopf": "2174ba1c00378b3e",
+"linie": "b13711fc30eb09e3",
+"werte": "d3a2c47f871bd084"
+},
+"MM_NEU_PIZ_ROSEG_ABSTIEG": {
+"kopf": "88de4bdcd4a66e63",
+"linie": "bef30e14f379b026",
+"werte": "5e6ca5136ca7fa32"
+},
+"MM_NEU_PIZ_ROSEG_DE_ANGELI": {
+"kopf": "711a5b295ef458c9",
+"linie": "4ed95192287da24e",
+"werte": "37ee267b5500a886"
+},
+"MM_NEU_PIZ_ROSEG_DIEMBERGER": {
+"kopf": "c425ffb478db5010",
+"linie": "b80c7eda3c46eda5",
+"werte": "8bcd816158f4704d"
+},
+"MM_NEU_PIZ_ROSEG_ENE_GRAT": {
+"kopf": "29dd281f9aff5ef2",
+"linie": "3472c85835b7660a",
+"werte": "98011570c282f0c0"
+},
+"MM_NEU_PIZ_ROSEG_LEICHTESTER_WEG": {
+"kopf": "0921c6fb135f3f19",
+"linie": "bef30e14f379b026",
+"werte": "5e6ca5136ca7fa32"
+},
+"MM_NEU_PIZ_ROSEG_MARINELLI_COULOIR": {
+"kopf": "15fb9aedb4a49caf",
+"linie": "83bbea3ff36888fa",
+"werte": "2b3010fc906b7623"
+},
+"MM_NEU_PIZ_ROSEG_SSO_GRAT": {
+"kopf": "48bf61a7fe86c9cd",
+"linie": "0ca6fb9346a0c209",
+"werte": "7aa7a7a80efdc146"
+},
+"MM_NEU_PIZ_SCERSCEN_ABSTIEG": {
+"kopf": "71a4a73f858d1281",
+"linie": "c9a16dfe4475e3f8",
+"werte": "9999c1cd87093c6e"
+},
+"MM_NEU_PIZ_SCERSCEN_LEICHTESTER_WEG": {
+"kopf": "832289ff19b59c4c",
+"linie": "92bb4c597303ef53",
+"werte": "9999c1cd87093c6e"
+},
+"MM_NEU_PIZ_SCERSCEN_NORDFLANKE": {
+"kopf": "31ebb7554921d295",
+"linie": "f6103c0cf9cd764e",
+"werte": "a00cbf2e7bb7d25c"
+},
+"MM_NEU_PIZ_SCERSCEN_NORDWESTWAND": {
+"kopf": "2c62684cf753e07c",
+"linie": "2a0db37f2e4cc991",
+"werte": "ce96cb36dae97e6a"
+},
+"MM_NEU_PIZ_SCERSCEN_SUEDWAND": {
+"kopf": "85f39637fd3de207",
+"linie": "61c3e5a5ff82c061",
+"werte": "de6ad06f545e43d9"
+},
+"MM_NEU_PIZ_SCERSCEN_SUEDWESTCOULOIR": {
+"kopf": "d553a3a7887eb2e9",
+"linie": "9c00947e81bd8b4a",
+"werte": "b5d390ccf6cfa570"
+},
+"MM_NEU_PIZ_ZUPO_ABSTIEG": {
+"kopf": "e217696e6bd7485b",
+"linie": "ef372fb7222291aa",
+"werte": "5af72cdf47924c85"
+},
+"MM_NEU_PIZ_ZUPO_LEICHTESTER_WEG": {
+"kopf": "48d8f2884bd83812",
+"linie": "ef372fb7222291aa",
+"werte": "5af72cdf47924c85"
+},
+"MM_NEU_PIZ_ZUPO_SUEDOSTGRAT": {
+"kopf": "9ac3111172d2558e",
+"linie": "830292ac541ae2aa",
+"werte": "aed1a5da4e22d28e"
+},
+"MM_NEU_PIZ_ZUPO_SUEDSPORN": {
+"kopf": "2f6fb14b57f3e0ca",
+"linie": "3b2445623db16840",
+"werte": "80cef4a2c4e90822"
+},
+"MM_NEU_PIZ_ZUPO_SUEDWAND": {
+"kopf": "6895c4dafa0e9a92",
+"linie": "d63a99a935d8f7ab",
+"werte": "f1f54251669a791e"
+},
+"ROUTE_BELLAVISTA_BELLAVISTA_TERRACE_TRAVERSE": {
+"kopf": "1cf8ed2e58c3dbca",
+"linie": "3e2379174ceb5bde",
+"werte": "11d0ec00beaa3331"
+},
+"ROUTE_CRAST_AGUZZA_EASTWEST_RIDGE_TRAVERSE": {
+"kopf": "d827e07c5e3b51af",
+"linie": "83161d03bd70c5a2",
+"werte": "53324165c6ed5d2b"
+},
+"ROUTE_CRAST_AGUZZA_EAST_RIDGE_FROM_FUORCLA_DA_L_ARGIENT_NORMAL_ROUTE": {
+"kopf": "ff0ce3da3dee9275",
+"linie": "d5ba61ddfa8acacf",
+"werte": "d1356d20b4e0dee3"
+},
+"ROUTE_CRAST_AGUZZA_WEST_RIDGE_FIRST_ASCENT_ROUTE": {
+"kopf": "30bd894ad0227288",
+"linie": "c1d99cc68cc5c58a",
+"werte": "0a715882af796c2f"
+},
+"ROUTE_MONTE_DISGRAZIA_NORTHEAST_RIDGE": {
+"kopf": "e32682039e11fceb",
+"linie": "fe6790d578e5409d",
+"werte": "57f58b3764c37f79"
+},
+"ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE": {
+"kopf": "37d09f3792b08424",
+"linie": "b622473a2d79dbc7",
+"werte": "65df01b15f78625c"
+},
+"ROUTE_PIZ_BADILE_AMORE_DI_VETRO": {
+"kopf": "cda4ddfdcf772df6",
+"linie": "0ac5e841982cd494",
+"werte": "04454fed801a88a5"
+},
+"ROUTE_PIZ_BADILE_ENE_SPUR_VIA_DEL_FRATELLO": {
+"kopf": "37067f429959b992",
+"linie": "1149cdfd8c425600",
+"werte": "25a1fcd160fc448a"
+},
+"ROUTE_PIZ_BADILE_HIROSHIMA": {
+"kopf": "93a80b3ad10e4bd3",
+"linie": "5525847a5fbff085",
+"werte": "8e6c1b201e6464c3"
+},
+"ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE": {
+"kopf": "a2fceb5fe4349840",
+"linie": "ecf6bffcbf5b011d",
+"werte": "16596e2d9d7b48b2"
+},
+"ROUTE_PIZ_BADILE_NORTHWEST_FACE_DE_ANGELIFRIGERIOREDAELLI": {
+"kopf": "c19f77cc3ce79564",
+"linie": "2f8654cc4fe7a458",
+"werte": "d30c9db88223d63a"
+},
+"ROUTE_PIZ_BADILE_NORTHWEST_FACE_PFEILER_DES_WASSERTROPFENS": {
+"kopf": "27c992434e346dc6",
+"linie": "496ce5030986a0d6",
+"werte": "ecfd557c874df987"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_ANOTHER_DAY_IN_PARADISE": {
+"kopf": "2fb44ae98d89057d",
+"linie": "0137596e265a3bfb",
+"werte": "beb7d6275e86a841"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_DIRETTA_DEL_POPOLO": {
+"kopf": "46c6467a9900766c",
+"linie": "2c268e61b2b578c2",
+"werte": "04fd023ff76260af"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_DIXAN": {
+"kopf": "7d1b258b6456a606",
+"linie": "5d8f67dabf09f6f3",
+"werte": "96eae039b049cc54"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_ENGLISH_ROUTE": {
+"kopf": "a86e8fbf5cee16b3",
+"linie": "fc1d1f3497a5bc7f",
+"werte": "a6183adf39b6b6af"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_ESTASI": {
+"kopf": "b5a978e9a30e47cf",
+"linie": "54025affb1e4eb96",
+"werte": "48707a3403d6c27b"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_FAVOLA_RIBELLE": {
+"kopf": "ed5ca24e2da57f03",
+"linie": "3a94b60e7ca0c95b",
+"werte": "2242c6db4605e51e"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_LA_STORIA_LUNGA": {
+"kopf": "ee270e3d07ba79f7",
+"linie": "6bb07855d350c843",
+"werte": "b97f8f08769184d5"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_MEMENTO_MORI": {
+"kopf": "280ed2047d2141db",
+"linie": "a2a709e4fc5ba3c0",
+"werte": "2d420bfae528b085"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_MOSCACIECA": {
+"kopf": "bd460d71e6713fc4",
+"linie": "86b391f49e6ba8e8",
+"werte": "221b4474b701335d"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_PANORAMICA": {
+"kopf": "a608c67dbfe5850d",
+"linie": "8cbfe46abeb080d7",
+"werte": "8a3b761179a794df"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_PETER_PAN": {
+"kopf": "0506981e1e55e4c7",
+"linie": "d5c0f45a02abf530",
+"werte": "1d4ef3ea7802b3d3"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_TUMITURBI": {
+"kopf": "bcf2f65f4aaf0ce8",
+"linie": "2a9f42b359b3cd43",
+"werte": "f634dca6c81612b6"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_VIA_BELICAKOLLER": {
+"kopf": "03bdaafa78013e08",
+"linie": "9c30ed84d31c712d",
+"werte": "8589043c145ca669"
+},
+"ROUTE_PIZ_BADILE_NORTH_FACE_VIA_NARDELLA": {
+"kopf": "acba2cf14c8fcd1f",
+"linie": "2e7e7dbcd9223846",
+"werte": "00e3f430de8ace5c"
+},
+"ROUTE_PIZ_BADILE_NORTH_RIDGE_NORDKANTE": {
+"kopf": "7345aac566bf91c3",
+"linie": "5e8b3799835f150c",
+"werte": "544818d6ec7819b9"
+},
+"ROUTE_PIZ_BADILE_SOUTHEAST_FACE_MOLTENI_ROUTE": {
+"kopf": "66e37c9841bd4cb2",
+"linie": "b045f5bdc0cb9005",
+"werte": "fbc5ec7cb4f1ad24"
+},
+"ROUTE_PIZ_BADILE_SOUTH_RIDGE_NORMAL_ROUTE": {
+"kopf": "9796a5580b4d46c6",
+"linie": "fec294f5fbb3fea4",
+"werte": "42897c73931b0d8a"
+},
+"ROUTE_PIZ_BERNINA_BIANCOGRAT": {
+"kopf": "4c47e2205859fae2",
+"linie": "f692aabf71a3a8ce",
+"werte": "b900feeb981a739f"
+},
+"ROUTE_PIZ_BERNINA_EAST_RIDGE": {
+"kopf": "d91be306990bfa30",
+"linie": "c7e35c414eb7fdb0",
+"werte": "4ba98b05ecb2db7a"
+},
+"ROUTE_PIZ_BERNINA_NORTHEAST_FACE": {
+"kopf": "083a197a2b323399",
+"linie": "23fc7154523d8586",
+"werte": "91896b61417be16c"
+},
+"ROUTE_PIZ_BERNINA_SPALLAGRAT_NORMAL_ROUTE": {
+"kopf": "447c2946f328c544",
+"linie": "7864a4cb040def89",
+"werte": "c3208323dc784b9b"
+},
+"ROUTE_PIZ_BERNINA_WEST_FACE": {
+"kopf": "59ed32519ba15a48",
+"linie": "9469239e1b67c9a7",
+"werte": "5bde2fd2044bffdb"
+},
+"ROUTE_PIZ_CENGALO_CENGALO_PASS_SOUTH_RIDGE_NORMAL_ROUTE": {
+"kopf": "17ea61d95ddcf415",
+"linie": "0db524b04fe016ac",
+"werte": "02be131ce0b82f2b"
+},
+"ROUTE_PIZ_CENGALO_NORTHWEST_PILLAR_GAISER_LEHMANN": {
+"kopf": "44aeabb9fa1a7714",
+"linie": "fc575907b4843474",
+"werte": "4cb17d729e17e2ee"
+},
+"ROUTE_PIZ_CENGALO_NORTHWEST_PILLAR_GUGIATTI": {
+"kopf": "7e0eca10b415d0e2",
+"linie": "34da78d109d3459f",
+"werte": "ff3fba85990d3995"
+},
+"ROUTE_PIZ_CENGALO_NORTH_COULOIR_CENGALO_BADILE_LINE": {
+"kopf": "c2816ef49a4732a7",
+"linie": "2499b2bfd893ae77",
+"werte": "9b83e7a105b8e91f"
+},
+"ROUTE_PIZ_CENGALO_NORTH_FACE_VIA_PLACCO": {
+"kopf": "e7c5608c72139462",
+"linie": "e0915efb8a038297",
+"werte": "e1d62bd7be414790"
+},
+"ROUTE_PIZ_MORTERATSCH_EAST_RIDGE": {
+"kopf": "6f0bb639ffc32038",
+"linie": "c3636361df4e7734",
+"werte": "f2c979939ce98235"
+},
+"ROUTE_PIZ_MORTERATSCH_NORMAL_ROUTE_FROM_CHAMANNA_BOVAL": {
+"kopf": "b4e96eead0fbe882",
+"linie": "4c3cae183ca056f5",
+"werte": "38b4a76fdce5613d"
+},
+"ROUTE_PIZ_PALUE_BUMILLER_CENTRAL_PILLAR": {
+"kopf": "c78497ae1954048f",
+"linie": "97c2d2104ab733c3",
+"werte": "2bf3a9d90b2c6ce6"
+},
+"ROUTE_PIZ_PALUE_CENTRAL_COULOIR": {
+"kopf": "90c4a3669b7e2424",
+"linie": "848fb663380c3802",
+"werte": "166bf31d5cacacfd"
+},
+"ROUTE_PIZ_PALUE_KUFFNER_EAST_PILLAR": {
+"kopf": "2c614bcd4446ca82",
+"linie": "b90ad24713c52e3c",
+"werte": "0ff2a4f61b339bdf"
+},
+"ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE": {
+"kopf": "2185cf4a7a67294e",
+"linie": "7305b573c7ee0b7f",
+"werte": "57ae3498240b0265"
+},
+"ROUTE_PIZ_PALUE_THREE_SUMMIT_TRAVERSE": {
+"kopf": "a624f289211602c1",
+"linie": "cf4d0ea24f485260",
+"werte": "8f65b8a1889d42c4"
+},
+"ROUTE_PIZ_PALUE_ZIPPERT_WEST_PILLAR": {
+"kopf": "227693b746b5e5e6",
+"linie": "e6eb6ee33f98511a",
+"werte": "9e2d1fdb0bfb61e9"
+},
+"ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE": {
+"kopf": "e9fbb2f31f35968e",
+"linie": "f4548d35cb1830f6",
+"werte": "5e6ca5136ca7fa32"
+},
+"ROUTE_PIZ_ROSEG_NORTH_FACE": {
+"kopf": "1c12a5172db5d8e8",
+"linie": "d7ef126dd9e92b10",
+"werte": "336d36d6763ef59b"
+},
+"ROUTE_PIZ_ROSEG_WEST_RIDGE": {
+"kopf": "5fd67e34f64a21f5",
+"linie": "00aad37fbb8abe8d",
+"werte": "17dd82affab2893d"
+},
+"ROUTE_PIZ_SCERSCEN_SCERSCEN_BERNINA_TRAVERSE": {
+"kopf": "a673aff5aa5e15cb",
+"linie": "d70a27af4ae905de",
+"werte": "143b8f2db9d624c6"
+},
+"ROUTE_PIZ_SCERSCEN_SOUTHWEST_RIDGE_NORMAL_ROUTE": {
+"kopf": "d453ba953cf2252a",
+"linie": "a9581b16d01cf715",
+"werte": "5a647a464df6186c"
+},
+"ROUTE_PIZ_SCERSCEN_VIA_NOPPA": {
+"kopf": "290ede574fedd43e",
+"linie": "e41cf01a5d905486",
+"werte": "6dae396d0b2145e9"
+},
+"ROUTE_PIZ_ZUP_NORMAL_ROUTE_FROM_FUORCLA_DAL_ZUP": {
+"kopf": "00847d29533ad166",
+"linie": "2ddbea660afa20df",
+"werte": "5af72cdf47924c85"
+},
+"ROUTE_PIZ_ZUP_NORTHWEST_RIDGE": {
+"kopf": "d6a0260d8c4048e4",
+"linie": "8e199e486f3e1d80",
+"werte": "e7ac0f47beb2edc3"
+}
+}

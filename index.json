@@ -335,10 +335,10 @@
   "name": "Bernina und Bergell",
   "art": "Massiv",
   "welle": 2,
-  "felder": 559147,
+  "felder": 559150,
   "routen": 114,
   "mb": 128.0,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 31,
