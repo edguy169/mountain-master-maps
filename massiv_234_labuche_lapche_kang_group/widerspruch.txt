@@ -1,0 +1,16 @@
+Widersprüche im Massiv 234, 33017 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 625 (x 4220, y 2770) 5932 bis 5964 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 1962 (x 4082, y 3410) 5904 bis 5938 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 21117 (x 6790, y 11820) 5503 bis 5541 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 26484 (x 5410, y 14040) 5467 bis 5484 m, 38 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 28821 (x 8606, y 15208) 5483 bis 5506 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     72  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1600 (x 4820, y 3220) 6467 bis 6482 m, 50 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 13579 (x 8096, y 8610) 7071 bis 7132 m, 48 Grad, Eiswand, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 18214 (x 7154, y 10331) 5726 bis 5771 m, 43 Grad, Firnhang, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 26706 (x 6846, y 14116) 5584 bis 5597 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 32816 (x 10226, y 6040) 6206 bis 6226 m, 70 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Nordwestflanke und Westgrat (Erstbesteigung 1987) geht zwischendurch 586 m bergab
+WIDERSPRUCHSFREI: ja

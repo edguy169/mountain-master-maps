@@ -3036,6 +3036,17 @@
   "version": 1
  },
  {
+  "nr": 234,
+  "ordner": "massiv_234_labuche_lapche_kang_group",
+  "name": "Labuche / Lapche Kang Group",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 33017,
+  "routen": 4,
+  "mb": 5.5,
+  "version": 1
+ },
+ {
   "nr": 235,
   "ordner": "massiv_235_meru_massif",
   "name": "Meru Massif",
