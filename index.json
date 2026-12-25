@@ -2354,6 +2354,17 @@
   "version": 1
  },
  {
+  "nr": 180,
+  "ordner": "massiv_180_central_hindu_kush_koh_i_marchech",
+  "name": "Central Hindu Kush, Koh-i-Marchech",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 230148,
+  "routen": 39,
+  "mb": 37.3,
+  "version": 1
+ },
+ {
   "nr": 181,
   "ordner": "massiv_181_central_volcanic_zone_llullaillaco",
   "name": "Central Volcanic Zone, Llullaillaco",

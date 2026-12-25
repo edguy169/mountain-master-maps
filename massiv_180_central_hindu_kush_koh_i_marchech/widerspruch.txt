@@ -1,0 +1,20 @@
+Widersprüche im Massiv 180, 230148 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     27  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 4252 (x 28675, y 10540) 4554 bis 4573 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 86787 (x 5712, y 24952) 5159 bis 5211 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 128122 (x 22516, y 31793) 3800 bis 3815 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 195901 (x 12441, y 14867) 4762 bis 4794 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 229864 (x 15582, y 25869) 4770 bis 4798 m, 76 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    187  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 6074 (x 21454, y 11084) 5295 bis 5346 m, 50 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 26018 (x 16466, y 14547) 6084 bis 6134 m, 36 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 109060 (x 24594, y 28539) 3347 bis 3415 m, 36 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 142785 (x 20190, y 3550) 4751 bis 4759 m, 33 Grad, Felsgrat, Boden Moräne, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 226373 (x 16222, y 33019) 5498 bis 5534 m, 69 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Westgrat vom Sattel (Amerikaner 1970) geht zwischendurch 183 m bergab
+HINWEIS        Route Südcouloir (Sproul und Tauber 1970) geht zwischendurch 162 m bergab
+HINWEIS        Route Nordwand (Universität Nottingham 1972) geht zwischendurch 214 m bergab
+HINWEIS        Route Zweites Couloir und Nordwestgrat (Erstbesteigung 1965) geht zwischendurch 246 m bergab
+HINWEIS        Route Westseite aus dem Parghisch-Tal (Bremer 1961) geht zwischendurch 173 m bergab
+WIDERSPRUCHSFREI: ja
