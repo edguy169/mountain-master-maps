@@ -20,7 +20,7 @@ HINWEIS        Route Südostgrat vom Biwatschny-Gletscher (Kustowski 1967) geht 
 HINWEIS        Route Östlicher Sporn (Budanow 1968) geht zwischendurch 544 m bergab
 HINWEIS        Route Nordostsporn vom Biwatschny (Woronin 1970) geht zwischendurch 544 m bergab
 HINWEIS        Route Überschreitung vom Pik Leningrad (Jefimow 1970) geht zwischendurch 921 m bergab
-HINWEIS        Route Überschreitung vom Pik Garmo (Kusmin 1969) geht zwischendurch 971 m bergab
+HINWEIS        Route Überschreitung vom Pik Garmo (Kusmin 1969) geht zwischendurch 1101 m bergab
 HINWEIS        Route Von Norden auf das Plateau, rechts des Trampolingletschers (Getman 1971) geht zwischendurch 388 m bergab
 HINWEIS        Route Nordsporn über den Pik Kirow (Kaspirowitsch 1973) geht zwischendurch 634 m bergab
 HINWEIS        Route Überschreitung vom Pik Kalinin (Boschukow 1974) geht zwischendurch 813 m bergab
