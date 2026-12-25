@@ -2750,6 +2750,17 @@
   "version": 1
  },
  {
+  "nr": 211,
+  "ordner": "massiv_211_meili_snow_mountains",
+  "name": "Meili Snow Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 135631,
+  "routen": 7,
+  "mb": 18.1,
+  "version": 1
+ },
+ {
   "nr": 215,
   "ordner": "massiv_215_trans_alay_range",
   "name": "Trans-Alay Range",

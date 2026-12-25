@@ -1,0 +1,18 @@
+Widersprüche im Massiv 211, 135631 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     11  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 5141 (x 17715, y 9122) 4050 bis 4095 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 43403 (x 23436, y 16122) 4085 bis 4126 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 86683 (x 22840, y 26419) 4641 bis 4688 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 93466 (x 22025, y 28581) 4267 bis 4307 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 115957 (x 3268, y 7796) 4345 bis 4372 m, 38 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     62  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2639 (x 11810, y 8530) 5513 bis 5531 m, 51 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 31985 (x 16109, y 13893) 5120 bis 5182 m, 14 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 55453 (x 18393, y 18223) 4949 bis 4973 m, 47 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 125390 (x 7138, y 10904) 4435 bis 4451 m, 36 Grad, Leichter Fels, Boden Moräne, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 134642 (x 9365, y 9678) 5446 bis 5478 m, 66 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Mingyong-Gletscher und Nordostgrat (Versuch 1990/91) geht zwischendurch 207 m bergab
+HINWEIS        Route Ostseite (amerikanische Versuche 1988 und 1989) geht zwischendurch 196 m bergab
+HINWEIS        Route Flanke zum Grat (amerikanischer Versuch 1993) geht zwischendurch 207 m bergab
+WIDERSPRUCHSFREI: ja
