@@ -1,0 +1,19 @@
+Widersprüche im Massiv 209, 110210 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     11  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1994 (x 13796, y 4137) 4622 bis 4664 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 13087 (x 16881, y 6646) 4925 bis 4968 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 42434 (x 2580, y 11190) 4265 bis 4280 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 47462 (x 2865, y 11810) 4217 bis 4237 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 99168 (x 11740, y 22680) 4577 bis 4587 m, 39 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    145  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1559 (x 15703, y 3868) 4061 bis 4075 m, 13 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 53680 (x 20335, y 12550) 3794 bis 3809 m, 36 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 73211 (x 14132, y 15354) 6079 bis 6152 m, 37 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 87989 (x 8945, y 18585) 3977 bis 3998 m, 37 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 109836 (x 9506, y 14725) 4918 bis 4946 m, 73 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Westgrat (Spanier 1985) geht zwischendurch 786 m bergab
+HINWEIS        Route Südwestwand (Bros und Anglés 1985) geht zwischendurch 396 m bergab
+HINWEIS        Route Nordostgrat über Rani Himal (1990) geht zwischendurch 181 m bergab
+HINWEIS        Route Westgrat über den Firnkopf (Österreicher 1954, Versuch) geht zwischendurch 514 m bergab
+WIDERSPRUCHSFREI: ja

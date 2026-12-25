@@ -2926,6 +2926,17 @@
   "version": 1
  },
  {
+  "nr": 209,
+  "ordner": "massiv_209_gurans_himal_saipal",
+  "name": "Gurans Himal, Saipal",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 110210,
+  "routen": 8,
+  "mb": 15.4,
+  "version": 1
+ },
+ {
   "nr": 211,
   "ordner": "massiv_211_meili_snow_mountains",
   "name": "Meili Snow Mountains",
