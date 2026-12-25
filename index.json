@@ -2420,6 +2420,17 @@
   "version": 1
  },
  {
+  "nr": 188,
+  "ordner": "massiv_188_wind_river_range_gannett_peak",
+  "name": "Wind River Range, Gannett Peak",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 25540,
+  "routen": 10,
+  "mb": 8.9,
+  "version": 1
+ },
+ {
   "nr": 191,
   "ordner": "massiv_191_rwenzori",
   "name": "Rwenzori",
