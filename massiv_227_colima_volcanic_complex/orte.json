@@ -1,0 +1,48 @@
+[
+{
+"art": "gipfel",
+"name": "Nevado de Colima",
+"x": 7260.0,
+"y": 7915.0,
+"z": 4260,
+"feld": 13470,
+"hoehe_echt": 4260,
+"hoehe_modell": 4260,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "ort",
+"name": "La Joya",
+"x": 8588.3,
+"y": 6583.9,
+"z": 3500,
+"feld": 8825,
+"hoehe_echt": 3500,
+"hoehe_modell": 3491,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://summitpost.org/ruta-normal-normal-route/157168",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 3.886",
+"x": 6465.0,
+"y": 5335.0,
+"z": 3886,
+"feld": 4937,
+"hoehe_echt": 3886,
+"hoehe_modell": 3886,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_NEVADA_NEVADO_DE_COLIMA",
+"schartenhoehe": 133,
+"hoehe_karte": null
+}
+]

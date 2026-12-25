@@ -2068,6 +2068,17 @@
   "version": 1
  },
  {
+  "nr": 227,
+  "ordner": "massiv_227_colima_volcanic_complex",
+  "name": "Colima Volcanic Complex",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 20869,
+  "routen": 7,
+  "mb": 6.1,
+  "version": 1
+ },
+ {
   "nr": 233,
   "ordner": "massiv_233_jayawijaya_mountains_puncak_mandala",
   "name": "Jayawijaya Mountains, Puncak Mandala",
