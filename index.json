@@ -2216,10 +2216,10 @@
   "name": "Peak District",
   "art": "Klettergarten",
   "welle": 3,
-  "felder": 721,
+  "felder": 618,
   "routen": 36,
-  "mb": 1.6,
-  "version": 1
+  "mb": 2.1,
+  "version": 2
  },
  {
   "nr": 158,

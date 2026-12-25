@@ -5,18 +5,15 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | Was | Wert |
 |---|---|
 | Fläche | 0,3 km² |
-| Felder | 721, davon 419 im Gelände |
+| Felder | 618, davon 524 im Gelände |
 | Routen | 32 mit eigener Linie, dazu 4 Verweise |
 | Nebengipfel | 0 |
-| Datenmenge | 1,9 MB |
+| Datenmenge | 2,1 MB |
 
 ## Routen je Berg
 
 | Berg | Routen |
 |---|---|
-| Curbar Edge | 11 |
-| Froggatt Edge | 11 |
-| Stanage Edge | 10 |
 
 ## Gefahren, Anteil der Felder mit Stufe 0 / 1 / 2 / 3
 
@@ -29,10 +26,9 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 ## Geschätzt oder vereinfacht
 
 - **Wegpunkte.** 0 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
-- Für diese Gegend waren keine genauen Höhen zu bekommen. Die Felskanten sind deshalb nachgebaut. Wo sie verlaufen, stammt aus der Landkarte, ihre Höhe aus der Recherche. Form und Rückseite sind geschätzt.
-- Die Höhen über dem Meer kommen aus groben Höhendaten und können um einige Meter abweichen.
+- Die Höhen sind ein Laserscan mit 1 m (über Mapterhorn). Dächer und Überhänge zeigt er nicht, dort sind die Wände etwas zu flach.
 - In Froggatt lagen alle Routen der Recherche rund 100 bis 250 m zu weit nördlich. Drei Felsen stehen mit Namen in der Landkarte, die übrigen Routen sind dazwischen in ihrer Reihenfolge verteilt.
 - In Curbar und Stanage sind die Einstiege auf die Felskante der Landkarte geschoben. Die Linien in der Wand sind geschätzt.
 - Old Friends in Stanage ist ohne Linie, weil die Recherche keinen Verlauf nennt.
 - Die leichten Wege und Abstiege hinter den Kanten sind geschätzt.
-- Viele Wände sind mit 22 bis 34 m zu hoch, in Wirklichkeit sind es 10 bis 25 m, weil es nur grobe Höhen gab. Mit den feinen englischen Höhen sollte die Karte neu gebaut werden.
+- Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.
