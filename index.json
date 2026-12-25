@@ -2651,6 +2651,17 @@
   "version": 1
  },
  {
+  "nr": 206,
+  "ordner": "massiv_206_pirin",
+  "name": "Pirin",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 29941,
+  "routen": 17,
+  "mb": 8.7,
+  "version": 1
+ },
+ {
   "nr": 207,
   "ordner": "massiv_207_shakhdara_range",
   "name": "Shakhdara Range",

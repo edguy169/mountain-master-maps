@@ -1,0 +1,13 @@
+Widersprüche im Massiv 206, 29941 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 21360 (x 9431, y 11090) 2492 bis 2541 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     37  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1078 (x 9380, y 3245) 1873 bis 1879 m, 45 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 9028 (x 9396, y 6784) 2604 bis 2645 m, 41 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 14011 (x 10040, y 8610) 2678 bis 2730 m, 45 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 23665 (x 7579, y 11979) 2331 bis 2352 m, 46 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 29938 (x 6811, y 5463) 2530 bis 2558 m, 66 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Über die Premkata-Scharte und den Nordgrat geht zwischendurch 177 m bergab
+HINWEIS        Route Überschreitung Koncheto, Kutelo, Vihren geht zwischendurch 268 m bergab
+WIDERSPRUCHSFREI: ja
