@@ -1,4 +1,4 @@
-1. Felder 68745, Punkte im Gelände 17895492, Punkte in Wandnetzen 1051352
+1. Felder 69131, Punkte im Gelände 17895492, Punkte in Wandnetzen 1051352
    Stück 78.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel Grand Teton              echt  4199 Modell  4197 
@@ -10,8 +10,8 @@
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
    Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 25 in selbst gefundenen | Löcher: 0 und 1
    Bilder von vorn für selbst gefundene Wände: 89, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 68 %
-8. Weitab große Felder: 808, im Mittel 21882 m² (alle anderen Felder im Gelände von oben: 48487, im Mittel 2498 m²)
-9. Rand des Stücks 78.1: Randlinie mit 427 Punkten, geschlossen ja | Randfelder 560, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+8. Weitab große Felder: 839, im Mittel 21387 m² (alle anderen Felder im Gelände von oben: 48842, im Mittel 2474 m²)
+9. Rand des Stücks 78.1: Randlinie mit 427 Punkten, geschlossen ja | Randfelder 551, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 46 (mit Namen 43, nach der Höhe benannt 3) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 21.0 MB
+6. Datenmenge 21.1 MB
 FERTIG: ja

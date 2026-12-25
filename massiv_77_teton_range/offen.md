@@ -5,10 +5,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | Was | Wert |
 |---|---|
 | Fläche | 119,1 km² |
-| Felder | 68.745, davon 49.295 im Gelände |
+| Felder | 69.131, davon 49.681 im Gelände |
 | Routen | 28 mit eigener Linie, dazu 6 Verweise |
 | Nebengipfel | 46 |
-| Datenmenge | 21,0 MB |
+| Datenmenge | 21,1 MB |
 
 ## Routen je Berg
 
@@ -22,10 +22,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 78,6 % / 17,7 % / 3,4 % / 0,3 % |
-| Steinschlag | 95,8 % / 3,6 % / 0,5 % / 0,1 % |
+| Lawinen | 78,9 % / 17,4 % / 3,4 % / 0,3 % |
+| Steinschlag | 79,1 % / 15,7 % / 4,0 % / 1,2 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
-| Spalten auf Gletscher | 24,6 % / 5,3 % / 70,1 % / 0,0 % |
+| Spalten auf Gletscher | 24,3 % / 5,2 % / 70,4 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
 
@@ -34,6 +34,6 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - **Wegpunkte.** 0 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
 - Grenze: Die Karte umfasst den hohen Kamm vom South Teton bis Mount Moran mit dem Ostfuß bis ans flache Tal, 119 km² statt der geschätzten 226 km² in der Liste. Das ebene Jackson Hole ist weggelassen.
 - Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.
-- Gestein: Gneis, dazu Granit um Mount Owen und Mount Moran nach der Recherche. Die Umrisse und die Festigkeit fest sind geschätzt. Der schwarze Basaltgang und der Sandstein auf dem Gipfel des Mount Moran sind nicht getrennt.
+- Gestein: Gneis, dazu Granit um Mount Owen und Mount Moran nach der Recherche. Die Umrisse sind geschätzt, die Festigkeit folgt der Recherche. Der schwarze Basaltgang und der Sandstein auf dem Gipfel des Mount Moran sind nicht getrennt.
 - Baumgrenze 2950 m und Schneegrenze 3400 m sind geschätzt.
 - Underhill Ridge und Petzoldt Ridge am Grand Teton: Das Programm legte beide in die Rinne der Owen-Spalding Route, deshalb gelten hier die Lagen der Recherche an der Südostseite.
