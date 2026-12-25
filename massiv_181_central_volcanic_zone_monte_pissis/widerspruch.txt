@@ -1,0 +1,13 @@
+Widersprüche im Massiv 181, 42058 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 27802 (x 23314, y 39738) 5702 bis 5734 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     81  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1608 (x 21141, y 20979) 5504 bis 5568 m, 18 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 1
+             Feld 3874 (x 17710, y 23857) 6455 bis 6484 m, 29 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 10489 (x 22177, y 52848) 6613 bis 6622 m, 39 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 26968 (x 17243, y 27808) 5408 bis 5429 m, 30 Grad, Firnhang, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 41056 (x 23392, y 27197) 5735 bis 5742 m, 9 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+HINWEIS        Route Nordnordwestwand (Bruti 2004) geht zwischendurch 273 m bergab
+HINWEIS        Route Südwand der Italiener (1990) geht zwischendurch 213 m bergab
+WIDERSPRUCHSFREI: ja

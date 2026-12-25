@@ -2377,6 +2377,17 @@
  },
  {
   "nr": 181,
+  "ordner": "massiv_181_central_volcanic_zone_monte_pissis",
+  "name": "Central Volcanic Zone, Monte Pissis",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 42058,
+  "routen": 19,
+  "mb": 18.2,
+  "version": 1
+ },
+ {
+  "nr": 181,
   "ordner": "massiv_181_central_volcanic_zone_ojos_del_salado",
   "name": "Central Volcanic Zone, Ojos del Salado",
   "art": "Massiv",
