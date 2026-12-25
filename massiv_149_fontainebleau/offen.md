@@ -14,6 +14,7 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Berg | Routen |
 |---|---|
+| Cuvier und Trois Pignons | 11 |
 
 ## Gefahren, Anteil der Felder mit Stufe 0 / 1 / 2 / 3
 

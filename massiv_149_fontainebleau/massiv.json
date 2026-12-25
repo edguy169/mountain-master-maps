@@ -741,40 +741,40 @@
  "felder_gelaende": 340,
  "routen": 12,
  "bau": {
-  "sekunden": 19,
-  "speicher_mb": 178,
+  "sekunden": 49,
+  "speicher_mb": 181,
   "einheiten": [
    {
     "nr": 1,
     "n0": 86,
     "nf": 103,
     "nw": 6,
-    "sekunden": 11,
-    "speicher_mb": 178
+    "sekunden": 26,
+    "speicher_mb": 181
    },
    {
     "nr": 2,
     "n0": 61,
     "nf": 67,
     "nw": 2,
-    "sekunden": 1,
-    "speicher_mb": 172
+    "sekunden": 8,
+    "speicher_mb": 173
    },
    {
     "nr": 3,
     "n0": 48,
     "nf": 51,
     "nw": 1,
-    "sekunden": 1,
-    "speicher_mb": 167
+    "sekunden": 3,
+    "speicher_mb": 168
    },
    {
     "nr": 4,
     "n0": 76,
     "nf": 80,
     "nw": 1,
-    "sekunden": 1,
-    "speicher_mb": 171
+    "sekunden": 4,
+    "speicher_mb": 174
    },
    {
     "nr": 5,

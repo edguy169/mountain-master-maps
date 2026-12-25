@@ -1,4 +1,4 @@
-1. Felder 370, Punkte im Gelände 20527182, Punkte in Wandnetzen 33186
+1. Felder 370, Punkte im Gelände 20527182, Punkte in Wandnetzen 33148
    Stück 184.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel Block des Angle Allain   echt   131 Modell   131 

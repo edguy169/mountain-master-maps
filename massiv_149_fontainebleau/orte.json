@@ -26,33 +26,5 @@
 "lager": null,
 "quelle": "Massivliste",
 "herkunft": "belegt"
-},
-{
-"art": "markant",
-"name": "95.2",
-"x": 914.5,
-"y": 7019.2,
-"z": 89,
-"feld": 182,
-"hoehe_echt": 89,
-"hoehe_modell": 88,
-"baujahr": null,
-"lager": null,
-"quelle": "https://www.harasdelafontaine.com/en/cottage-rock-climbing-fontainebleau",
-"herkunft": "geschätzt"
-},
-{
-"art": "markant",
-"name": "Cul de Chien",
-"x": 425.8,
-"y": 8047.6,
-"z": 80,
-"feld": 213,
-"hoehe_echt": 80,
-"hoehe_modell": 79,
-"baujahr": null,
-"lager": null,
-"quelle": "https://climbingaway.fr/en/climbing-areas/fontainebleau-les-trois-pignons-le-cul-de-chien",
-"herkunft": "geschätzt"
 }
 ]
