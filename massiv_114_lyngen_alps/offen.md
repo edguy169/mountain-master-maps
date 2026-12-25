@@ -4,11 +4,11 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Was | Wert |
 |---|---|
-| Fläche | 183,7 km² |
-| Felder | 53.753, davon 43.693 im Gelände |
+| Fläche | 185,7 km² |
+| Felder | 54.650, davon 44.484 im Gelände |
 | Routen | 6 mit eigener Linie, dazu 2 Verweise |
 | Nebengipfel | 15 |
-| Datenmenge | 18,1 MB |
+| Datenmenge | 18,3 MB |
 
 ## Routen je Berg
 
@@ -20,10 +20,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 68,9 % / 27,2 % / 3,8 % / 0,2 % |
-| Steinschlag | 79,6 % / 16,3 % / 3,4 % / 0,7 % |
-| Eisschlag | 94,1 % / 3,3 % / 2,1 % / 0,4 % |
-| Spalten auf Gletscher | 97,6 % / 2,0 % / 0,3 % / 0,0 % |
+| Lawinen | 69,2 % / 26,8 % / 3,8 % / 0,2 % |
+| Steinschlag | 79,7 % / 16,2 % / 3,4 % / 0,7 % |
+| Eisschlag | 94,2 % / 3,2 % / 2,1 % / 0,5 % |
+| Spalten auf Gletscher | 97,6 % / 2,1 % / 0,3 % / 0,1 % |
 
 ## Geschätzt oder vereinfacht
 
@@ -33,3 +33,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Das Stück hat 184 km² statt 113 km² in der Liste, weil die Routen von der Holmbukta im Westen, aus dem Lyngsdalen im Osten und von Norden über den Fornesbreen alle hineinpassen müssen.
 - Die Route von Norden über den Fornesbreen und der Anfang der Südostwand laufen auf dem Gletscher als gerade Striche.
 - Gabbro mit Festigkeit 1. Baumgrenze 400 m und Schneegrenze 1100 m sind geschätzt. Am Fjord kommen die Höhen aus dem arktischen Netz, zwei kleine Löcher wurden gefüllt.
+- Version 2. Die Route über den Fugledalsbreen geht am Ufer des Sees im Fugledalen entlang. Übrig sind zwei einzelne Querungen von Bächen. Geschätzt.
