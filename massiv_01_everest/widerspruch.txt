@@ -12,7 +12,7 @@ HINWEIS    747  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 204064 (x 17416, y 30564) 5686 bis 5749 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 394293 (x 8972, y 21837) 4910 bis 4939 m, 35 Grad, Steiles und dünnes Eis, Boden Wald, Fels 2, Eis 5, Griffe 4, Haken 0, Lager 0
              Feld 601851 (x 53678, y 27447) 4798 bis 4846 m, 75 Grad, Eiswand, Boden Eis, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
-HINWEIS        Route Westwand des Nordsattels, Nordwestwand und Nordgrat zum Nordgipfel (Tschechen 1994, Zuordnung zum Eintrag West Col / Northwest Ridge) geht zwischendurch 736 m bergab
+HINWEIS        Route Westwand des Nordsattels, Nordwestwand und Nordgrat zum Nordgipfel (Tschechen 1994) geht zwischendurch 736 m bergab
 HINWEIS        Route Nordgrat von Westen über die Kopfwand zum Nordsattel (Versuch der Amerikaner 1980, Nordgipfel nicht erreicht) geht zwischendurch 523 m bergab
 HINWEIS        Route Nordwestwand zum Nordgipfel (Niederländer 1983, Erstbesteigung des Nordgipfels) geht zwischendurch 559 m bergab
 HINWEIS        Route Ciao Patrick: Nordwestwand und Nordgrat zum Nordgipfel (Moro, Tassi, Urubko 2004) geht zwischendurch 501 m bergab
@@ -40,9 +40,9 @@ HINWEIS        Route Westpfeiler in der Westwand, Abstieg über den Südostgrat 
 HINWEIS        Route Heavenly Trap: Westwand links vom russischen Pfeiler (Holeček und Groh 2021) geht zwischendurch 240 m bergab
 HINWEIS        Route Nordpfeiler "Into the Light" (DeTray und Griffin, November 2015), nur bis zum Gipfelplateau geht zwischendurch 398 m bergab
 HINWEIS        Route Normalroute von Norden (Erstbesteigung 1953): von Khare über den Mera La und das Hochlager zum Zentralgipfel geht zwischendurch 461 m bergab
-HINWEIS        Route Nordgipfel (Mera North) über die Gletscherhänge im Norden, Franzosen 1973: Weg nur dem Namen nach belegt geht zwischendurch 461 m bergab
+HINWEIS        Route Nordgipfel (Mera North) über die Gletscherhänge im Norden, Franzosen 1973 geht zwischendurch 461 m bergab
 HINWEIS        Route Südwestgrat von Norden (Erstbesteigung 1935): vom Rongbuk-Tal über den West-Rongbuk-Gletscher zum Sattel zwischen Pumori und Lingtren und über den Südwestgrat zum Gipfel geht zwischendurch 247 m bergab
-HINWEIS        Route Nordwand (nur der Name ist belegt, Verlauf geschätzt) geht zwischendurch 247 m bergab
+HINWEIS        Route Nordwand geht zwischendurch 247 m bergab
 HINWEIS        Route Südostwand und Nordostgrat (Erstbesteigung 1962, Lenser) geht zwischendurch 205 m bergab
 HINWEIS        Route Leichtester Weg: Südostrippe und Ostgrat (Normalroute heute) geht zwischendurch 205 m bergab
 HINWEIS        Route Westwand (Japaner 1974, Alpine Club Unpo) geht zwischendurch 160 m bergab
