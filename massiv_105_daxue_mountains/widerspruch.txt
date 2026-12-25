@@ -1,0 +1,28 @@
+Widersprüche im Massiv 105, 550538 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     52  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 8485 (x 13567, y 23627) 4592 bis 4608 m, 38 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 94363 (x 24495, y 25385) 4970 bis 4989 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 239419 (x 5688, y 47468) 4414 bis 4444 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 413529 (x 34198, y 36858) 1911 bis 1936 m, 39 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 545914 (x 22472, y 35319) 4114 bis 4146 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    260  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 15990 (x 13686, y 25783) 5094 bis 5110 m, 37 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 33598 (x 11321, y 31310) 5560 bis 5599 m, 45 Grad, Firnhang, Boden Firn, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
+             Feld 236619 (x 15463, y 46943) 7023 bis 7095 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 382814 (x 20497, y 32574) 4667 bis 4714 m, 47 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 1, Haken 0, Lager 0
+             Feld 547291 (x 18568, y 31794) 6390 bis 6442 m, 65 Grad, Raueis und Eispilz, Boden Fels, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Schrägrinne und Südwestgrat (Erstbesteigung 2003) geht zwischendurch 483 m bergab
+HINWEIS        Route Westwand: Zentralcouloir (2010) geht zwischendurch 483 m bergab
+HINWEIS        Route Westwand rechts: Black Wolves and Blue Poppies (2011) geht zwischendurch 483 m bergab
+HINWEIS        Route Westwand links: Tcheu c'te Panthère (2019) geht zwischendurch 483 m bergab
+HINWEIS        Route Ostwand (Russen 2011) geht zwischendurch 491 m bergab
+HINWEIS        Route Versuch Nordostgrat (2011, bis 6100 m) geht zwischendurch 496 m bergab
+HINWEIS        Route Versuch rechte Westwand (Franzosen 2010) geht zwischendurch 483 m bergab
+HINWEIS        Route Versuch rechte Westwand (Tschechen 2017) geht zwischendurch 483 m bergab
+HINWEIS        Route Nordwand, Mittelrippe: Remember Chris (2011) geht zwischendurch 355 m bergab
+HINWEIS        Route Nordwand: Zweiter Atem, 第二呼吸 (2025) geht zwischendurch 264 m bergab
+HINWEIS        Route Nordostgrat vom Hailuogou-Gletscher (Koreaner 1998) geht zwischendurch 248 m bergab
+HINWEIS        Route Nordsporn und Nordostgrat (Wuwei) geht zwischendurch 178 m bergab
+HINWEIS        Route Westgipfel 6296 m, Nordwestwand: Good-bye Happiness (2020) geht zwischendurch 361 m bergab
+WIDERSPRUCHSFREI: ja

@@ -1331,6 +1331,17 @@
   "version": 1
  },
  {
+  "nr": 105,
+  "ordner": "massiv_105_daxue_mountains",
+  "name": "Daxue Mountains",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 550538,
+  "routen": 49,
+  "mb": 65.3,
+  "version": 1
+ },
+ {
   "nr": 106,
   "ordner": "massiv_106_qionglai_mountains",
   "name": "Qionglai Mountains",
