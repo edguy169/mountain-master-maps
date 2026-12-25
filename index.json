@@ -803,6 +803,17 @@
   "version": 1
  },
  {
+  "nr": 90,
+  "ordner": "massiv_90_drakensberg_mont_aux_sources",
+  "name": "Drakensberg, Mont-aux-Sources",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24254,
+  "routen": 6,
+  "mb": 8.2,
+  "version": 1
+ },
+ {
   "nr": 91,
   "ordner": "massiv_91_tafelberg_bei_kapstadt",
   "name": "Tafelberg bei Kapstadt",
