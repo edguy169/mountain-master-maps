@@ -1529,6 +1529,17 @@
   "version": 1
  },
  {
+  "nr": 135,
+  "ordner": "massiv_135_verdon_gorge",
+  "name": "Verdon Gorge",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 26998,
+  "routen": 10,
+  "mb": 8.6,
+  "version": 1
+ },
+ {
   "nr": 136,
   "ordner": "massiv_136_mount_piddington",
   "name": "Mount Piddington",
