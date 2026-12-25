@@ -15,7 +15,7 @@
 },
 {
 "art": "lager",
-"name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+"name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß)",
 "x": 12832.8,
 "y": 8088.8,
 "z": 2500,
@@ -30,7 +30,7 @@
 },
 {
 "art": "lager",
-"name": "Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)",
+"name": "Lager I auf 7.000 Fuß an der Nordwestseite",
 "x": 5600.0,
 "y": 10990.0,
 "z": 2134,
@@ -60,7 +60,7 @@
 },
 {
 "art": "markant",
-"name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)",
+"name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats",
 "x": 7797.2,
 "y": 13027.0,
 "z": 2926,
