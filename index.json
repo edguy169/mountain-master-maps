@@ -1430,6 +1430,17 @@
   "version": 1
  },
  {
+  "nr": 117,
+  "ordner": "massiv_117_kebnekaise_massif",
+  "name": "Kebnekaise Massif",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 26924,
+  "routen": 7,
+  "mb": 8.8,
+  "version": 1
+ },
+ {
   "nr": 118,
   "ordner": "massiv_118_nordland_mountains",
   "name": "Nordland Mountains",
