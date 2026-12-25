@@ -3234,6 +3234,17 @@
   "version": 1
  },
  {
+  "nr": 246,
+  "ordner": "massiv_246_royal_society_range",
+  "name": "Royal Society Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 42410,
+  "routen": 5,
+  "mb": 11.1,
+  "version": 1
+ },
+ {
   "nr": 247,
   "ordner": "massiv_247_schweizerland",
   "name": "Schweizerland",
