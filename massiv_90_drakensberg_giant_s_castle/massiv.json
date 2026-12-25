@@ -1,0 +1,913 @@
+{
+ "format": 1,
+ "nr": 90,
+ "name": "Drakensberg, Giant's Castle",
+ "ordner": "massiv_90_drakensberg_giant_s_castle",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32735,
+ "ursprung": [
+  712503.5,
+  6758096.5
+ ],
+ "groesse": [
+  35777.0,
+  37058.0
+ ],
+ "zmin": 1701.1119384765625,
+ "zmax": 3482.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 275,
+ "baumgrenze": 1600,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 7.0,
+  "nx": 5112,
+  "ny": 5295
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1240.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 56.0,
+    "nx": 639,
+    "ny": 662
+   },
+   {
+    "stufe": 1,
+    "res": 28.0,
+    "nx": 1278,
+    "ny": 1324
+   },
+   {
+    "stufe": 2,
+    "res": 14.0,
+    "nx": 2556,
+    "ny": 2648
+   },
+   {
+    "stufe": 3,
+    "res": 7.0,
+    "nx": 5112,
+    "ny": 5295
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "2": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "3": [
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     10
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.415,
+    "mittel": 0.127,
+    "grob": 0.458
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 3,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 8,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 22,
+     "ohne_eigene_hoehe": 0.383
+    },
+    {
+     "stufe": 3,
+     "kacheln": 66,
+     "ohne_eigene_hoehe": 0.584
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 14.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2024"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.124,
+  0.102,
+  0.074
+ ],
+ "stueck": {
+  "nr": "99.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 359.8,
+  "einheiten": 3,
+  "nebengipfel": 22
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016",
+  "e01a017",
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003",
+  "e03a000"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    28223.3,
+    6819.9,
+    3053.0
+   ],
+   "felder_von": 33717,
+   "felder": 596
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    29222.1,
+    7493.6,
+    2896.1
+   ],
+   "felder_von": 34313,
+   "felder": 65
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    28813.3,
+    7387.0,
+    3087.2
+   ],
+   "felder_von": 34378,
+   "felder": 46
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    26376.1,
+    6446.5,
+    3083.5
+   ],
+   "felder_von": 34424,
+   "felder": 42
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    30099.5,
+    7393.8,
+    2864.6
+   ],
+   "felder_von": 34466,
+   "felder": 41
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    28878.1,
+    7099.4,
+    3098.5
+   ],
+   "felder_von": 34507,
+   "felder": 32
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    21956.2,
+    16327.5,
+    2789.4
+   ],
+   "felder_von": 34539,
+   "felder": 30
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    29254.2,
+    7278.0,
+    2953.4
+   ],
+   "felder_von": 34569,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    28663.7,
+    6653.3,
+    2861.6
+   ],
+   "felder_von": 34595,
+   "felder": 24
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    28759.0,
+    6688.8,
+    2874.7
+   ],
+   "felder_von": 34619,
+   "felder": 26
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    28954.8,
+    7183.7,
+    3046.0
+   ],
+   "felder_von": 34645,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    22147.2,
+    16367.8,
+    2776.0
+   ],
+   "felder_von": 34663,
+   "felder": 21
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    24429.8,
+    10929.7,
+    3016.8
+   ],
+   "felder_von": 34684,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    21445.4,
+    16389.8,
+    2839.2
+   ],
+   "felder_von": 34699,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    28802.7,
+    7045.8,
+    3178.0
+   ],
+   "felder_von": 34711,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    25245.4,
+    9149.7,
+    2814.4
+   ],
+   "felder_von": 34718,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    28134.8,
+    6805.5,
+    3071.2
+   ],
+   "felder_von": 34728,
+   "felder": 23
+  },
+  {
+   "kurz": "e01a017",
+   "datei": 0,
+   "ort": [
+    27934.4,
+    6706.6,
+    2851.6
+   ],
+   "felder_von": 34751,
+   "felder": 6
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    11896.4,
+    33005.9,
+    2795.5
+   ],
+   "felder_von": 34757,
+   "felder": 18
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    10774.1,
+    23975.1,
+    3216.5
+   ],
+   "felder_von": 34775,
+   "felder": 15
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    12343.3,
+    30560.4,
+    2910.6
+   ],
+   "felder_von": 34790,
+   "felder": 12
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 1,
+   "ort": [
+    11907.6,
+    29098.1,
+    2879.3
+   ],
+   "felder_von": 34802,
+   "felder": 12
+  },
+  {
+   "kurz": "e03a000",
+   "datei": 2,
+   "ort": [
+    16706.5,
+    20633.9,
+    2873.1
+   ],
+   "felder_von": 34814,
+   "felder": 43
+  }
+ ],
+ "waende": [
+  {
+   "name": "Giant's Castle, Nordwand",
+   "wand": "e01a000",
+   "mitte": [
+    28223.3,
+    6819.9,
+    3053.0
+   ],
+   "blick_grad": 0,
+   "breite": 1724,
+   "hoehe": 496,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Giant's Castle, Südwand",
+   "wand": "e01a001",
+   "mitte": [
+    29222.1,
+    7493.6,
+    2896.1
+   ],
+   "blick_grad": 0,
+   "breite": 480,
+   "hoehe": 180,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Giant's Castle, Südwand 2",
+   "wand": "e01a002",
+   "mitte": [
+    28813.3,
+    7387.0,
+    3087.2
+   ],
+   "blick_grad": 0,
+   "breite": 236,
+   "hoehe": 260,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  }
+ ],
+ "felder": 34857,
+ "felder_gelaende": 33717,
+ "routen": 14,
+ "bau": {
+  "sekunden": 208,
+  "speicher_mb": 2180,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 17832,
+    "nf": 18872,
+    "nw": 18,
+    "sekunden": 93,
+    "speicher_mb": 2085
+   },
+   {
+    "nr": 2,
+    "n0": 14064,
+    "nf": 14121,
+    "nw": 4,
+    "sekunden": 87,
+    "speicher_mb": 2180
+   },
+   {
+    "nr": 3,
+    "n0": 1821,
+    "nf": 1864,
+    "nw": 1,
+    "sekunden": 11,
+    "speicher_mb": 635
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

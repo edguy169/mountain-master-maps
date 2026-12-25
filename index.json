@@ -914,6 +914,17 @@
  },
  {
   "nr": 90,
+  "ordner": "massiv_90_drakensberg_giant_s_castle",
+  "name": "Drakensberg, Giant's Castle",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 34857,
+  "routen": 14,
+  "mb": 12.9,
+  "version": 1
+ },
+ {
+  "nr": 90,
   "ordner": "massiv_90_drakensberg_mont_aux_sources",
   "name": "Drakensberg, Mont-aux-Sources",
   "art": "Massiv",
