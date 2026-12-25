@@ -1,11 +1,11 @@
 # Offen und geschätzt: Stück 69.1, Picos de Europa
 
-Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 35 eingebauten Fehlern gefunden
+Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja`). Selbsttest: 35 von 35 eingebauten Fehlern gefunden
 
 | Was | Wert |
 |---|---|
 | Fläche | 151,7 km² |
-| Felder | 90.669, davon 68.835 im Gelände |
+| Felder | 91.051, davon 69.185 im Gelände |
 | Routen | 27 mit eigener Linie, dazu 4 Verweise |
 | Nebengipfel | 70 |
 | Datenmenge | 26,6 MB |
@@ -21,8 +21,8 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 85,3 % / 11,9 % / 2,2 % / 0,6 % |
-| Steinschlag | 51,4 % / 27,8 % / 13,4 % / 7,4 % |
+| Lawinen | 85,4 % / 11,9 % / 2,1 % / 0,6 % |
+| Steinschlag | 96,2 % / 3,0 % / 0,7 % / 0,1 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
@@ -38,3 +38,4 @@ Stand 24.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Der Normalweg der Torre Cerredo folgt dem Pfad der Landkarte über die Ostseite. Horcada Arenera und Jou de Cerredo stehen auf der Lage der Landkarte, die Recherche lag bis 1,5 km daneben.
 - Satellitenbild aus sechs von Hand gewählten Sommeraufnahmen, weil die selbst gewählten nur die Westhälfte zeigten.
 - Schneegrenze 3.300 m ist geschätzt, es gibt dort kein dauerhaftes Eis ausser einem Rest im Jou Negro.
+- Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2).

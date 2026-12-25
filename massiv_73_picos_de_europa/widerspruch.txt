@@ -1,15 +1,15 @@
-Widersprüche im Massiv 73, 90669 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 73, 91051 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     61  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 177 (x 13223, y 2508) 686 bis 718 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 23174 (x 12625, y 13155) 1709 bis 1718 m, 54 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 43711 (x 9951, y 8375) 1803 bis 1827 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 56016 (x 8587, y 12187) 2322 bis 2377 m, 52 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 79902 (x 5937, y 8080) 1486 bis 1510 m, 44 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS     48  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 206 (x 13223, y 2508) 686 bis 718 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 22407 (x 12405, y 12445) 1701 bis 1710 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 34016 (x 10356, y 5757) 814 bis 841 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 54195 (x 7261, y 11489) 2260 bis 2312 m, 45 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 81202 (x 5898, y 11738) 1854 bis 1914 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS     61  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 983 (x 13695, y 3035) 1001 bis 1006 m, 46 Grad, Felsgrat, Boden Wald, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 20134 (x 11986, y 11194) 2171 bis 2190 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 70343 (x 9918, y 4260) 1082 bis 1134 m, 83 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
-             Feld 71256 (x 10462, y 9130) 2138 bis 2178 m, 66 Grad, Quergang, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 89902 (x 6234, y 6669) 1602 bis 1650 m, 69 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 8645 (x 10462, y 5865) 804 bis 824 m, 45 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 35340 (x 9970, y 6095) 1168 bis 1201 m, 45 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 68980 (x 8990, y 16693) 1359 bis 1376 m, 45 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 71195 (x 10380, y 9204) 2426 bis 2458 m, 77 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 90213 (x 6235, y 6670) 1602 bis 1650 m, 69 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
 WIDERSPRUCHSFREI: ja
