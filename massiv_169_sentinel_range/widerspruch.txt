@@ -1,0 +1,21 @@
+Widersprüche im Massiv 169, 182667 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 12153 (x 22570, y 29164) 4491 bis 4553 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 46040 (x 26110, y 39345) 4307 bis 4313 m, 46 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 105517 (x 13677, y 20484) 4331 bis 4357 m, 59 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+HINWEIS    156  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 146 (x 21746, y 23888) 3531 bis 3562 m, 36 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 18557 (x 24019, y 31043) 4529 bis 4542 m, 21 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 91099 (x 13778, y 16130) 4409 bis 4478 m, 60 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 145266 (x 29888, y 21378) 1778 bis 1812 m, 28 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 180587 (x 29551, y 21521) 2782 bis 2822 m, 67 Grad, Eiswand, Boden Firn, Fels 8, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Ostseite über Hansen Gletscher und Hahn Headwall geht zwischendurch 439 m bergab
+HINWEIS        Route Westgrat, rechte Begrenzung vom Basislager aus geht zwischendurch 528 m bergab
+HINWEIS        Route Westsüdwestgrat geht zwischendurch 406 m bergab
+HINWEIS        Route Westwand, Friendship Banana Gully geht zwischendurch 254 m bergab
+HINWEIS        Route Ostgrat zum East Peak (noch offen) geht zwischendurch 207 m bergab
+HINWEIS        Route Übergang Gardner zum Sattel vor dem Tyree geht zwischendurch 450 m bergab
+HINWEIS        Route Nordwestgrat über den Mount Gardner geht zwischendurch 683 m bergab
+HINWEIS        Route Nordwestrinne und Nordgrat geht zwischendurch 513 m bergab
+WIDERSPRUCHSFREI: ja

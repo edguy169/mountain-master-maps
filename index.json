@@ -2255,6 +2255,17 @@
   "version": 1
  },
  {
+  "nr": 169,
+  "ordner": "massiv_169_sentinel_range",
+  "name": "Sentinel Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 182667,
+  "routen": 54,
+  "mb": 41.1,
+  "version": 1
+ },
+ {
   "nr": 170,
   "ordner": "massiv_170_baffin_island_auyuittuq",
   "name": "Baffin Island, Auyuittuq",
