@@ -1,0 +1,249 @@
+{
+ "format": 1,
+ "nr": 156,
+ "name": "Ogawayama, Yaneiwa",
+ "ordner": "massiv_156_ogawayama_yaneiwa",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32654,
+ "ursprung": [
+  286400.5,
+  3977299.5
+ ],
+ "groesse": [
+  699.0,
+  599.0
+ ],
+ "zmin": 1648.3878173828125,
+ "zmax": 1895.1820068359375,
+ "halbkugel": "N",
+ "hauptwind_grad": 302,
+ "baumgrenze": 3200,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 700,
+  "ny": 600
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1580.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 1.0,
+    "nx": 700,
+    "ny": 600
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.66,
+  0.65,
+  0.62
+ ],
+ "stueck": {
+  "nr": "43.2",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.1,
+  "einheiten": 3,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01yaneiwa_2",
+  "e02yaneiwa_3",
+  "e03yaneiwa_5"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw",
+  "waende/netze_03.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01yaneiwa_2",
+   "datei": 0,
+   "ort": [
+    434.2,
+    361.2,
+    1783.7
+   ],
+   "felder_von": 351,
+   "felder": 33
+  },
+  {
+   "kurz": "e02yaneiwa_3",
+   "datei": 1,
+   "ort": [
+    384.1,
+    264.1,
+    1828.7
+   ],
+   "felder_von": 384,
+   "felder": 37
+  },
+  {
+   "kurz": "e03yaneiwa_5",
+   "datei": 2,
+   "ort": [
+    242.3,
+    240.5,
+    1830.2
+   ],
+   "felder_von": 421,
+   "felder": 24
+  }
+ ],
+ "waende": [
+  {
+   "name": "Yaneiwa 2. Turm",
+   "wand": "e01yaneiwa_2",
+   "mitte": [
+    434.2,
+    361.2,
+    1783.7
+   ],
+   "blick_grad": 40,
+   "breite": 101,
+   "hoehe": 64,
+   "s": [
+    0.0,
+    101.0
+   ]
+  },
+  {
+   "name": "Yaneiwa 3. Turm",
+   "wand": "e02yaneiwa_3",
+   "mitte": [
+    384.1,
+    264.1,
+    1828.7
+   ],
+   "blick_grad": 0,
+   "breite": 130,
+   "hoehe": 82,
+   "s": [
+    0.0,
+    130.0
+   ]
+  },
+  {
+   "name": "Yaneiwa 5. Turm",
+   "wand": "e03yaneiwa_5",
+   "mitte": [
+    242.3,
+    240.5,
+    1830.2
+   ],
+   "blick_grad": 7,
+   "breite": 82,
+   "hoehe": 48,
+   "s": [
+    0.0,
+    82.0
+   ]
+  }
+ ],
+ "felder": 445,
+ "felder_gelaende": 351,
+ "routen": 12,
+ "bau": {
+  "sekunden": 6,
+  "speicher_mb": 174,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 68,
+    "nf": 101,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 168
+   },
+   {
+    "nr": 2,
+    "n0": 148,
+    "nf": 185,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 174
+   },
+   {
+    "nr": 3,
+    "n0": 135,
+    "nf": 159,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 167
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "DEM1A, Geospatial Information Authority of Japan (1 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "DEM1A, Geospatial Information Authority of Japan (1 m), frei mit Nennung GSI",
+  "Höhen der GSI (5 bis 10 m), frei mit Nennung",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

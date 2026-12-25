@@ -1408,6 +1408,17 @@
   "version": 1
  },
  {
+  "nr": 156,
+  "ordner": "massiv_156_ogawayama_yaneiwa",
+  "name": "Ogawayama, Yaneiwa",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 445,
+  "routen": 12,
+  "mb": 0.4,
+  "version": 1
+ },
+ {
   "nr": 159,
   "ordner": "massiv_159_pfaelzer_felsenland",
   "name": "Pfälzer Felsenland",
