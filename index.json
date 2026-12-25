@@ -1716,6 +1716,17 @@
   "version": 1
  },
  {
+  "nr": 183,
+  "ordner": "massiv_183_waddington_range",
+  "name": "Waddington Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 71832,
+  "routen": 62,
+  "mb": 17.2,
+  "version": 1
+ },
+ {
   "nr": 185,
   "ordner": "massiv_185_central_mexican_volcanoes_la_malinche",
   "name": "Central Mexican Volcanoes, La Malinche",

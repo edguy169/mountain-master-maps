@@ -1,0 +1,15 @@
+Widersprüche im Massiv 183, 71832 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 30587 (x 18344, y 5509) 2082 bis 2110 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    295  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1819 (x 8267, y 6340) 1755 bis 1773 m, 45 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 15103 (x 11377, y 12449) 3953 bis 3990 m, 48 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 47321 (x 16055, y 9879) 3281 bis 3294 m, 31 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 49865 (x 13427, y 10609) 3301 bis 3366 m, 58 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 3, Griffe 5, Haken 1, Lager 0
+             Feld 71420 (x 10167, y 7272) 2318 bis 2362 m, 68 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Übergang Waddington nach Combatant (Überschreitung) geht zwischendurch 1004 m bergab
+HINWEIS        Route Überschreitung Waddington und Combatant geht zwischendurch 1004 m bergab
+HINWEIS        Route Überschreitung vom Combatant zum Asperity geht zwischendurch 369 m bergab
+HINWEIS        Route Serra V, Südpfeiler (The Thunderbird) geht zwischendurch 172 m bergab
+WIDERSPRUCHSFREI: ja
