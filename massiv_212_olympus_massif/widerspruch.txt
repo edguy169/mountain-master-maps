@@ -1,0 +1,13 @@
+Widersprüche im Massiv 212, 32035 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 8007 (x 5793, y 5174) 1376 bis 1430 m, 36 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 26442 (x 11460, y 9514) 1595 bis 1612 m, 38 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     30  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1579 (x 9880, y 3210) 1420 bis 1427 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 12973 (x 9906, y 6413) 2338 bis 2357 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 23469 (x 7535, y 8815) 2802 bis 2839 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 31866 (x 7785, y 8459) 2762 bis 2798 m, 76 Grad, Verschneidung, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+             Feld 32027 (x 7763, y 8397) 2786 bis 2826 m, 68 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Von Gortsia über Petrostrouga und das Musenplateau geht zwischendurch 152 m bergab
+WIDERSPRUCHSFREI: ja

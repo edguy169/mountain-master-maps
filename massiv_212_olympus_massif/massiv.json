@@ -1,0 +1,637 @@
+{
+ "format": 1,
+ "nr": 212,
+ "name": "Olympus Massif",
+ "ordner": "massiv_212_olympus_massif",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32634,
+ "ursprung": [
+  608102.5,
+  4446697.5
+ ],
+ "groesse": [
+  18455.0,
+  16135.0
+ ],
+ "zmin": 265.4971923828125,
+ "zmax": 2918.0,
+ "halbkugel": "N",
+ "hauptwind_grad": 278,
+ "baumgrenze": 2300,
+ "schneegrenze": 3300,
+ "raster": {
+  "res": 5.0,
+  "nx": 3692,
+  "ny": 3228
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 40.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 923,
+    "ny": 807
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1846,
+    "ny": 1614
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3692,
+    "ny": 3228
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.823,
+    "mittel": 0.109,
+    "grob": 0.068
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 13,
+     "ohne_eigene_hoehe": 0.207
+    },
+    {
+     "stufe": 2,
+     "kacheln": 43,
+     "ohne_eigene_hoehe": 0.352
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.326,
+  0.308,
+  0.281
+ ],
+ "stueck": {
+  "nr": "264.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 97.6,
+  "einheiten": 1,
+  "nebengipfel": 13
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010",
+  "e01a011",
+  "e01a012",
+  "e01a013",
+  "e01a014",
+  "e01a015",
+  "e01a016"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    6995.4,
+    8669.5,
+    2501.2
+   ],
+   "felder_von": 31701,
+   "felder": 110
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    7383.5,
+    4664.3,
+    1416.8
+   ],
+   "felder_von": 31811,
+   "felder": 49
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    7753.2,
+    8552.6,
+    2807.5
+   ],
+   "felder_von": 31860,
+   "felder": 22
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    7267.9,
+    8358.3,
+    2415.6
+   ],
+   "felder_von": 31882,
+   "felder": 25
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    7834.0,
+    8247.7,
+    2772.6
+   ],
+   "felder_von": 31907,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    7680.3,
+    8506.7,
+    2817.4
+   ],
+   "felder_von": 31921,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    7739.5,
+    8322.8,
+    2803.8
+   ],
+   "felder_von": 31936,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    11181.4,
+    7827.8,
+    1511.2
+   ],
+   "felder_von": 31946,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    6526.7,
+    8412.2,
+    2425.2
+   ],
+   "felder_von": 31961,
+   "felder": 13
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    7733.3,
+    8443.8,
+    2831.9
+   ],
+   "felder_von": 31974,
+   "felder": 11
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    13260.9,
+    6246.4,
+    1628.8
+   ],
+   "felder_von": 31985,
+   "felder": 12
+  },
+  {
+   "kurz": "e01a011",
+   "datei": 0,
+   "ort": [
+    8181.1,
+    10238.5,
+    2431.4
+   ],
+   "felder_von": 31997,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a012",
+   "datei": 0,
+   "ort": [
+    7848.7,
+    8339.3,
+    2790.6
+   ],
+   "felder_von": 32004,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a013",
+   "datei": 0,
+   "ort": [
+    7251.2,
+    8671.1,
+    2545.1
+   ],
+   "felder_von": 32014,
+   "felder": 8
+  },
+  {
+   "kurz": "e01a014",
+   "datei": 0,
+   "ort": [
+    7787.2,
+    8248.3,
+    2805.0
+   ],
+   "felder_von": 32022,
+   "felder": 4
+  },
+  {
+   "kurz": "e01a015",
+   "datei": 0,
+   "ort": [
+    7784.1,
+    8400.7,
+    2796.9
+   ],
+   "felder_von": 32026,
+   "felder": 3
+  },
+  {
+   "kurz": "e01a016",
+   "datei": 0,
+   "ort": [
+    7828.3,
+    8388.5,
+    2792.8
+   ],
+   "felder_von": 32029,
+   "felder": 6
+  }
+ ],
+ "waende": [
+  {
+   "name": "Mount Olympus (Mytikas), Nordwand",
+   "wand": "e01a000",
+   "mitte": [
+    6995.4,
+    8669.5,
+    2501.2
+   ],
+   "blick_grad": 0,
+   "breite": 512,
+   "hoehe": 356,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Ostwand",
+   "wand": "e01a001",
+   "mitte": [
+    7383.5,
+    4664.3,
+    1416.8
+   ],
+   "blick_grad": 0,
+   "breite": 296,
+   "hoehe": 192,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  }
+ ],
+ "felder": 32035,
+ "felder_gelaende": 31701,
+ "routen": 7,
+ "bau": {
+  "sekunden": 214,
+  "speicher_mb": 2530,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 31701,
+    "nf": 32035,
+    "nw": 17,
+    "sekunden": 208,
+    "speicher_mb": 2530
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
