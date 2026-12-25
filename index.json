@@ -1254,6 +1254,17 @@
   "version": 1
  },
  {
+  "nr": 120,
+  "ordner": "massiv_120_korsika",
+  "name": "Korsika",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 67534,
+  "routen": 7,
+  "mb": 19.0,
+  "version": 1
+ },
+ {
   "nr": 122,
   "ordner": "massiv_122_warrumbungles",
   "name": "Warrumbungles",

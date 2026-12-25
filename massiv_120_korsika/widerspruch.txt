@@ -1,0 +1,16 @@
+Widersprüche im Massiv 120, 67534 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     56  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 3462 (x 10081, y 3423) 1197 bis 1213 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 18979 (x 10137, y 7117) 1702 bis 1729 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 30888 (x 6488, y 9060) 1976 bis 1998 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 44128 (x 10702, y 12090) 1628 bis 1647 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 66844 (x 2801, y 13017) 1706 bis 1754 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS     61  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 981 (x 8208, y 2638) 1634 bis 1650 m, 35 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 20239 (x 3845, y 7325) 1025 bis 1032 m, 47 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 29992 (x 8965, y 8939) 2513 bis 2562 m, 38 Grad, Quergang, Boden Fels, Fels 1, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 52316 (x 2335, y 11760) 1763 bis 1769 m, 47 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 65031 (x 3932, y 12670) 2366 bis 2422 m, 85 Grad, Steile Wand, Boden Fels, Fels 10, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Nordseite von Haut-Asco über die Pointe des Éboulis geht zwischendurch 172 m bergab
+WIDERSPRUCHSFREI: ja
