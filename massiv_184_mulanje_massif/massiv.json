@@ -1,0 +1,531 @@
+{
+ "format": 1,
+ "nr": 184,
+ "name": "Mulanje Massif",
+ "ordner": "massiv_184_mulanje_massif",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32736,
+ "ursprung": [
+  762302.5,
+  8248397.5
+ ],
+ "groesse": [
+  15945.0,
+  14695.0
+ ],
+ "zmin": 668.4175415039062,
+ "zmax": 2787.892822265625,
+ "halbkugel": "S",
+ "hauptwind_grad": 120,
+ "baumgrenze": 1900,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 5.0,
+  "nx": 3190,
+  "ny": 2940
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 650.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 798,
+    "ny": 735
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1595,
+    "ny": 1470
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3190,
+    "ny": 2940
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.472,
+    "mittel": 0.315,
+    "grob": 0.213
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 10,
+     "ohne_eigene_hoehe": 0.503
+    },
+    {
+     "stufe": 2,
+     "kacheln": 38,
+     "ohne_eigene_hoehe": 0.689
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2023"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.186,
+  0.166,
+  0.141
+ ],
+ "stueck": {
+  "nr": "227.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 96.7,
+  "einheiten": 1,
+  "nebengipfel": 4
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    7804.6,
+    7489.4,
+    1990.7
+   ],
+   "felder_von": 21891,
+   "felder": 566
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    8809.9,
+    6583.5,
+    1705.4
+   ],
+   "felder_von": 22457,
+   "felder": 175
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    11598.5,
+    7415.6,
+    1758.7
+   ],
+   "felder_von": 22632,
+   "felder": 86
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    7934.9,
+    8343.2,
+    2219.6
+   ],
+   "felder_von": 22718,
+   "felder": 68
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    8218.5,
+    8143.9,
+    2178.8
+   ],
+   "felder_von": 22786,
+   "felder": 33
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    7232.6,
+    8614.9,
+    1918.7
+   ],
+   "felder_von": 22819,
+   "felder": 27
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    6630.1,
+    7841.7,
+    1400.4
+   ],
+   "felder_von": 22846,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    11611.3,
+    7125.3,
+    1587.0
+   ],
+   "felder_von": 22865,
+   "felder": 17
+  }
+ ],
+ "waende": [
+  {
+   "name": "Chambe Peak, Nordwestwand",
+   "wand": "e01a000",
+   "mitte": [
+    7804.6,
+    7489.4,
+    1990.7
+   ],
+   "blick_grad": 0,
+   "breite": 1540,
+   "hoehe": 600,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Chambe Peak, Nordwand",
+   "wand": "e01a001",
+   "mitte": [
+    8809.9,
+    6583.5,
+    1705.4
+   ],
+   "blick_grad": 0,
+   "breite": 812,
+   "hoehe": 288,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Ostwand",
+   "wand": "e01a002",
+   "mitte": [
+    11598.5,
+    7415.6,
+    1758.7
+   ],
+   "blick_grad": 0,
+   "breite": 420,
+   "hoehe": 332,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Chambe Peak, Südostwand",
+   "wand": "e01a003",
+   "mitte": [
+    7934.9,
+    8343.2,
+    2219.6
+   ],
+   "blick_grad": 0,
+   "breite": 340,
+   "hoehe": 280,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  }
+ ],
+ "felder": 22882,
+ "felder_gelaende": 21891,
+ "routen": 25,
+ "bau": {
+  "sekunden": 117,
+  "speicher_mb": 2133,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 21891,
+    "nf": 22882,
+    "nw": 8,
+    "sekunden": 115,
+    "speicher_mb": 2133
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
