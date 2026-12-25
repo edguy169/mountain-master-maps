@@ -209,6 +209,17 @@
   "version": 1
  },
  {
+  "nr": 16,
+  "ordner": "massiv_16_wetterstein_und_karwendel",
+  "name": "Wetterstein und Karwendel",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 400909,
+  "routen": 102,
+  "mb": 103.8,
+  "version": 1
+ },
+ {
   "nr": 18,
   "ordner": "massiv_18_kaisergebirge",
   "name": "Kaisergebirge",
