@@ -4,11 +4,11 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Was | Wert |
 |---|---|
-| Fläche | 592,5 km² |
-| Felder | 176.757, davon 172.513 im Gelände |
+| Fläche | 603,4 km² |
+| Felder | 178.513, davon 174.087 im Gelände |
 | Routen | 19 mit eigener Linie, dazu 6 Verweise |
 | Nebengipfel | 20 |
-| Datenmenge | 24,5 MB |
+| Datenmenge | 24,8 MB |
 
 ## Routen je Berg
 
@@ -22,10 +22,10 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 44,6 % / 41,8 % / 12,3 % / 1,2 % |
-| Steinschlag | 93,2 % / 5,6 % / 1,1 % / 0,2 % |
-| Eisschlag | 75,6 % / 11,7 % / 10,0 % / 2,7 % |
-| Spalten auf Gletscher | 44,6 % / 38,2 % / 13,3 % / 3,9 % |
+| Lawinen | 44,8 % / 41,6 % / 12,4 % / 1,2 % |
+| Steinschlag | 93,3 % / 5,5 % / 1,1 % / 0,2 % |
+| Eisschlag | 76,3 % / 11,4 % / 9,7 % / 2,7 % |
+| Spalten auf Gletscher | 44,7 % / 38,1 % / 13,3 % / 3,9 % |
 
 ## Geschätzt oder vereinfacht
 
