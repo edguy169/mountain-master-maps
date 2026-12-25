@@ -1,4 +1,4 @@
-Widersprüche im Massiv 39_tuolumne, 345042 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 39, 345042 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
 HINWEIS    539  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 691 (x 38213, y 54917) 3006 bis 3050 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
@@ -6,10 +6,10 @@ HINWEIS    539  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 155194 (x 14895, y 22460) 2644 bis 2686 m, 44 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 213453 (x 37572, y 59260) 2995 bis 3010 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 343097 (x 35977, y 46940) 3410 bis 3450 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    127  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    131  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7665 (x 34634, y 57891) 3374 bis 3449 m, 32 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 91544 (x 16264, y 40244) 3253 bis 3312 m, 40 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 91532 (x 16436, y 40263) 3153 bis 3203 m, 43 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 1, Lager 0
              Feld 324565 (x 34029, y 57981) 3718 bis 3750 m, 74 Grad, Eiswand, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 329714 (x 16302, y 40263) 3270 bis 3302 m, 67 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 329627 (x 16387, y 40258) 3234 bis 3286 m, 65 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 341589 (x 16086, y 10006) 3062 bis 3110 m, 75 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 WIDERSPRUCHSFREI: ja
