@@ -507,6 +507,17 @@
  },
  {
   "nr": 55,
+  "ordner": "massiv_55_uebrige_berge_in_japan_daisen",
+  "name": "Übrige Berge in Japan, Daisen",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 32475,
+  "routen": 12,
+  "mb": 8.8,
+  "version": 1
+ },
+ {
+  "nr": 55,
   "ordner": "massiv_55_uebrige_berge_in_japan_myogi",
   "name": "Übrige Berge in Japan, Myōgi",
   "art": "Massiv",
