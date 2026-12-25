@@ -6,12 +6,12 @@ HINWEIS     98  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 220978 (x 11375, y 10620) 6094 bis 6159 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 320072 (x 4808, y 30720) 3694 bis 3722 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 492062 (x 22635, y 13038) 6290 bis 6326 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    359  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    385  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 18 (x 20913, y 23728) 5244 bis 5272 m, 12 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 2
-             Feld 52804 (x 14546, y 30546) 5787 bis 5811 m, 40 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
-             Feld 145636 (x 16335, y 40445) 5129 bis 5147 m, 33 Grad, Rinne, Boden Geröll, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 336717 (x 21996, y 9975) 7435 bis 7462 m, 22 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 1
-             Feld 496697 (x 25746, y 22403) 5846 bis 5866 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 53695 (x 14295, y 30907) 6267 bis 6301 m, 44 Grad, Eiswand, Boden Firn, Fels 3, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 146302 (x 16020, y 40640) 5073 bis 5082 m, 33 Grad, Rinne, Boden Moräne, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 338332 (x 23375, y 10902) 7025 bis 7074 m, 12 Grad, Firngrat, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 2
+             Feld 497509 (x 26546, y 21902) 6954 bis 7002 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Südwestwand vom Yalung-Gletscher, Normalweg (1955) geht zwischendurch 352 m bergab
 HINWEIS        Route La Luce del Nirvana, direkter Ausstieg in der Südwestwand geht zwischendurch 352 m bergab
 HINWEIS        Route Vom Sattel zwischen Mittel- und Hauptgipfel (Sowjetunion 1989) geht zwischendurch 688 m bergab
@@ -20,19 +20,17 @@ HINWEIS        Route Versuch 1905 von der Yalung-Seite geht zwischendurch 624 m 
 HINWEIS        Route Rinne zur Scharte und Nordgrat des Mittelgipfels (Polen 1978) geht zwischendurch 269 m bergab
 HINWEIS        Route Südwestseite über Couloir und Rampe (Polen 1978) geht zwischendurch 269 m bergab
 HINWEIS        Route Südwestrippe und Westwand (Sowjetunion 1989) geht zwischendurch 269 m bergab
-HINWEIS        Route Südsüdwestgrat (Prezelj und Štremfelj 1991) geht zwischendurch 159 m bergab
 HINWEIS        Route Südwestgrat vom Yalung-Gletscher (Japan 1973) geht zwischendurch 667 m bergab
 HINWEIS        Route Südwand (Deutschland und Österreich 1975) geht zwischendurch 558 m bergab
 HINWEIS        Route Westseite: Nordwestwand und Nordgrat, Himalayan Trad (2025) geht zwischendurch 161 m bergab
 HINWEIS        Route Nordwestwand zum Grenzgrat (Versuch 1953) geht zwischendurch 161 m bergab
-HINWEIS        Route Südgrat von Sikkim (Indien 1994) geht zwischendurch 177 m bergab
-HINWEIS        Route Von Sikkim über den Kabrugletscher und den Nordgrat (Indien 1994) geht zwischendurch 177 m bergab
 HINWEIS        Route Versuch 1979 am Nordgrat geht zwischendurch 158 m bergab
 HINWEIS        Route Nordwestgrat, Route der Erstbesteiger (1936) geht zwischendurch 196 m bergab
 HINWEIS        Route Route der Inder 1979 (in der Liste als Süd und Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Südostgrat vom Jongsang La (2012) geht zwischendurch 212 m bergab
 HINWEIS        Route Dome Kang über das Couloir der Südostwand (2009) geht zwischendurch 668 m bergab
+HINWEIS        Route Dome Kang, Versuche am Ostsüdostgrat (2004 und 2006) geht zwischendurch 222 m bergab
 HINWEIS        Route Dome Kang, Versuch von Süden (2006) geht zwischendurch 162 m bergab
-HINWEIS        Route Südgrat von Westen (Schneider 1930) geht zwischendurch 160 m bergab
 HINWEIS        Route Ostseite vom Zemugletscher (1936) geht zwischendurch 274 m bergab
 HINWEIS        Route Überschreitung zum Kirat Chuli (1939) geht zwischendurch 274 m bergab
 WIDERSPRUCHSFREI: ja
