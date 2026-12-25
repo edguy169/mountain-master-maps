@@ -481,7 +481,7 @@
   "gelaende_stufen": {
    "anteil": {
     "fein": 0.735,
-    "mittel": 0.253,
+    "mittel": 0.254,
     "grob": 0.012
    },
    "je_stufe": [
@@ -8264,7 +8264,7 @@
     "nf": 34954,
     "nw": 233,
     "sekunden": 161,
-    "speicher_mb": 1171
+    "speicher_mb": 1172
    },
    {
     "nr": 2,
@@ -8279,7 +8279,7 @@
     "n0": 13938,
     "nf": 13997,
     "nw": 4,
-    "sekunden": 48,
+    "sekunden": 49,
     "speicher_mb": 690
    }
   ]
