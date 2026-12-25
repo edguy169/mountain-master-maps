@@ -1,9 +1,15 @@
-Widersprüche im Massiv 146, 747 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 146, 789 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     64  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 47 (x 7617, y 255) 28 bis 56 m, 62 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 197 (x 7675, y 430) 65 bis 85 m, 37 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 363 (x 414, y 12245) 53 bis 58 m, 13 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 678 (x 7619, y 367) 50 bis 64 m, 65 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 743 (x 383, y 12467) 24 bis 34 m, 90 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 405 (x 7550, y 582) 58 bis 62 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 410 (x 7554, y 584) 56 bis 58 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 417 (x 7551, y 589) 65 bis 67 m, 54 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 424 (x 7556, y 599) 69 bis 71 m, 52 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 628 (x 461, y 12526) 1 bis 33 m, 64 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS     45  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 63 (x 7661, y 271) 72 bis 98 m, 44 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 347 (x 7503, y 534) 27 bis 57 m, 59 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 543 (x 385, y 12302) 49 bis 58 m, 32 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 756 (x 7609, y 333) 62 bis 80 m, 82 Grad, Steile Wand, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 785 (x 438, y 12493) 16 bis 34 m, 75 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
 WIDERSPRUCHSFREI: ja

@@ -2084,10 +2084,10 @@
   "name": "Cornwall",
   "art": "Klettergarten",
   "welle": 3,
-  "felder": 747,
+  "felder": 789,
   "routen": 24,
-  "mb": 1.6,
-  "version": 1
+  "mb": 2.5,
+  "version": 2
  },
  {
   "nr": 147,

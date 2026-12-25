@@ -14,8 +14,8 @@
   8099.0,
   12799.0
  ],
- "zmin": 0.0,
- "zmax": 205.35169982910156,
+ "zmin": -2.90625,
+ "zmax": 205.61972045898438,
  "halbkugel": "N",
  "hauptwind_grad": 248,
  "baumgrenze": 300,
@@ -492,34 +492,34 @@
    "kurz": "e01bosigran",
    "datei": 0,
    "ort": [
-    7605.9,
-    332.8,
-    54.0
+    7611.7,
+    328.8,
+    64.5
    ],
-   "felder_von": 654,
-   "felder": 46
+   "felder_von": 738,
+   "felder": 28
   },
   {
    "kurz": "e03hotel_buttress",
    "datei": 1,
    "ort": [
-    335.0,
-    12306.2,
-    27.7
+    342.9,
+    12264.8,
+    16.1
    ],
-   "felder_von": 700,
-   "felder": 25
+   "felder_von": 766,
+   "felder": 6
   },
   {
    "kurz": "e04longships_wall",
    "datei": 2,
    "ort": [
-    380.4,
-    12472.3,
-    17.7
+    422.0,
+    12494.0,
+    16.3
    ],
-   "felder_von": 725,
-   "felder": 22
+   "felder_von": 772,
+   "felder": 17
   }
  ],
  "waende": [
@@ -527,89 +527,89 @@
    "name": "Bosigran",
    "wand": "e01bosigran",
    "mitte": [
-    7605.9,
-    332.8,
-    54.0
+    7611.7,
+    328.8,
+    64.5
    ],
    "blick_grad": 67,
-   "breite": 154,
-   "hoehe": 76,
+   "breite": 145,
+   "hoehe": 66,
    "s": [
     0.0,
-    154.0
+    145.0
    ]
   },
   {
    "name": "Land’s End, Hotel Buttress",
    "wand": "e03hotel_buttress",
    "mitte": [
-    335.0,
-    12306.2,
-    27.7
+    342.9,
+    12264.8,
+    16.1
    ],
-   "blick_grad": 79,
-   "breite": 62,
-   "hoehe": 54,
+   "blick_grad": 59,
+   "breite": 54,
+   "hoehe": 41,
    "s": [
-    0.0,
-    62.0
+    43.0,
+    97.0
    ]
   },
   {
    "name": "Land’s End, Longships Wall",
    "wand": "e04longships_wall",
    "mitte": [
-    380.4,
-    12472.3,
-    17.7
+    422.0,
+    12494.0,
+    16.3
    ],
-   "blick_grad": 84,
-   "breite": 50,
-   "hoehe": 34,
+   "blick_grad": 24,
+   "breite": 82,
+   "hoehe": 33,
    "s": [
     0.0,
-    50.5
+    82.0
    ]
   }
  ],
- "felder": 747,
- "felder_gelaende": 654,
+ "felder": 789,
+ "felder_gelaende": 738,
  "routen": 24,
  "bau": {
-  "sekunden": 16,
-  "speicher_mb": 193,
+  "sekunden": 10,
+  "speicher_mb": 191,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 229,
-    "nf": 275,
+    "n0": 302,
+    "nf": 330,
     "nw": 1,
-    "sekunden": 4,
-    "speicher_mb": 193
+    "sekunden": 2,
+    "speicher_mb": 191
    },
    {
     "nr": 2,
-    "n0": 113,
-    "nf": 113,
+    "n0": 168,
+    "nf": 168,
     "nw": 0,
     "sekunden": 1,
     "speicher_mb": 151
    },
    {
     "nr": 3,
-    "n0": 136,
-    "nf": 161,
+    "n0": 92,
+    "nf": 98,
     "nw": 1,
-    "sekunden": 3,
-    "speicher_mb": 177
+    "sekunden": 1,
+    "speicher_mb": 167
    },
    {
     "nr": 4,
     "n0": 87,
-    "nf": 109,
+    "nf": 104,
     "nw": 1,
     "sekunden": 1,
-    "speicher_mb": 174
+    "speicher_mb": 167
    },
    {
     "nr": 5,
@@ -704,7 +704,7 @@
  "quellen": [
   {
    "was": "Höhen",
-   "name": "Copernicus DEM GLO-30 (30 m)"
+   "name": "LIDAR Composite DTM 1 m, Environment Agency, über Mapterhorn"
   },
   {
    "was": "Bild",
@@ -716,6 +716,7 @@
   }
  ],
  "hinweise": [
+  "Höhen: LIDAR Composite DTM 1 m, © Environment Agency (Open Government Licence v3.0), Kacheln © Mapterhorn",
   "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus",
   "Bild: enthält veränderte Copernicus-Sentinel-Daten",
   "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
