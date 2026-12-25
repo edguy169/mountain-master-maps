@@ -1,0 +1,12 @@
+Widersprüche im Massiv 113, 19911 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 14365 (x 9731, y 9241) 977 bis 1001 m, 41 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 18064 (x 4281, y 11151) 1713 bis 1732 m, 40 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     41  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 401 (x 6686, y 2828) 1321 bis 1341 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 4859 (x 6302, y 5178) 2190 bis 2204 m, 39 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 9013 (x 7206, y 6974) 2357 bis 2400 m, 38 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 16131 (x 7808, y 10008) 1812 bis 1875 m, 60 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 19876 (x 7533, y 7442) 2194 bis 2226 m, 63 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 4, Haken 3, Lager 0
+WIDERSPRUCHSFREI: ja

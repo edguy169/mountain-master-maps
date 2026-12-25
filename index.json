@@ -1431,6 +1431,17 @@
  },
  {
   "nr": 113,
+  "ordner": "massiv_113_southern_carpathians_costila",
+  "name": "Southern Carpathians, Coștila",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 19911,
+  "routen": 6,
+  "mb": 5.7,
+  "version": 1
+ },
+ {
+  "nr": 113,
   "ordner": "massiv_113_southern_carpathians_moldoveanu",
   "name": "Southern Carpathians, Moldoveanu",
   "art": "Massiv",
