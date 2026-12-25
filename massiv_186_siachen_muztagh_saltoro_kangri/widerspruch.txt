@@ -1,0 +1,26 @@
+Widersprüche im Massiv 186, 559575 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     52  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 27340 (x 29805, y 37840) 5304 bis 5319 m, 38 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 143583 (x 13487, y 18088) 6278 bis 6325 m, 52 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 296186 (x 44985, y 39410) 5742 bis 5762 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 397005 (x 30837, y 25534) 5017 bis 5050 m, 58 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 554253 (x 22637, y 45753) 5582 bis 5638 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    118  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 13851 (x 22392, y 35788) 7672 bis 7710 m, 29 Grad, Firngrat, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 1
+             Feld 106174 (x 38088, y 46108) 6421 bis 6451 m, 40 Grad, Eiswand, Boden Firn, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 236417 (x 14831, y 28934) 6399 bis 6476 m, 58 Grad, Firngrat, Boden Firn, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 367214 (x 7673, y 23572) 4389 bis 4442 m, 24 Grad, Leichter Fels, Boden Moräne, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 1
+             Feld 559534 (x 28177, y 3265) 5394 bis 5426 m, 70 Grad, Randkluft, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Ostflanke und Südostgrat (Japaner und Pakistaner 1962) geht zwischendurch 187 m bergab
+HINWEIS        Route Likah-Gletscher und Südostgrat (Waller 1935, Versuch) geht zwischendurch 784 m bergab
+HINWEIS        Route Ostwand zum Südgrat (Indische Armee 1981) geht zwischendurch 399 m bergab
+HINWEIS        Route Südgrat über Teram Kangri II und Ostgrat (Japaner 1975) geht zwischendurch 717 m bergab
+HINWEIS        Route Westroute über den Nordwestsattel (Japaner 1974) geht zwischendurch 315 m bergab
+HINWEIS        Route Westgrat (Österreicher 1961) geht zwischendurch 266 m bergab
+HINWEIS        Route Ghent Kangri II vom Kondus (Österreicher 1977) geht zwischendurch 195 m bergab
+HINWEIS        Route Nordwestgrat vom Staghar-Gletscher (Japaner 1976) geht zwischendurch 466 m bergab
+HINWEIS        Route Westwand (Indische Armee 2006, Versuch) geht zwischendurch 240 m bergab
+HINWEIS        Route Ostgrat vom Sherpi La (Japaner 1974, Versuch) geht zwischendurch 184 m bergab
+HINWEIS        Route Westgrat vom Teram-Shehr-Gletscher (Japaner 1976) geht zwischendurch 646 m bergab
+WIDERSPRUCHSFREI: ja
