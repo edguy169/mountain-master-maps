@@ -1,0 +1,19 @@
+Widersprüche im Massiv 103, 38676 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1038 (x 8700, y 6780) 2067 bis 2073 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 8094 (x 10561, y 9674) 2148 bis 2162 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 22223 (x 11572, y 7124) 1547 bis 1584 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 25234 (x 6430, y 11440) 1993 bis 2041 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 37622 (x 8984, y 9243) 2474 bis 2490 m, 41 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    125  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1403 (x 8216, y 7024) 2267 bis 2285 m, 43 Grad, Firngrat, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 6917 (x 9034, y 9306) 2512 bis 2520 m, 36 Grad, Rinne, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 8939 (x 6257, y 9959) 2165 bis 2199 m, 69 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 35909 (x 9039, y 9483) 2742 bis 2782 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 38099 (x 11705, y 5478) 1870 bis 1894 m, 63 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Cascadian Couloir geht zwischendurch 405 m bergab
+HINWEIS        Route North Ridge geht zwischendurch 150 m bergab
+HINWEIS        Route Sherpa Glacier geht zwischendurch 182 m bergab
+HINWEIS        Route East Face (Beckey und Niccoli) geht zwischendurch 405 m bergab
+WIDERSPRUCHSFREI: ja
