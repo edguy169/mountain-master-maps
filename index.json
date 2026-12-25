@@ -991,17 +991,6 @@
  },
  {
   "nr": 80,
-  "ordner": "massiv_80_white_mountains_und_maine_mount_washington",
-  "name": "White Mountains und Maine, Mount Washington",
-  "art": "Massiv",
-  "welle": 3,
-  "felder": 13753,
-  "routen": 18,
-  "mb": 6.1,
-  "version": 1
- },
- {
-  "nr": 80,
   "ordner": "massiv_80_white_mountains_und_maine_katahdin",
   "name": "White Mountains und Maine, Katahdin",
   "art": "Massiv",
@@ -1009,6 +998,17 @@
   "felder": 14369,
   "routen": 16,
   "mb": 6.4,
+  "version": 1
+ },
+ {
+  "nr": 80,
+  "ordner": "massiv_80_white_mountains_und_maine_mount_washington",
+  "name": "White Mountains und Maine, Mount Washington",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 13753,
+  "routen": 18,
+  "mb": 6.1,
   "version": 1
  },
  {
@@ -1746,6 +1746,17 @@
   "felder": 19092,
   "routen": 6,
   "mb": 7.3,
+  "version": 1
+ },
+ {
+  "nr": 124,
+  "ordner": "massiv_124_chibinen",
+  "name": "Chibinen",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 20844,
+  "routen": 3,
+  "mb": 7.8,
   "version": 1
  },
  {
