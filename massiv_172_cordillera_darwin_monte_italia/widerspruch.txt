@@ -1,0 +1,10 @@
+Widersprüche im Massiv 172, 22481 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     65  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 592 (x 11562, y 6072) 1545 bis 1552 m, 30 Grad, Firngrat, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 6248 (x 12211, y 11173) 806 bis 864 m, 31 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 9566 (x 7893, y 2526) 680 bis 752 m, 58 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 15998 (x 7561, y 7523) 1656 bis 1681 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 4, Haken 0, Lager 0
+             Feld 22260 (x 8654, y 2756) 706 bis 734 m, 68 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Italiener 1956 von Puerto Olla (Expedition De Agostini) geht zwischendurch 222 m bergab
+WIDERSPRUCHSFREI: ja
