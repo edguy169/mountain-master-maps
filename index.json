@@ -1034,6 +1034,17 @@
   "version": 1
  },
  {
+  "nr": 102,
+  "ordner": "massiv_102_colombian_andes_ritacuba_blanco",
+  "name": "Colombian Andes, Ritacuba Blanco",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 60095,
+  "routen": 15,
+  "mb": 14.4,
+  "version": 1
+ },
+ {
   "nr": 104,
   "ordner": "massiv_104_rakaposhi_haramosh",
   "name": "Rakaposhi-Haramosh Mountains, Rakaposhi",
