@@ -1,0 +1,19 @@
+Widersprüche im Massiv 167, 93396 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      7  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 21862 (x 18216, y 9701) 4241 bis 4288 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 22166 (x 18250, y 9765) 4260 bis 4296 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 53810 (x 12345, y 17627) 4997 bis 5031 m, 53 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 86228 (x 6413, y 9254) 4694 bis 4734 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+             Feld 92709 (x 15211, y 8608) 5842 bis 5886 m, 70 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS    186  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1412 (x 9827, y 3589) 5337 bis 5364 m, 35 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 12664 (x 6614, y 7458) 5256 bis 5277 m, 35 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 25629 (x 8184, y 10440) 5639 bis 5702 m, 61 Grad, Eiswand, Boden Fels, Fels 2, Eis 5, Griffe 1, Haken 0, Lager 0
+             Feld 38423 (x 10526, y 12913) 6620 bis 6666 m, 44 Grad, Firngrat, Boden Firn, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 90378 (x 8285, y 11030) 6162 bis 6194 m, 69 Grad, Steiles und dünnes Eis, Boden Firn, Fels 4, Eis 6, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Westwand, Südwestgrat und K6 West zum K6 Central (Wright 2020) geht zwischendurch 198 m bergab
+HINWEIS        Route Über den Kapura von Norden (Japaner 1975, Versuch) geht zwischendurch 171 m bergab
+HINWEIS        Route Südwand (House allein 2004) geht zwischendurch 474 m bergab
+HINWEIS        Route Südostwand des K7 West (Prezelj, House, Anderson 2007) geht zwischendurch 260 m bergab
+WIDERSPRUCHSFREI: ja

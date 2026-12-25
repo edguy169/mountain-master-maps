@@ -1991,6 +1991,17 @@
   "version": 1
  },
  {
+  "nr": 167,
+  "ordner": "massiv_167_masherbrum_mountains_k7",
+  "name": "Masherbrum Mountains, K7",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 93396,
+  "routen": 20,
+  "mb": 21.7,
+  "version": 1
+ },
+ {
   "nr": 168,
   "ordner": "massiv_168_panmah_muztagh",
   "name": "Panmah Muztagh",
