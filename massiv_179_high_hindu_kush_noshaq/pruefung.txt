@@ -1,0 +1,35 @@
+1. Felder 688942, Punkte im Gelände 47107251, Punkte in Wandnetzen 5829980
+   Stück 219.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Tirich Mir               echt  7708 Modell  7708 
+2. Gipfel Noshaq                   echt  7492 Modell  7492 
+2. Gipfel Shingeik Zom             echt  7291 Modell  7291 
+2. Gipfel Darban Zom               echt  7219 Modell  7219 
+2. Gipfel Gumbaz-e-Safed           echt  6800 Modell  6818 
+2. Gipfel Koh-i-Warg               echt  6136 Modell  6136 
+2. Gipfel Koh-i-Spurditsch         echt  5842 Modell  5868 
+2. Gipfel Lunkho-i-Dosare          echt  6901 Modell  6901 
+2. Gipfel Lunkho-i-Hawar           echt  6895 Modell  6895 
+2. Gipfel Koh-i-Hevad              echt  6849 Modell  6849 
+2. Gipfel Saraghrar                echt  7349 Modell  7339 
+2. Gipfel Langar Zom               echt  7070 Modell  7070 
+2. Gipfel Udren Zom                echt  7108 Modell  7108 
+2. Gipfel Akher Chioh              echt  7020 Modell  7020 
+2. Gipfel Koh-e-Tez                echt  7015 Modell  7015 
+2. Gipfel Koh-i-Nadir Shah         echt  6814 Modell  6814 
+2. Gipfel Koh-i-Kishmi Khan        echt  6745 Modell  6745 
+2. Gipfel Istor-o-Nal              echt  7403 Modell  7403 
+2. Gipfel Shakawr                  echt  7084 Modell  7084 
+2. Gipfel Urgent                   echt  7038 Modell  7038 
+2. Gipfel Koh-i-Mandaras           echt  6629 Modell  6629 
+3. Routen 83 (belegt 11, teilweise 42, geschätzt 30, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 42, davon fehlerhaft 0
+4. Bekannte Lagerplätze 121, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 324 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 494, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 68 %
+8. Weitab große Felder: 7557, im Mittel 15928 m² (alle anderen Felder im Gelände von oben: 581099, im Mittel 3116 m²)
+9. Rand des Stücks 219.1: Randlinie mit 2890 Punkten, geschlossen ja | Randfelder 5511, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 108 (mit Namen 11, nach der Höhe benannt 97) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 108.3 MB
+FERTIG: ja

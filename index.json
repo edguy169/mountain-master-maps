@@ -2343,6 +2343,17 @@
   "version": 1
  },
  {
+  "nr": 179,
+  "ordner": "massiv_179_high_hindu_kush_noshaq",
+  "name": "High Hindu Kush, Noshaq",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 688942,
+  "routen": 125,
+  "mb": 105.2,
+  "version": 1
+ },
+ {
   "nr": 180,
   "ordner": "massiv_180_central_hindu_kush_koh_e_bandaka",
   "name": "Central Hindu Kush, Koh-e Bandaka",
