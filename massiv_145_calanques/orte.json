@@ -70,7 +70,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 234,
 "hoehe_karte": "563"
 },
@@ -87,7 +87,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 106,
 "hoehe_karte": "288"
 },
@@ -104,7 +104,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 82,
 "hoehe_karte": "281"
 },
@@ -121,7 +121,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 55,
 "hoehe_karte": "271"
 },
@@ -138,7 +138,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 51,
 "hoehe_karte": "165"
 },
@@ -155,7 +155,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_En-Vau",
+"nebengipfel_von": "NEU|Calanques|En-Vau",
 "schartenhoehe": 50,
 "hoehe_karte": "77"
 },
@@ -172,7 +172,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 43,
 "hoehe_karte": "286"
 },
@@ -189,7 +189,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_En-Vau",
+"nebengipfel_von": "NEU|Calanques|En-Vau",
 "schartenhoehe": 30,
 "hoehe_karte": "289"
 },
@@ -206,7 +206,7 @@
 "lager": null,
 "quelle": "Höhengitter, Name OpenStreetMap",
 "herkunft": "belegt",
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 30,
 "hoehe_karte": "414"
 }
