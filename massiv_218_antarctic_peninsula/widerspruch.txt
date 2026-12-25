@@ -1,0 +1,17 @@
+Widersprüche im Massiv 218, 77739 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     10  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 24432 (x 11359, y 13814) 1184 bis 1223 m, 53 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 44529 (x 11336, y 29498) 8 bis 47 m, 56 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 51603 (x 4373, y 36186) 31 bis 49 m, 59 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 70827 (x 12728, y 24316) 1 bis 45 m, 53 Grad, Eiswand, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 73696 (x 15300, y 21750) 16 bis 25 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     87  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 7731 (x 11696, y 9748) 1346 bis 1385 m, 60 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 42417 (x 8775, y 28316) 426 bis 470 m, 44 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 48410 (x 6872, y 31621) 588 bis 629 m, 60 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 69213 (x 13591, y 23375) 19 bis 37 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 77248 (x 7665, y 23880) 550 bis 582 m, 69 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+HINWEIS        Route Bull Ridge von Süden geht zwischendurch 181 m bergab
+HINWEIS        Route Menelaus Grat über den Mount Agamemnon geht zwischendurch 221 m bergab
+WIDERSPRUCHSFREI: ja

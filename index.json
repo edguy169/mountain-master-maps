@@ -2893,6 +2893,17 @@
   "version": 1
  },
  {
+  "nr": 218,
+  "ordner": "massiv_218_antarctic_peninsula",
+  "name": "Antarctic Peninsula",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 77739,
+  "routen": 12,
+  "mb": 19.4,
+  "version": 1
+ },
+ {
   "nr": 219,
   "ordner": "massiv_219_ellesmere_island_barbeau_peak",
   "name": "Ellesmere Island, Barbeau Peak",
