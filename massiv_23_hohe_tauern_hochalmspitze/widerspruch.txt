@@ -1,0 +1,16 @@
+Widersprüche im Massiv 23, 40009 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     23  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 355 (x 6662, y 2620) 1959 bis 1972 m, 51 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 12085 (x 5334, y 7974) 2622 bis 2660 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 21722 (x 11107, y 10492) 2405 bis 2449 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 35117 (x 8570, y 13420) 1646 bis 1666 m, 59 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 39548 (x 4805, y 11510) 2678 bis 2726 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    109  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1939 (x 4881, y 3271) 2775 bis 2794 m, 33 Grad, Leichter Fels, Boden Moräne, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 16986 (x 13435, y 9333) 1529 bis 1555 m, 56 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 19110 (x 7757, y 9881) 3159 bis 3185 m, 58 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 33243 (x 6014, y 12842) 2667 bis 2691 m, 62 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 40004 (x 7522, y 9019) 3026 bis 3082 m, 69 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Überschreitung Säuleck und Hochalmspitze geht zwischendurch 214 m bergab
+WIDERSPRUCHSFREI: ja

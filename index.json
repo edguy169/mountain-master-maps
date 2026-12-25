@@ -242,6 +242,17 @@
   "version": 1
  },
  {
+  "nr": 23,
+  "ordner": "massiv_23_hohe_tauern_hochalmspitze",
+  "name": "Hohe Tauern, Hochalmspitze",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 40009,
+  "routen": 11,
+  "mb": 14.3,
+  "version": 1
+ },
+ {
   "nr": 24,
   "ordner": "massiv_24_grossglockner_zillertal",
   "name": "Großglockner und Zillertaler Alpen",
