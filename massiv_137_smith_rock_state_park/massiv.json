@@ -1,0 +1,237 @@
+{
+ "format": 1,
+ "nr": 137,
+ "name": "Smith Rock State Park",
+ "ordner": "massiv_137_smith_rock_state_park",
+ "art": "Klettergarten",
+ "version": 1,
+ "epsg": 32610,
+ "ursprung": [
+  647300.5,
+  4914999.5
+ ],
+ "groesse": [
+  899.0,
+  1199.0
+ ],
+ "zmin": 797.0386352539062,
+ "zmax": 1032.21826171875,
+ "halbkugel": "N",
+ "hauptwind_grad": 170,
+ "baumgrenze": 2300,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 1.0,
+  "nx": 900,
+  "ny": 1200
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 780.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 2.0,
+    "nx": 450,
+    "ny": 600
+   },
+   {
+    "stufe": 1,
+    "res": 1.0,
+    "nx": 900,
+    "ny": 1200
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 1.0,
+    "mittel": 0.0,
+    "grob": 0.0
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 1,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.701
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 0,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2026, Juni bis September"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.74,
+  0.58,
+  0.44
+ ],
+ "stueck": {
+  "nr": "171.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 0.1,
+  "einheiten": 3,
+  "nebengipfel": 0
+ },
+ "wandnetze": [
+  "e01monkey_face",
+  "e02dihedrals"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01monkey_face",
+   "datei": 0,
+   "ort": [
+    609.6,
+    294.9,
+    959.3
+   ],
+   "felder_von": 192,
+   "felder": 32
+  },
+  {
+   "kurz": "e02dihedrals",
+   "datei": 1,
+   "ort": [
+    468.4,
+    732.5,
+    856.3
+   ],
+   "felder_von": 224,
+   "felder": 48
+  }
+ ],
+ "waende": [
+  {
+   "name": "Monkey Face",
+   "wand": "e01monkey_face",
+   "mitte": [
+    609.6,
+    294.9,
+    959.3
+   ],
+   "blick_grad": 270,
+   "breite": 80,
+   "hoehe": 102,
+   "s": [
+    0.0,
+    80.5
+   ]
+  },
+  {
+   "name": "The Dihedrals",
+   "wand": "e02dihedrals",
+   "mitte": [
+    468.4,
+    732.5,
+    856.3
+   ],
+   "blick_grad": 352,
+   "breite": 100,
+   "hoehe": 58,
+   "s": [
+    0.0,
+    99.5
+   ]
+  }
+ ],
+ "felder": 272,
+ "felder_gelaende": 192,
+ "routen": 24,
+ "bau": {
+  "sekunden": 4,
+  "speicher_mb": 202,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 81,
+    "nf": 113,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 194
+   },
+   {
+    "nr": 2,
+    "n0": 106,
+    "nf": 154,
+    "nw": 1,
+    "sekunden": 2,
+    "speicher_mb": 202
+   },
+   {
+    "nr": 3,
+    "n0": 5,
+    "nf": 5,
+    "nw": 0,
+    "sekunden": 0,
+    "speicher_mb": 0
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "USGS 3DEP, Laserscan 1 m (Oregon Südost 2022)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungsweg: Wegsuche mit BRouter auf OpenStreetMap",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

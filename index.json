@@ -1386,6 +1386,17 @@
   "version": 1
  },
  {
+  "nr": 137,
+  "ordner": "massiv_137_smith_rock_state_park",
+  "name": "Smith Rock State Park",
+  "art": "Klettergarten",
+  "welle": 3,
+  "felder": 272,
+  "routen": 24,
+  "mb": 0.5,
+  "version": 1
+ },
+ {
   "nr": 138,
   "ordner": "massiv_138_navajo_volcanic_field",
   "name": "Navajo Volcanic Field",
