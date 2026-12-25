@@ -1,0 +1,17 @@
+Widersprüche im Massiv 188, 82962 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    132  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 667 (x 7884, y 4024) 3243 bis 3253 m, 57 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 16903 (x 7912, y 13736) 3534 bis 3537 m, 36 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 33575 (x 24445, y 17830) 3228 bis 3241 m, 40 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 49583 (x 8341, y 18814) 3008 bis 3033 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 78900 (x 15878, y 19783) 3410 bis 3422 m, 44 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS    188  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2076 (x 9133, y 5400) 3620 bis 3654 m, 36 Grad, Leichter Fels, Boden Moräne, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 38068 (x 25360, y 19257) 2909 bis 2944 m, 35 Grad, Leichter Fels, Boden Wald, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 60303 (x 11807, y 12069) 3740 bis 3750 m, 27 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 75947 (x 17876, y 16877) 3806 bis 3842 m, 69 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 81694 (x 13901, y 11655) 3398 bis 3426 m, 65 Grad, Eiswand, Boden Eis, Fels 6, Eis 5, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Erstbesteigung vom Washakie Pass (East Ledge) geht zwischendurch 493 m bergab
+HINWEIS        Route Leichtester Weg (über das Plateau vom Dog Tooth) geht zwischendurch 184 m bergab
+WIDERSPRUCHSFREI: ja

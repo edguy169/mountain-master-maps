@@ -2409,6 +2409,17 @@
   "version": 1
  },
  {
+  "nr": 188,
+  "ordner": "massiv_188_wind_river_range_wolfs_head",
+  "name": "Wind River Range, Wolf’s Head",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 82962,
+  "routen": 57,
+  "mb": 33.5,
+  "version": 1
+ },
+ {
   "nr": 191,
   "ordner": "massiv_191_rwenzori",
   "name": "Rwenzori",

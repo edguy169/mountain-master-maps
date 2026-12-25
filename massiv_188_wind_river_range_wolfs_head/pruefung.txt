@@ -1,0 +1,18 @@
+1. Felder 82962, Punkte im Gelände 51581124, Punkte in Wandnetzen 890767
+   Stück 235.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Mount Hooker             echt  3811 Modell  3813 
+2. Gipfel Monolith Peak            echt  3710 Modell  3711 
+2. Gipfel Wolf’s Head              echt  3703 Modell  3705 
+2. Gipfel Pingora Peak             echt  3610 Modell  3620 
+3. Routen 51 (belegt 34, teilweise 11, geschätzt 6, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 6, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 30 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 88, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 59 %
+8. Weitab große Felder: 4313, im Mittel 28051 m² (alle anderen Felder im Gelände von oben: 62600, im Mittel 3132 m²)
+9. Rand des Stücks 235.1: Randlinie mit 732 Punkten, geschlossen ja | Randfelder 1068, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 57 (mit Namen 33, nach der Höhe benannt 24) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 34.3 MB
+FERTIG: ja
