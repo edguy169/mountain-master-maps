@@ -29,3 +29,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - **Wegpunkte.** 0 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
 - Die Höhen sind ein Laserscan mit 1 m (über Mapterhorn). Dächer und Überhänge zeigt er nicht, dort sind die Wände etwas zu flach.
 - Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.
+- Der Erste Hinkelstein ist im Laserscan nur 8 bis 10 m hoch, die Lage stammt aus der Landkarte.
