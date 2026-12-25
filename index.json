@@ -1380,10 +1380,10 @@
   "name": "Cordillera Real, Huayna Potosí",
   "art": "Massiv",
   "welle": 3,
-  "felder": 54792,
+  "felder": 58680,
   "routen": 33,
-  "mb": 14.0,
-  "version": 2
+  "mb": 14.5,
+  "version": 3
  },
  {
   "nr": 97,

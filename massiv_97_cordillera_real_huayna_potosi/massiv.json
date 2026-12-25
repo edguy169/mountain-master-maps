@@ -548,14 +548,14 @@
   "res": 10.0,
   "bis_stufe": 2,
   "quelle": "Sentinel-2 L2A",
-  "datum": "2019 bis 2025"
+  "datum": "20190731, 20200630, 20220615, 20230804, 20240609"
  },
  "maske": "gelaende/maske.png",
  "maske_ansicht": "gelaende/maske_ansicht.png",
  "felsfarbe": [
-  0.209,
-  0.194,
-  0.174
+  0.141,
+  0.123,
+  0.097
  ],
  "stueck": {
   "nr": "118.1",
@@ -605,7 +605,7 @@
     6495.8,
     4806.8
    ],
-   "felder_von": 54051,
+   "felder_von": 57939,
    "felder": 203
   },
   {
@@ -616,7 +616,7 @@
     7471.9,
     5024.5
    ],
-   "felder_von": 54254,
+   "felder_von": 58142,
    "felder": 75
   },
   {
@@ -627,7 +627,7 @@
     5307.9,
     4243.6
    ],
-   "felder_von": 54329,
+   "felder_von": 58217,
    "felder": 47
   },
   {
@@ -638,7 +638,7 @@
     3965.8,
     4783.1
    ],
-   "felder_von": 54376,
+   "felder_von": 58264,
    "felder": 39
   },
   {
@@ -649,7 +649,7 @@
     5586.9,
     5012.6
    ],
-   "felder_von": 54415,
+   "felder_von": 58303,
    "felder": 36
   },
   {
@@ -660,7 +660,7 @@
     6925.8,
     5141.5
    ],
-   "felder_von": 54451,
+   "felder_von": 58339,
    "felder": 33
   },
   {
@@ -671,7 +671,7 @@
     6643.6,
     5295.1
    ],
-   "felder_von": 54484,
+   "felder_von": 58372,
    "felder": 29
   },
   {
@@ -682,7 +682,7 @@
     8545.8,
     4843.6
    ],
-   "felder_von": 54513,
+   "felder_von": 58401,
    "felder": 28
   },
   {
@@ -693,7 +693,7 @@
     10364.3,
     4688.8
    ],
-   "felder_von": 54541,
+   "felder_von": 58429,
    "felder": 26
   },
   {
@@ -704,7 +704,7 @@
     4958.7,
     4916.5
    ],
-   "felder_von": 54567,
+   "felder_von": 58455,
    "felder": 23
   },
   {
@@ -715,7 +715,7 @@
     7170.3,
     5253.8
    ],
-   "felder_von": 54590,
+   "felder_von": 58478,
    "felder": 9
   },
   {
@@ -726,7 +726,7 @@
     17134.4,
     5646.3
    ],
-   "felder_von": 54599,
+   "felder_von": 58487,
    "felder": 86
   },
   {
@@ -737,7 +737,7 @@
     12349.5,
     4257.4
    ],
-   "felder_von": 54685,
+   "felder_von": 58573,
    "felder": 41
   },
   {
@@ -748,7 +748,7 @@
     15987.1,
     5286.9
    ],
-   "felder_von": 54726,
+   "felder_von": 58614,
    "felder": 27
   },
   {
@@ -759,7 +759,7 @@
     14213.5,
     5044.4
    ],
-   "felder_von": 54753,
+   "felder_von": 58641,
    "felder": 25
   },
   {
@@ -770,7 +770,7 @@
     15881.9,
     5532.8
    ],
-   "felder_von": 54778,
+   "felder_von": 58666,
    "felder": 14
   }
  ],
@@ -861,36 +861,36 @@
    "bild": 4
   }
  ],
- "felder": 54792,
- "felder_gelaende": 54051,
+ "felder": 58680,
+ "felder_gelaende": 57939,
  "routen": 33,
  "bau": {
-  "sekunden": 390,
-  "speicher_mb": 2548,
+  "sekunden": 348,
+  "speicher_mb": 2515,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 23798,
-    "nf": 24346,
+    "n0": 27245,
+    "nf": 27793,
     "nw": 11,
-    "sekunden": 181,
-    "speicher_mb": 2548
+    "sekunden": 175,
+    "speicher_mb": 2515
    },
    {
     "nr": 2,
-    "n0": 25396,
-    "nf": 25589,
+    "n0": 25858,
+    "nf": 26051,
     "nw": 5,
-    "sekunden": 149,
-    "speicher_mb": 2449
+    "sekunden": 124,
+    "speicher_mb": 2437
    },
    {
     "nr": 3,
-    "n0": 4857,
-    "nf": 4857,
+    "n0": 4836,
+    "nf": 4836,
     "nw": 0,
-    "sekunden": 45,
-    "speicher_mb": 978
+    "sekunden": 37,
+    "speicher_mb": 970
    }
   ]
  },
