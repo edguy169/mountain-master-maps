@@ -1,0 +1,17 @@
+1. Felder 112387, Punkte im Gelände 26053731, Punkte in Wandnetzen 536692
+   Stück 32.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Grignetta                echt  2177 Modell  2170 
+2. Gipfel Resegone                 echt  1875 Modell  1872 
+2. Gipfel Grigna Settentrionale    echt  2409 Modell  2400 
+3. Routen 22 (belegt 8, teilweise 12, geschätzt 2, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 6, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 16 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 43, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 70 %
+8. Weitab große Felder: 53, im Mittel 7295 m² (alle anderen Felder im Gelände von oben: 102624, im Mittel 2275 m²)
+9. Rand des Stücks 32.1: Randlinie mit 549 Punkten, geschlossen ja | Randfelder 1337, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 52 (mit Namen 52, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 25.2 MB
+FERTIG: ja

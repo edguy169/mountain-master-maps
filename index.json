@@ -429,6 +429,17 @@
   "version": 1
  },
  {
+  "nr": 37,
+  "ordner": "massiv_37_grigna_und_resegone",
+  "name": "Grigna und Resegone",
+  "art": "Massiv",
+  "welle": 2,
+  "felder": 112387,
+  "routen": 28,
+  "mb": 24.6,
+  "version": 1
+ },
+ {
   "nr": 38,
   "ordner": "massiv_38_mount_whitney",
   "name": "High Sierra, Mount Whitney",
