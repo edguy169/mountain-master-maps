@@ -484,6 +484,17 @@
   "version": 1
  },
  {
+  "nr": 58,
+  "ordner": "massiv_58_vulkane_der_nordinsel_taranaki",
+  "name": "Vulkane der Nordinsel, Taranaki",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 35025,
+  "routen": 12,
+  "mb": 9.7,
+  "version": 1
+ },
+ {
   "nr": 60,
   "ordner": "massiv_60_ben_nevis_und_glencoe",
   "name": "Ben Nevis und Glencoe",
