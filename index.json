@@ -2882,6 +2882,17 @@
   "version": 1
  },
  {
+  "nr": 232,
+  "ordner": "massiv_232_huangshan_massif",
+  "name": "Huangshan Massif",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 24997,
+  "routen": 3,
+  "mb": 6.2,
+  "version": 1
+ },
+ {
   "nr": 233,
   "ordner": "massiv_233_jayawijaya_mountains_puncak_mandala",
   "name": "Jayawijaya Mountains, Puncak Mandala",
