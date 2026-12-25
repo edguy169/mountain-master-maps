@@ -1,0 +1,16 @@
+Widersprüche im Massiv 213, 79243 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      8  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 30121 (x 19576, y 19277) 2532 bis 2589 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 39094 (x 8747, y 15946) 2273 bis 2291 m, 47 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 41800 (x 8664, y 17411) 2511 bis 2569 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 44209 (x 4864, y 18184) 2398 bis 2437 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 78621 (x 14494, y 16250) 2483 bis 2532 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     57  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 9719 (x 26739, y 15968) 2752 bis 2807 m, 36 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 23328 (x 22311, y 14385) 2398 bis 2409 m, 39 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 41403 (x 8472, y 17212) 2487 bis 2500 m, 32 Grad, Quergang, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 41736 (x 8379, y 17342) 2614 bis 2638 m, 48 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 79238 (x 19015, y 13835) 1746 bis 1786 m, 68 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+HINWEIS        Route Rila-Höhenweg über Musala (von Westen und Süden) geht zwischendurch 311 m bergab
+WIDERSPRUCHSFREI: ja

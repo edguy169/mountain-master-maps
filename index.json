@@ -2992,6 +2992,17 @@
   "version": 1
  },
  {
+  "nr": 213,
+  "ordner": "massiv_213_rila",
+  "name": "Rila",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 79243,
+  "routen": 19,
+  "mb": 22.2,
+  "version": 1
+ },
+ {
   "nr": 215,
   "ordner": "massiv_215_trans_alay_range",
   "name": "Trans-Alay Range",
