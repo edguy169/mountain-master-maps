@@ -2585,6 +2585,17 @@
   "version": 1
  },
  {
+  "nr": 223,
+  "ordner": "massiv_223_ross_island_mount_erebus",
+  "name": "Ross Island, Mount Erebus",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 18995,
+  "routen": 6,
+  "mb": 7.4,
+  "version": 1
+ },
+ {
   "nr": 225,
   "ordner": "massiv_225_vatnajoekull_oerfi",
   "name": "Vatnajökull / Öræfi",
