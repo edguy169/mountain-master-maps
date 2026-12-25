@@ -1661,6 +1661,17 @@
   "version": 1
  },
  {
+  "nr": 112,
+  "ordner": "massiv_112_kishtwar",
+  "name": "Kishtwar",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 559048,
+  "routen": 33,
+  "mb": 81.9,
+  "version": 1
+ },
+ {
   "nr": 113,
   "ordner": "massiv_113_southern_carpathians_costila",
   "name": "Southern Carpathians, Coștila",
