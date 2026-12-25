@@ -6,10 +6,10 @@ HINWEIS    719  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 257379 (x 18951, y 17887) 1787 bis 1804 m, 42 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 372080 (x 23823, y 19456) 1835 bis 1865 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 652361 (x 44530, y 47903) 1842 bis 1858 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    206  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    203  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3104 (x 34363, y 23031) 2236 bis 2240 m, 4 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 3
-             Feld 105371 (x 20039, y 27249) 2878 bis 2945 m, 58 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 362824 (x 21233, y 27765) 1969 bis 2013 m, 17 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 1
+             Feld 104793 (x 19828, y 27178) 2769 bis 2831 m, 46 Grad, Kamin, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 353961 (x 21268, y 25007) 2602 bis 2667 m, 40 Grad, Kamin, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 521329 (x 36758, y 28409) 2870 bis 2910 m, 72 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
              Feld 632147 (x 35818, y 21312) 2678 bis 2722 m, 85 Grad, Kamin, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Vogelwild, Südostpfeiler der Punta Ombretta geht zwischendurch 195 m bergab
