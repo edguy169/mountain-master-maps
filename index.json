@@ -814,6 +814,17 @@
   "version": 1
  },
  {
+  "nr": 92,
+  "ordner": "massiv_92_cederberg",
+  "name": "Cederberg",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 30426,
+  "routen": 13,
+  "mb": 8.1,
+  "version": 1
+ },
+ {
   "nr": 93,
   "ordner": "massiv_93_snowy_mountains",
   "name": "Snowy Mountains",
