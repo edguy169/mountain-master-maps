@@ -1,0 +1,18 @@
+Widersprüche im Massiv 222, 85562 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     16  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 12449 (x 4605, y 16480) 1977 bis 1984 m, 48 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 25765 (x 14464, y 9407) 1147 bis 1172 m, 41 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 49229 (x 10490, y 20520) 663 bis 672 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 57888 (x 9345, y 5130) 1681 bis 1687 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 83281 (x 11677, y 12958) 1507 bis 1553 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    125  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1253 (x 8511, y 12938) 1473 bis 1531 m, 34 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 11054 (x 7936, y 16143) 2336 bis 2368 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 15526 (x 10059, y 17334) 1926 bis 1980 m, 49 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 63415 (x 10314, y 6314) 1369 bis 1415 m, 36 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 85404 (x 11532, y 4710) 1742 bis 1778 m, 56 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Erstbesteigung 1907 über Humes und Hoh Glacier geht zwischendurch 202 m bergab
+HINWEIS        Route Browne und Parker 1907 bis zum Middle Peak geht zwischendurch 202 m bergab
+HINWEIS        Route Anmarsch über die Bailey Range und Humes Glacier geht zwischendurch 835 m bergab
+WIDERSPRUCHSFREI: ja

@@ -3113,6 +3113,17 @@
   "version": 1
  },
  {
+  "nr": 222,
+  "ordner": "massiv_222_olympic_mountains",
+  "name": "Olympic Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 85562,
+  "routen": 9,
+  "mb": 21.2,
+  "version": 1
+ },
+ {
   "nr": 223,
   "ordner": "massiv_223_ross_island_mount_erebus",
   "name": "Ross Island, Mount Erebus",
