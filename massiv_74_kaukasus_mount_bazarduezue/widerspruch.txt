@@ -1,0 +1,15 @@
+Widersprüche im Massiv 74, 27657 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 2524 (x 8097, y 6828) 2609 bis 2651 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 17302 (x 7372, y 15161) 3174 bis 3197 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     67  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 465 (x 10313, y 4610) 3371 bis 3439 m, 60 Grad, Platte, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 7187 (x 8281, y 9673) 3985 bis 4033 m, 47 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 9765 (x 8510, y 10565) 4355 bis 4361 m, 41 Grad, Firngrat, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 17490 (x 6894, y 15350) 3270 bis 3279 m, 10 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 27654 (x 10245, y 4550) 3338 bis 3366 m, 64 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+HINWEIS        Route Nordostgrat (Ostgrat) vom Kurusch-Pass, Dagestaner Normalweg geht zwischendurch 263 m bergab
+HINWEIS        Route Südgrat, aserbaidschanischer Normalweg geht zwischendurch 189 m bergab
+HINWEIS        Route Westhang von Kurusch geht zwischendurch 256 m bergab
+WIDERSPRUCHSFREI: ja

@@ -1,0 +1,438 @@
+{
+ "format": 1,
+ "nr": 74,
+ "name": "Kaukasus, Mount Bazardüzü",
+ "ordner": "massiv_74_kaukasus_mount_bazarduezue",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32638,
+ "ursprung": [
+  731402.5,
+  4577697.5
+ ],
+ "groesse": [
+  18195.0,
+  18945.0
+ ],
+ "zmin": 1998.297607421875,
+ "zmax": 4466.0,
+ "halbkugel": "N",
+ "hauptwind_grad": 264,
+ "baumgrenze": 2650,
+ "schneegrenze": 3550,
+ "raster": {
+  "res": 5.0,
+  "nx": 3640,
+  "ny": 3790
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1750.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 910,
+    "ny": 948
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1820,
+    "ny": 1895
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3640,
+    "ny": 3790
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "2": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.7,
+    "mittel": 0.151,
+    "grob": 0.148
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 15,
+     "ohne_eigene_hoehe": 0.237
+    },
+    {
+     "stufe": 2,
+     "kacheln": 46,
+     "ohne_eigene_hoehe": 0.375
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.308,
+  0.268,
+  0.2
+ ],
+ "stueck": {
+  "nr": "74.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 118.2,
+  "einheiten": 2,
+  "nebengipfel": 5
+ },
+ "wandnetze": [
+  "e01a000"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [],
+ "ansichten_von": [],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    10214.3,
+    4526.1,
+    3303.9
+   ],
+   "felder_von": 27641,
+   "felder": 16
+  }
+ ],
+ "waende": [],
+ "felder": 27657,
+ "felder_gelaende": 27641,
+ "routen": 11,
+ "bau": {
+  "sekunden": 175,
+  "speicher_mb": 2359,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 18659,
+    "nf": 18675,
+    "nw": 1,
+    "sekunden": 117,
+    "speicher_mb": 2359
+   },
+   {
+    "nr": 2,
+    "n0": 8982,
+    "nf": 8982,
+    "nw": 0,
+    "sekunden": 54,
+    "speicher_mb": 1332
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-90 (90 m, auf 30 m umgerechnet), © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm. Die 30-m-Kacheln sind für Aserbaidschan nicht frei erhältlich.",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

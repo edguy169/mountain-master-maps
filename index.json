@@ -749,6 +749,17 @@
  },
  {
   "nr": 74,
+  "ordner": "massiv_74_kaukasus_mount_bazarduezue",
+  "name": "Kaukasus, Mount Bazardüzü",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 27657,
+  "routen": 11,
+  "mb": 7.4,
+  "version": 1
+ },
+ {
+  "nr": 74,
   "ordner": "massiv_74_kaukasus_mount_elbrus",
   "name": "Kaukasus, Mount Elbrus",
   "art": "Massiv",
