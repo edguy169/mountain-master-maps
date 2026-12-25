@@ -748,6 +748,17 @@
   "version": 2
  },
  {
+  "nr": 64,
+  "ordner": "massiv_64_lake_district",
+  "name": "Lake District",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 34719,
+  "routen": 30,
+  "mb": 9.2,
+  "version": 1
+ },
+ {
   "nr": 66,
   "ordner": "massiv_66_snowdonia",
   "name": "Snowdonia",
