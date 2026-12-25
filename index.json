@@ -1650,6 +1650,17 @@
   "version": 1
  },
  {
+  "nr": 125,
+  "ordner": "massiv_125_krimgebirge",
+  "name": "Krimgebirge",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 20141,
+  "routen": 9,
+  "mb": 4.6,
+  "version": 1
+ },
+ {
   "nr": 126,
   "ordner": "massiv_126_tasmanien_cradle_mountain",
   "name": "Tasmanien, Cradle Mountain",
