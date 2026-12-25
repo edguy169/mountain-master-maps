@@ -1,0 +1,50 @@
+[
+{
+"art": "gipfel",
+"name": "Mount Kirkpatrick",
+"x": 6970.0,
+"y": 8465.0,
+"z": 4528,
+"feld": 3989,
+"hoehe_echt": 4528,
+"hoehe_modell": 4508,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 4.496",
+"x": 7205.0,
+"y": 9475.0,
+"z": 4496,
+"feld": 5452,
+"hoehe_echt": 4496,
+"hoehe_modell": 4496,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_KIRKPATRICK",
+"schartenhoehe": 125,
+"hoehe_karte": null
+},
+{
+"art": "gipfel",
+"name": "Fleming Summit",
+"x": 5500.0,
+"y": 8095.0,
+"z": 4358,
+"feld": 3307,
+"hoehe_echt": 4358,
+"hoehe_modell": 4358,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter, Name OpenStreetMap",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_KIRKPATRICK",
+"schartenhoehe": 59,
+"hoehe_karte": null
+}
+]

@@ -2772,6 +2772,17 @@
   "version": 1
  },
  {
+  "nr": 239,
+  "ordner": "massiv_239_queen_alexandra_range_mount_kirkpatrick",
+  "name": "Queen Alexandra Range, Mount Kirkpatrick",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 10076,
+  "routen": 3,
+  "mb": 3.8,
+  "version": 1
+ },
+ {
   "nr": 242,
   "ordner": "massiv_242_yulong_snow_mountains",
   "name": "Yulong Snow Mountains",
