@@ -462,6 +462,17 @@
   "version": 1
  },
  {
+  "nr": 49,
+  "ordner": "massiv_49_hida_gebirge_norden",
+  "name": "Hida-Gebirge, Norden",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 331153,
+  "routen": 37,
+  "mb": 63.8,
+  "version": 1
+ },
+ {
   "nr": 51,
   "ordner": "massiv_51_tanigawa_gebirge",
   "name": "Tanigawa-Gebirge",

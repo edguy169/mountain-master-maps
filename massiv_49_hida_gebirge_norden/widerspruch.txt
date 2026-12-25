@@ -1,0 +1,23 @@
+Widersprüche im Massiv 49, 331153 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS    101  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 190 (x 23252, y 5750) 1613 bis 1624 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 99944 (x 8335, y 29975) 2339 bis 2343 m, 37 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 162488 (x 33332, y 6112) 933 bis 945 m, 43 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 199405 (x 19152, y 15200) 2095 bis 2106 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 329689 (x 19822, y 18951) 1714 bis 1774 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    128  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 10740 (x 18820, y 9000) 1895 bis 1903 m, 48 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 75126 (x 10581, y 25898) 2479 bis 2534 m, 42 Grad, Platte, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 82250 (x 9508, y 26799) 2813 bis 2841 m, 36 Grad, Platte, Boden Wiese, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 237287 (x 22000, y 25328) 2298 bis 2326 m, 41 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 4, Eis 2, Griffe 1, Haken 0, Lager 0
+             Feld 331003 (x 22283, y 18036) 2190 bis 2230 m, 81 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Von Westen über den Shozu Grat (清水尾根) geht zwischendurch 407 m bergab
+HINWEIS        Route Komado Grat von Westen (小窓尾根) geht zwischendurch 352 m bergab
+HINWEIS        Route Acht Türme Grat (八ツ峰主稜) geht zwischendurch 266 m bergab
+HINWEIS        Route Über den Tomi Rücken (遠見尾根) geht zwischendurch 294 m bergab
+HINWEIS        Route Gratweg von Norden, Begehung 1908 (後立山縦走) geht zwischendurch 362 m bergab
+HINWEIS        Route Über den Happo Grat und Karamatsu (八方尾根) geht zwischendurch 362 m bergab
+HINWEIS        Route Über den Akaiwa Grat (赤岩尾根) geht zwischendurch 293 m bergab
+HINWEIS        Route Tengu Grat (天狗尾根) geht zwischendurch 225 m bergab
+WIDERSPRUCHSFREI: ja
