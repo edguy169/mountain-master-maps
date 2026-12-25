@@ -484,6 +484,17 @@
   "version": 1
  },
  {
+  "nr": 52,
+  "ordner": "massiv_52_akaishi_gebirge_aka_dake",
+  "name": "Akaishi-Gebirge, Aka-dake",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 199633,
+  "routen": 33,
+  "mb": 49.1,
+  "version": 1
+ },
+ {
   "nr": 54,
   "ordner": "massiv_54_fuji",
   "name": "Fuji",
