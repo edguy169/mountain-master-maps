@@ -32,3 +32,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Old Friends in Stanage ist ohne Linie, weil die Recherche keinen Verlauf nennt.
 - Die leichten Wege und Abstiege hinter den Kanten sind geschätzt.
 - Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.
+- Curbar Edge ist an mehreren Stellen unterbrochen und steht deshalb in sechs Wandstücken. Right Eliminate, Lhorla, Moon Walk und Campion Groove lagen an niedrigen Stellen der Kante und sind auf das nächste hohe Stück gerückt, um 5 bis 55 m, geschätzt.
