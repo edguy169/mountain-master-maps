@@ -1,4 +1,4 @@
-1. Felder 18995, Punkte im Gelände 36054153, Punkte in Wandnetzen 7832
+1. Felder 21378, Punkte im Gelände 37633167, Punkte in Wandnetzen 7769
    Stück 274.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel Mount Erebus             echt  3794 Modell  3794 
@@ -8,8 +8,8 @@
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
    Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 0 in selbst gefundenen | Löcher: 0 und 0
    Bilder von vorn für selbst gefundene Wände: 1, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 51 %
-8. Weitab große Felder: 358, im Mittel 19054 m² (alle anderen Felder im Gelände von oben: 18503, im Mittel 16065 m²)
-9. Rand des Stücks 274.1: Randlinie mit 604 Punkten, geschlossen ja | Randfelder 670, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+8. Weitab große Felder: 389, im Mittel 18514 m² (alle anderen Felder im Gelände von oben: 20849, im Mittel 16860 m²)
+9. Rand des Stücks 274.1: Randlinie mit 591 Punkten, geschlossen ja | Randfelder 645, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 4 (mit Namen 4, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 7.6 MB
+6. Datenmenge 8.1 MB
 FERTIG: ja

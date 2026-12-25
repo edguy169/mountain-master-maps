@@ -1,13 +1,11 @@
-Widersprüche im Massiv 223, 18995 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 223, 21378 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 15553 (x 2935, y 9380) 20 bis 28 m, 46 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 15555 (x 2930, y 9397) 17 bis 26 m, 50 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 18329 (x 4548, y 14070) -2 bis 20 m, 47 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS     80  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 708 (x 28369, y 3619) 2336 bis 2385 m, 30 Grad, Firngrat, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 7071 (x 25299, y 10598) 3378 bis 3438 m, 45 Grad, Firngrat, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 16008 (x 2415, y 10163) 2 bis 36 m, 68 Grad, Platte, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
-             Feld 18460 (x 4915, y 14680) 61 bis 66 m, 37 Grad, Felsgrat, Boden Moräne, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 18987 (x 26805, y 9607) 3694 bis 3738 m, 75 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 14288 (x 2985, y 9245) 15 bis 24 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     86  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2184 (x 27808, y 4813) 2878 bis 2928 m, 45 Grad, Felsgrat, Boden Fels, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 12906 (x 8733, y 19450) 49 bis 59 m, 14 Grad, Randkluft, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 15065 (x 2223, y 10493) -2 bis 36 m, 59 Grad, Platte, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 17247 (x 4820, y 14636) -2 bis 32 m, 35 Grad, Leichter Fels, Boden Moräne, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 21376 (x 27088, y 9587) 3702 bis 3746 m, 82 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
 WIDERSPRUCHSFREI: ja
