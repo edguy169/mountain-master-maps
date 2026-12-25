@@ -2476,6 +2476,17 @@
  },
  {
   "nr": 229,
+  "ordner": "massiv_229_ethiopian_highlands_abuna_yosef",
+  "name": "Ethiopian Highlands, Abuna Yosef",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 20909,
+  "routen": 4,
+  "mb": 6.9,
+  "version": 1
+ },
+ {
+  "nr": 229,
   "ordner": "massiv_229_ethiopian_highlands_ras_dashen",
   "name": "Ethiopian Highlands, Ras Dashen",
   "art": "Massiv",
