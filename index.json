@@ -2057,6 +2057,17 @@
   "version": 1
  },
  {
+  "nr": 154,
+  "ordner": "massiv_154_la_pedriza",
+  "name": "La Pedriza",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 10267,
+  "routen": 8,
+  "mb": 2.7,
+  "version": 1
+ },
+ {
   "nr": 155,
   "ordner": "massiv_155_nideggen_in_der_eifel",
   "name": "Nideggen in der Eifel",

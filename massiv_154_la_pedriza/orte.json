@@ -1,0 +1,48 @@
+[
+{
+"art": "gipfel",
+"name": "El Yelmo",
+"x": 4210.0,
+"y": 3855.0,
+"z": 1717,
+"feld": 3063,
+"hoehe_echt": 1717,
+"hoehe_modell": 1714,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "markant",
+"name": "Fuß der Südwand",
+"x": 4189.6,
+"y": 3983.8,
+"z": 1600,
+"feld": 3474,
+"hoehe_echt": 1600,
+"hoehe_modell": 1634,
+"baujahr": null,
+"lager": null,
+"unterkunft": null,
+"quelle": "https://api.camptocamp.org/routes/1816880",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 1.715",
+"x": 4895.0,
+"y": 3315.0,
+"z": 1715,
+"feld": 1799,
+"hoehe_echt": 1715,
+"hoehe_modell": 1715,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "NEU_La Pedriza_El Yelmo",
+"schartenhoehe": 263,
+"hoehe_karte": null
+}
+]
