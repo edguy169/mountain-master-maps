@@ -2123,6 +2123,17 @@
   "version": 1
  },
  {
+  "nr": 201,
+  "ordner": "massiv_201_kongur_tagh",
+  "name": "Kongur Tagh",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 191542,
+  "routen": 15,
+  "mb": 28.1,
+  "version": 1
+ },
+ {
   "nr": 202,
   "ordner": "massiv_202_northern_patagonian_icefield_monte_san_lorenzo",
   "name": "Northern Patagonian Icefield, Monte San Lorenzo",
