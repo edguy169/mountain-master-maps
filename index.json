@@ -2200,6 +2200,17 @@
   "version": 1
  },
  {
+  "nr": 251,
+  "ordner": "massiv_251_watkins_range",
+  "name": "Watkins Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 27019,
+  "routen": 7,
+  "mb": 4.0,
+  "version": 1
+ },
+ {
   "nr": 252,
   "ordner": "abenteuer_suedpol",
   "name": "Auf Skiern zum Südpol",
