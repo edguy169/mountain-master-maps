@@ -4,8 +4,8 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Was | Wert |
 |---|---|
-| Fläche | 65,7 km² |
-| Felder | 26.998, davon 21.153 im Gelände |
+| Fläche | 65,8 km² |
+| Felder | 27.000, davon 21.163 im Gelände |
 | Routen | 10 mit eigener Linie, dazu 0 Verweise |
 | Nebengipfel | 7 |
 | Datenmenge | 8,8 MB |
@@ -21,7 +21,7 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 | | |
 |---|---|
 | Lawinen | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
-| Steinschlag | 70,4 % / 20,2 % / 6,5 % / 2,9 % |
+| Steinschlag | 98,8 % / 1,1 % / 0,1 % / 0,0 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
 ## Geschätzt oder vereinfacht
@@ -34,3 +34,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Die Wegpunkte der Recherche lagen 30 bis 70 m zu weit hinten auf der Hochfläche. Sie sind quer zur Wand zur Schlucht geschoben, bis ihre Höhe im Gelände stimmt. Jede Route steigt gerade am Rand aus. Die Reihenfolge entlang der Wand stammt aus der Recherche, der genaue Verlauf ist geschätzt.
 - Das Stück hat 65 km² statt 113 km² in der Liste, die Grenze ist ein Ring um die Wand. Vorschlag, so lassen, es gibt nur dieses eine Ziel.
 - Baumgrenze 1.900 m und Schneegrenze 3.200 m sind geschätzt und liegen über dem ganzen Stück.
+- Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2).

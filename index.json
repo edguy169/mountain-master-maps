@@ -1787,10 +1787,10 @@
   "name": "Verdon Gorge",
   "art": "Massiv",
   "welle": 3,
-  "felder": 26998,
+  "felder": 27000,
   "routen": 10,
   "mb": 8.6,
-  "version": 1
+  "version": 2
  },
  {
   "nr": 136,
