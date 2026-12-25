@@ -1,0 +1,17 @@
+Widersprüche im Massiv 49, 104469 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 3349 (x 10741, y 12704) 3076 bis 3093 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 31490 (x 10015, y 17164) 1663 bis 1694 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 49761 (x 11385, y 4793) 1671 bis 1683 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 66737 (x 3530, y 7280) 2007 bis 2014 m, 47 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 103877 (x 13279, y 11575) 2206 bis 2238 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    130  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1067 (x 13347, y 12226) 1751 bis 1819 m, 19 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 1
+             Feld 3976 (x 10567, y 12841) 3049 bis 3074 m, 45 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 17468 (x 10676, y 15029) 2523 bis 2580 m, 49 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 73606 (x 10256, y 8250) 3021 bis 3072 m, 43 Grad, Kamin, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 104395 (x 8169, y 5637) 2358 bis 2382 m, 70 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Durch die Takidani Schlucht über die Rinne A (滝谷A沢) geht zwischendurch 250 m bergab
+HINWEIS        Route Höhenweg vom Yari über die Gratlinie zum Oku Hotaka (槍穂高縦走) geht zwischendurch 436 m bergab
+WIDERSPRUCHSFREI: ja

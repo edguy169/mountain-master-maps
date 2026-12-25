@@ -451,6 +451,17 @@
   "version": 3
  },
  {
+  "nr": 49,
+  "ordner": "massiv_49_hida_gebirge_hotaka_dake",
+  "name": "Hida-Gebirge, Hotaka-dake",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 104469,
+  "routen": 55,
+  "mb": 22.5,
+  "version": 1
+ },
+ {
   "nr": 54,
   "ordner": "massiv_54_fuji",
   "name": "Fuji",
