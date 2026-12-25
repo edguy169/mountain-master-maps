@@ -627,6 +627,17 @@
   "version": 1
  },
  {
+  "nr": 75,
+  "ordner": "massiv_75_north_cascades_early_winters_spires",
+  "name": "North Cascades, Early Winters Spires",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 114425,
+  "routen": 37,
+  "mb": 37.1,
+  "version": 1
+ },
+ {
   "nr": 76,
   "ordner": "massiv_76_front_range",
   "name": "Front Range",
