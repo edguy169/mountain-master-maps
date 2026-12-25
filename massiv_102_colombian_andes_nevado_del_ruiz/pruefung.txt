@@ -1,4 +1,4 @@
-1. Felder 64601, Punkte im Gelände 47370420, Punkte in Wandnetzen 25582
+1. Felder 64856, Punkte im Gelände 47370420, Punkte in Wandnetzen 25582
    Stück 129.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel Nevado del Tolima        echt  5215 Modell  5218 
@@ -9,8 +9,8 @@
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
    Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 0 in selbst gefundenen | Löcher: 0 und 0
    Bilder von vorn für selbst gefundene Wände: 4, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 56 %
-8. Weitab große Felder: 9264, im Mittel 30039 m² (alle anderen Felder im Gelände von oben: 54903, im Mittel 3713 m²)
-9. Rand des Stücks 129.1: Randlinie mit 843 Punkten, geschlossen ja | Randfelder 1380, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+8. Weitab große Felder: 9285, im Mittel 29987 m² (alle anderen Felder im Gelände von oben: 55137, im Mittel 3699 m²)
+9. Rand des Stücks 129.1: Randlinie mit 843 Punkten, geschlossen ja | Randfelder 1395, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 20 (mit Namen 11, nach der Höhe benannt 9) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 21.4 MB
+6. Datenmenge 21.5 MB
 FERTIG: ja

@@ -796,7 +796,7 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.425,
+    "fein": 0.426,
     "mittel": 0.273,
     "grob": 0.301
    },
@@ -847,7 +847,7 @@
   "gebiet": "gelaende/gebiet.png",
   "rand": "rand.json",
   "rand_felder": "rand.bin",
-  "flaeche_km2": 439.9,
+  "flaeche_km2": 440.1,
   "einheiten": 5,
   "nebengipfel": 20
  },
@@ -883,7 +883,7 @@
     42149.2,
     2909.8
    ],
-   "felder_von": 64167,
+   "felder_von": 64422,
    "felder": 134
   },
   {
@@ -894,7 +894,7 @@
     42674.3,
     2837.0
    ],
-   "felder_von": 64301,
+   "felder_von": 64556,
    "felder": 55
   },
   {
@@ -905,7 +905,7 @@
     40084.6,
     3604.0
    ],
-   "felder_von": 64356,
+   "felder_von": 64611,
    "felder": 52
   },
   {
@@ -916,7 +916,7 @@
     41884.2,
     2892.7
    ],
-   "felder_von": 64408,
+   "felder_von": 64663,
    "felder": 29
   },
   {
@@ -927,7 +927,7 @@
     40117.9,
     3671.2
    ],
-   "felder_von": 64437,
+   "felder_von": 64692,
    "felder": 13
   },
   {
@@ -938,7 +938,7 @@
     12161.0,
     4495.9
    ],
-   "felder_von": 64450,
+   "felder_von": 64705,
    "felder": 96
   },
   {
@@ -949,7 +949,7 @@
     9064.1,
     4641.8
    ],
-   "felder_von": 64546,
+   "felder_von": 64801,
    "felder": 37
   },
   {
@@ -960,7 +960,7 @@
     4320.7,
     3490.7
    ],
-   "felder_von": 64583,
+   "felder_von": 64838,
    "felder": 18
   }
  ],
@@ -1034,36 +1034,36 @@
    "bild": 3
   }
  ],
- "felder": 64601,
- "felder_gelaende": 64167,
+ "felder": 64856,
+ "felder_gelaende": 64422,
  "routen": 10,
  "bau": {
-  "sekunden": 607,
-  "speicher_mb": 3148,
+  "sekunden": 576,
+  "speicher_mb": 3177,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 25457,
-    "nf": 25740,
+    "n0": 25467,
+    "nf": 25750,
     "nw": 5,
-    "sekunden": 196,
-    "speicher_mb": 3148
+    "sekunden": 195,
+    "speicher_mb": 3177
    },
    {
     "nr": 2,
-    "n0": 18234,
-    "nf": 18367,
+    "n0": 18484,
+    "nf": 18617,
     "nw": 2,
-    "sekunden": 158,
-    "speicher_mb": 2918
+    "sekunden": 159,
+    "speicher_mb": 2950
    },
    {
     "nr": 3,
-    "n0": 13502,
-    "nf": 13502,
+    "n0": 13497,
+    "nf": 13497,
     "nw": 0,
-    "sekunden": 181,
-    "speicher_mb": 2832
+    "sekunden": 154,
+    "speicher_mb": 2817
    },
    {
     "nr": 4,
@@ -1071,15 +1071,15 @@
     "nf": 5978,
     "nw": 1,
     "sekunden": 47,
-    "speicher_mb": 1522
+    "speicher_mb": 1540
    },
    {
     "nr": 5,
     "n0": 1014,
     "nf": 1014,
     "nw": 0,
-    "sekunden": 9,
-    "speicher_mb": 692
+    "sekunden": 8,
+    "speicher_mb": 661
    }
   ]
  },
