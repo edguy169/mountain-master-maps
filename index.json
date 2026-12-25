@@ -2750,6 +2750,17 @@
   "version": 1
  },
  {
+  "nr": 237,
+  "ordner": "massiv_237_nalakankar_himal",
+  "name": "Nalakankar Himal",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 76943,
+  "routen": 10,
+  "mb": 12.1,
+  "version": 1
+ },
+ {
   "nr": 238,
   "ordner": "massiv_238_namcha_barwa_himal",
   "name": "Namcha Barwa Himal",

@@ -1,0 +1,15 @@
+1. Felder 76943, Punkte im Gelände 10263591, Punkte in Wandnetzen 457120
+   Stück 291.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Gurla Mandhata           echt  7694 Modell  7710 
+3. Routen 8 (belegt 1, teilweise 3, geschätzt 4, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 2, davon fehlerhaft 0
+4. Bekannte Lagerplätze 0, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 14 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 30, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 69 %
+8. Weitab große Felder: 5682, im Mittel 28348 m² (alle anderen Felder im Gelände von oben: 63396, im Mittel 3350 m²)
+9. Rand des Stücks 291.1: Randlinie mit 708 Punkten, geschlossen ja | Randfelder 928, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 19 (mit Namen 0, nach der Höhe benannt 19) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 12.4 MB
+FERTIG: ja
