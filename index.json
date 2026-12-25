@@ -429,6 +429,17 @@
   "version": 1
  },
  {
+  "nr": 55,
+  "ordner": "massiv_55_uebrige_berge_in_japan_myogi",
+  "name": "Übrige Berge in Japan, Myōgi",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 45582,
+  "routen": 7,
+  "mb": 10.3,
+  "version": 1
+ },
+ {
   "nr": 56,
   "ordner": "massiv_56_fiordland",
   "name": "Fiordland",

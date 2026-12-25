@@ -1,0 +1,16 @@
+Widersprüche im Massiv 55, 45582 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     28  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1004 (x 5730, y 2795) 439 bis 446 m, 47 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11272 (x 7946, y 5217) 526 bis 551 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 17711 (x 6398, y 6153) 514 bis 536 m, 48 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 35068 (x 7071, y 8667) 676 bis 689 m, 54 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 43983 (x 5590, y 10732) 587 bis 600 m, 50 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     63  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1977 (x 4317, y 3157) 540 bis 556 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 19476 (x 9005, y 6379) 770 bis 787 m, 44 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 23884 (x 7913, y 6956) 875 bis 889 m, 39 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 32647 (x 6225, y 8273) 845 bis 899 m, 38 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 45319 (x 6597, y 4376) 866 bis 902 m, 74 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Überschreitung des südlichen Kamms (表妙義縦走) geht zwischendurch 275 m bergab
+WIDERSPRUCHSFREI: ja
