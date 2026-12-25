@@ -550,6 +550,17 @@
   "version": 1
  },
  {
+  "nr": 63,
+  "ordner": "massiv_63_black_cuillin",
+  "name": "Black Cuillin",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 22008,
+  "routen": 15,
+  "mb": 5.2,
+  "version": 1
+ },
+ {
   "nr": 66,
   "ordner": "massiv_66_snowdonia",
   "name": "Snowdonia",

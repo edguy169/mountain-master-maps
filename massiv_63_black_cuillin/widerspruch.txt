@@ -1,0 +1,16 @@
+Widersprüche im Massiv 63, 22008 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      1  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 5844 (x 8674, y 8888) 711 bis 758 m, 38 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     53  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 2697 (x 10265, y 7285) 817 bis 881 m, 34 Grad, Verschneidung, Boden Wiese, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 10870 (x 10975, y 10935) 299 bis 303 m, 35 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 13192 (x 9711, y 11826) 552 bis 599 m, 38 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 15024 (x 9055, y 12424) 895 bis 907 m, 27 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 1
+             Feld 20886 (x 5415, y 16820) 78 bis 85 m, 45 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS        Route Great Stone Chute / East Ridge geht zwischendurch 488 m bergab
+HINWEIS        Route Southwest Ridge geht zwischendurch 184 m bergab
+HINWEIS        Route Cuillin Ridge Traverse via Sgùrr Alasdair geht zwischendurch 208 m bergab
+HINWEIS        Route Southeast Ridge / Tourist Route geht zwischendurch 157 m bergab
+HINWEIS        Route West Ridge geht zwischendurch 210 m bergab
+WIDERSPRUCHSFREI: ja
