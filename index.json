@@ -1001,6 +1001,17 @@
   "version": 1
  },
  {
+  "nr": 80,
+  "ordner": "massiv_80_white_mountains_und_maine_katahdin",
+  "name": "White Mountains und Maine, Katahdin",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 14369,
+  "routen": 16,
+  "mb": 6.4,
+  "version": 1
+ },
+ {
   "nr": 81,
   "ordner": "massiv_81_ala_archa_kyrgyz_ala_too",
   "name": "Ala Archa / Kyrgyz Ala-Too",

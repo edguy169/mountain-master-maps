@@ -1,0 +1,580 @@
+{
+ "format": 1,
+ "nr": 80,
+ "name": "White Mountains und Maine, Katahdin",
+ "ordner": "massiv_80_white_mountains_und_maine_katahdin",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32619,
+ "ursprung": [
+  494902.5,
+  5091397.5
+ ],
+ "groesse": [
+  19165.0,
+  17485.0
+ ],
+ "zmin": 167.13169860839844,
+ "zmax": 1605.21044921875,
+ "halbkugel": "N",
+ "hauptwind_grad": 280,
+ "baumgrenze": 1150,
+ "schneegrenze": 2100,
+ "raster": {
+  "res": 5.0,
+  "nx": 3834,
+  "ny": 3498
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 150.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 20.0,
+    "nx": 959,
+    "ny": 875
+   },
+   {
+    "stufe": 1,
+    "res": 10.0,
+    "nx": 1917,
+    "ny": 1749
+   },
+   {
+    "stufe": 2,
+    "res": 5.0,
+    "nx": 3834,
+    "ny": 3498
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "2": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.245,
+    "mittel": 0.219,
+    "grob": 0.535
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 15,
+     "ohne_eigene_hoehe": 0.565
+    },
+    {
+     "stufe": 2,
+     "kacheln": 49,
+     "ohne_eigene_hoehe": 0.819
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 1,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.151,
+  0.144,
+  0.126
+ ],
+ "stueck": {
+  "nr": "86.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 137.5,
+  "einheiten": 1,
+  "nebengipfel": 5
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e01a003",
+  "e01a004",
+  "e01a005",
+  "e01a006",
+  "e01a007",
+  "e01a008",
+  "e01a009",
+  "e01a010"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    11370.6,
+    4938.3,
+    1154.7
+   ],
+   "felder_von": 14205,
+   "felder": 42
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    9954.2,
+    2731.7,
+    970.8
+   ],
+   "felder_von": 14247,
+   "felder": 21
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    8476.3,
+    7511.6,
+    1004.7
+   ],
+   "felder_von": 14268,
+   "felder": 18
+  },
+  {
+   "kurz": "e01a003",
+   "datei": 0,
+   "ort": [
+    11537.4,
+    8007.8,
+    1422.4
+   ],
+   "felder_von": 14286,
+   "felder": 16
+  },
+  {
+   "kurz": "e01a004",
+   "datei": 0,
+   "ort": [
+    8308.8,
+    7553.9,
+    976.4
+   ],
+   "felder_von": 14302,
+   "felder": 14
+  },
+  {
+   "kurz": "e01a005",
+   "datei": 0,
+   "ort": [
+    11342.8,
+    7733.3,
+    1297.0
+   ],
+   "felder_von": 14316,
+   "felder": 15
+  },
+  {
+   "kurz": "e01a006",
+   "datei": 0,
+   "ort": [
+    11113.3,
+    7787.0,
+    1496.7
+   ],
+   "felder_von": 14331,
+   "felder": 10
+  },
+  {
+   "kurz": "e01a007",
+   "datei": 0,
+   "ort": [
+    13008.2,
+    4219.8,
+    878.7
+   ],
+   "felder_von": 14341,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a008",
+   "datei": 0,
+   "ort": [
+    11985.8,
+    7734.4,
+    1181.4
+   ],
+   "felder_von": 14350,
+   "felder": 9
+  },
+  {
+   "kurz": "e01a009",
+   "datei": 0,
+   "ort": [
+    12124.1,
+    7708.7,
+    1272.3
+   ],
+   "felder_von": 14359,
+   "felder": 7
+  },
+  {
+   "kurz": "e01a010",
+   "datei": 0,
+   "ort": [
+    11481.1,
+    8030.0,
+    1506.9
+   ],
+   "felder_von": 14366,
+   "felder": 3
+  }
+ ],
+ "waende": [
+  {
+   "name": "Südostwand",
+   "wand": "e01a000",
+   "mitte": [
+    11370.6,
+    4938.3,
+    1154.7
+   ],
+   "blick_grad": 0,
+   "breite": 320,
+   "hoehe": 196,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  }
+ ],
+ "felder": 14369,
+ "felder_gelaende": 14205,
+ "routen": 16,
+ "bau": {
+  "sekunden": 191,
+  "speicher_mb": 2899,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 14205,
+    "nf": 14369,
+    "nw": 11,
+    "sekunden": 187,
+    "speicher_mb": 2899
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}

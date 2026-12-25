@@ -1,0 +1,10 @@
+Widersprüche im Massiv 80, 14369 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     75  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 627 (x 14027, y 3186) 640 bis 661 m, 45 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 6073 (x 7100, y 7465) 815 bis 823 m, 51 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 7038 (x 12308, y 7847) 1415 bis 1471 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 7744 (x 11887, y 8103) 1395 bis 1448 m, 48 Grad, Eiswand, Boden Firn, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+             Feld 14362 (x 12117, y 7714) 1234 bis 1294 m, 64 Grad, Eiswand, Boden Firn, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Abstieg über den Saddle Trail geht zwischendurch 698 m bergab
+WIDERSPRUCHSFREI: ja
