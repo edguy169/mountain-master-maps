@@ -731,10 +731,10 @@
   "name": "Central Cairngorms",
   "art": "Massiv",
   "welle": 3,
-  "felder": 22971,
+  "felder": 26017,
   "routen": 12,
-  "mb": 7.1,
-  "version": 1
+  "mb": 7.5,
+  "version": 2
  },
  {
   "nr": 63,

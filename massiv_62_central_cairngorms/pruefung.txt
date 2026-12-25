@@ -1,4 +1,4 @@
-1. Felder 22971, Punkte im Gelände 24474717, Punkte in Wandnetzen 2400
+1. Felder 26017, Punkte im Gelände 24737886, Punkte in Wandnetzen 2399
    Stück 57.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
    Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
 2. Gipfel Ben Macdui               echt  1309 Modell  1307 
@@ -8,8 +8,8 @@
 7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
    Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 0 in selbst gefundenen | Löcher: 0 und 0
-8. Weitab große Felder: 1870, im Mittel 36175 m² (alle anderen Felder im Gelände von oben: 21054, im Mittel 6192 m²)
-9. Rand des Stücks 57.1: Randlinie mit 619 Punkten, geschlossen ja | Randfelder 830, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
-   Nebengipfel 20 (mit Namen 20, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 7.4 MB
+8. Weitab große Felder: 2396, im Mittel 38413 m² (alle anderen Felder im Gelände von oben: 23572, im Mittel 6139 m²)
+9. Rand des Stücks 57.1: Randlinie mit 536 Punkten, geschlossen ja | Randfelder 708, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 25 (mit Namen 25, nach der Höhe benannt 0) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 7.7 MB
 FERTIG: ja

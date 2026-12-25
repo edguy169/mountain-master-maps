@@ -4,25 +4,25 @@
  "name": "Central Cairngorms",
  "ordner": "massiv_62_central_cairngorms",
  "art": "Massiv",
- "version": 1,
+ "version": 2,
  "epsg": 32630,
  "ursprung": [
-  451302.5,
+  451402.5,
   6338197.5
  ],
  "groesse": [
-  20305.0,
+  20205.0,
   24445.0
  ],
- "zmin": 289.8004455566406,
- "zmax": 1307.151611328125,
+ "zmin": 287.56365966796875,
+ "zmax": 1307.1513671875,
  "halbkugel": "N",
  "hauptwind_grad": 251,
  "baumgrenze": 600,
  "schneegrenze": 1850,
  "raster": {
   "res": 5.0,
-  "nx": 4062,
+  "nx": 4042,
   "ny": 4890
  },
  "pyramide": {
@@ -34,25 +34,25 @@
    {
     "stufe": 0,
     "res": 40.0,
-    "nx": 508,
+    "nx": 506,
     "ny": 612
    },
    {
     "stufe": 1,
     "res": 20.0,
-    "nx": 1016,
+    "nx": 1011,
     "ny": 1223
    },
    {
     "stufe": 2,
     "res": 10.0,
-    "nx": 2031,
+    "nx": 2021,
     "ny": 2445
    },
    {
     "stufe": 3,
     "res": 5.0,
-    "nx": 4062,
+    "nx": 4042,
     "ny": 4890
    }
   ],
@@ -397,6 +397,10 @@
      7
     ],
     [
+     2,
+     8
+    ],
+    [
      3,
      8
     ],
@@ -440,9 +444,9 @@
   },
   "gelaende_stufen": {
    "anteil": {
-    "fein": 0.346,
-    "mittel": 0.243,
-    "grob": 0.41
+    "fein": 0.322,
+    "mittel": 0.227,
+    "grob": 0.451
    },
    "je_stufe": [
     {
@@ -458,12 +462,12 @@
     {
      "stufe": 2,
      "kacheln": 18,
-     "ohne_eigene_hoehe": 0.633
+     "ohne_eigene_hoehe": 0.619
     },
     {
      "stufe": 3,
-     "kacheln": 67,
-     "ohne_eigene_hoehe": 0.76
+     "kacheln": 68,
+     "ohne_eigene_hoehe": 0.759
     }
    ]
   }
@@ -478,7 +482,7 @@
  "maske_ansicht": "gelaende/maske_ansicht.png",
  "felsfarbe": [
   0.215,
-  0.188,
+  0.189,
   0.149
  ],
  "stueck": {
@@ -486,9 +490,9 @@
   "gebiet": "gelaende/gebiet.png",
   "rand": "rand.json",
   "rand_felder": "rand.bin",
-  "flaeche_km2": 187.6,
-  "einheiten": 4,
-  "nebengipfel": 20
+  "flaeche_km2": 224.8,
+  "einheiten": 5,
+  "nebengipfel": 25
  },
  "wandnetze": [
   "e01a000",
@@ -504,64 +508,72 @@
    "kurz": "e01a000",
    "datei": 0,
    "ort": [
-    9544.2,
-    10422.8,
-    975.4
+    9444.5,
+    10422.6,
+    975.1
    ],
-   "felder_von": 22924,
-   "felder": 24
+   "felder_von": 25968,
+   "felder": 25
   },
   {
    "kurz": "e01a001",
    "datei": 0,
    "ort": [
-    9322.2,
+    9221.5,
     10309.2,
-    921.1
+    921.2
    ],
-   "felder_von": 22948,
-   "felder": 23
+   "felder_von": 25993,
+   "felder": 24
   }
  ],
  "waende": [],
- "felder": 22971,
- "felder_gelaende": 22924,
+ "felder": 26017,
+ "felder_gelaende": 25968,
  "routen": 12,
  "bau": {
-  "sekunden": 225,
-  "speicher_mb": 2510,
+  "sekunden": 251,
+  "speicher_mb": 870,
   "einheiten": [
    {
     "nr": 1,
-    "n0": 12975,
-    "nf": 13022,
+    "n0": 12742,
+    "nf": 12791,
     "nw": 2,
-    "sekunden": 112,
-    "speicher_mb": 2510
+    "sekunden": 95,
+    "speicher_mb": 870
    },
    {
     "nr": 2,
-    "n0": 3759,
-    "nf": 3759,
+    "n0": 3302,
+    "nf": 3302,
     "nw": 0,
-    "sekunden": 54,
-    "speicher_mb": 1640
+    "sekunden": 46,
+    "speicher_mb": 752
    },
    {
     "nr": 3,
-    "n0": 4624,
-    "nf": 4624,
+    "n0": 2143,
+    "nf": 2143,
     "nw": 0,
-    "sekunden": 35,
-    "speicher_mb": 1436
+    "sekunden": 29,
+    "speicher_mb": 584
    },
    {
     "nr": 4,
-    "n0": 1566,
-    "nf": 1566,
+    "n0": 6440,
+    "nf": 6440,
     "nw": 0,
-    "sekunden": 17,
-    "speicher_mb": 687
+    "sekunden": 59,
+    "speicher_mb": 799
+   },
+   {
+    "nr": 5,
+    "n0": 1341,
+    "nf": 1341,
+    "nw": 0,
+    "sekunden": 16,
+    "speicher_mb": 292
    }
   ]
  },

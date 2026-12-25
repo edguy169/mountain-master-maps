@@ -4,11 +4,11 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | Was | Wert |
 |---|---|
-| Fläche | 187,6 km² |
-| Felder | 22.971, davon 22.924 im Gelände |
+| Fläche | 224,8 km² |
+| Felder | 26.017, davon 25.968 im Gelände |
 | Routen | 8 mit eigener Linie, dazu 4 Verweise |
-| Nebengipfel | 20 |
-| Datenmenge | 7,4 MB |
+| Nebengipfel | 25 |
+| Datenmenge | 7,7 MB |
 
 ## Routen je Berg
 
@@ -21,7 +21,7 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 
 | | |
 |---|---|
-| Lawinen | 91,2 % / 8,8 % / 0,1 % / 0,0 % |
+| Lawinen | 91,3 % / 8,6 % / 0,1 % / 0,0 % |
 | Steinschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 | Eisschlag | 100,0 % / 0,0 % / 0,0 % / 0,0 % |
 
@@ -33,3 +33,4 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - Annahme. Der Laserscan deckt nur 2 Prozent, sonst 30-m-Höhen. Die Felsabbrüche der Northern Corries (Coire an t-Sneachda, Coire an Lochain) und der Shelter Stone Crag sind darin nur als steile Hänge zu sehen. Die Recherche hat dort keine Kletterrouten, alle 12 Routen sind Wanderwege und Grate, deshalb stört es nicht. Später nachsehen, ob Kletterrouten für die Northern Corries dazukommen sollen.
 - Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 267 m verschoben), die Lagen bleiben geschätzt. Beide Gipfel stimmen mit der Landkarte (4 und 6 m).
 - Annahme. Gestein Granit, fest (Stufe 0). Für Ben Macdui nennt die Recherche kein Gestein. Baumgrenze 600 m geschätzt, Gletscher gibt es keine.
+- Version 2. Die Route durch das Glen Derry zum Loch Etchachan bleibt am Ufer. Übrig sind vier einzelne Querungen von Bächen. Geschätzt.
