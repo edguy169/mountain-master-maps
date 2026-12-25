@@ -2172,10 +2172,10 @@
   "name": "Krakauer Jura",
   "art": "Klettergarten",
   "welle": 3,
-  "felder": 351,
+  "felder": 307,
   "routen": 12,
-  "mb": 0.8,
-  "version": 1
+  "mb": 1.1,
+  "version": 2
  },
  {
   "nr": 154,
