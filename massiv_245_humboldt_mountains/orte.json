@@ -1,0 +1,50 @@
+[
+{
+"art": "gipfel",
+"name": "Denalispitze",
+"x": 9705.0,
+"y": 5710.0,
+"z": 2756,
+"feld": 3812,
+"hoehe_echt": 2756,
+"hoehe_modell": 2756,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 2.782",
+"x": 8885.0,
+"y": 6000.0,
+"z": 2782,
+"feld": 4138,
+"hoehe_echt": 2782,
+"hoehe_modell": 2782,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HUMBOLDT_MOUNTAINS_OBJECTIVES",
+"schartenhoehe": 317,
+"hoehe_karte": null
+},
+{
+"art": "gipfel",
+"name": "Punkt 2.707",
+"x": 11175.0,
+"y": 8385.0,
+"z": 2707,
+"feld": 7181,
+"hoehe_echt": 2707,
+"hoehe_modell": 2707,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HUMBOLDT_MOUNTAINS_OBJECTIVES",
+"schartenhoehe": 147,
+"hoehe_karte": null
+}
+]

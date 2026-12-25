@@ -3223,6 +3223,17 @@
   "version": 1
  },
  {
+  "nr": 245,
+  "ordner": "massiv_245_humboldt_mountains",
+  "name": "Humboldt Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 9325,
+  "routen": 4,
+  "mb": 3.7,
+  "version": 1
+ },
+ {
   "nr": 247,
   "ordner": "massiv_247_schweizerland",
   "name": "Schweizerland",
