@@ -781,6 +781,17 @@
   "version": 1
  },
  {
+  "nr": 87,
+  "ordner": "massiv_87_cajon_del_maipo",
+  "name": "Cajón del Maipo",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 98418,
+  "routen": 27,
+  "mb": 22.9,
+  "version": 1
+ },
+ {
   "nr": 88,
   "ordner": "massiv_88_cordillera_blanca_huascaran_sur",
   "name": "Cordillera Blanca, Huascarán Sur",

@@ -1,0 +1,25 @@
+Widersprüche im Massiv 87, 98418 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 516 (x 19998, y 13510) 4515 bis 4559 m, 43 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 8, Griffe 0, Haken 0, Lager 0
+             Feld 5600 (x 17951, y 16785) 3747 bis 3766 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 54313 (x 3775, y 9550) 2648 bis 2666 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 79127 (x 7003, y 19299) 2287 bis 2328 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 94548 (x 7513, y 21387) 1980 bis 2022 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS    136  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 54 (x 20844, y 12902) 4738 bis 4742 m, 9 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 41341 (x 25230, y 11242) 5800 bis 5805 m, 30 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 60471 (x 7269, y 12182) 4419 bis 4458 m, 43 Grad, Firnhang, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 63440 (x 13881, y 13213) 4120 bis 4140 m, 24 Grad, Firnhang, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 98383 (x 6806, y 12670) 4310 bis 4354 m, 63 Grad, Steiles und dünnes Eis, Boden Fels, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+HINWEIS        Route Erstbegehung 1928: über den Sattel zum San José und den Grat nach Norden geht zwischendurch 517 m bergab
+HINWEIS        Route Route über den Portezuelo San José (heute leichtester Weg) geht zwischendurch 467 m bergab
+HINWEIS        Route Variante Vivanco 1952: an der Seite um den Gipfelbau über argentinisches Eis geht zwischendurch 485 m bergab
+HINWEIS        Route Normalweg: Südrinnen, Portezuelo und Kraterrand (1931) geht zwischendurch 323 m bergab
+HINWEIS        Route Directa: große Mittelrinne der Westwand geht zwischendurch 323 m bergab
+HINWEIS        Route Erstbegehung 1933: von Norden aus dem Yeso-Tal geht zwischendurch 382 m bergab
+HINWEIS        Route Normalweg: Valle del Morado, Gletscher an der Südostseite (1942) geht zwischendurch 279 m bergab
+HINWEIS        Route Südwand, Vásquez-Tangol (1961) geht zwischendurch 596 m bergab
+HINWEIS        Route Fina y Sucia: Südwand mit mittlerer Eiskaskade (2015) geht zwischendurch 596 m bergab
+HINWEIS        Route Südwestseite der Südwand (Moraga, González Díaz 2005) geht zwischendurch 596 m bergab
+WIDERSPRUCHSFREI: ja
