@@ -2233,6 +2233,17 @@
   "version": 1
  },
  {
+  "nr": 207,
+  "ordner": "massiv_207_shakhdara_range",
+  "name": "Shakhdara Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 77849,
+  "routen": 30,
+  "mb": 27.1,
+  "version": 1
+ },
+ {
   "nr": 208,
   "ordner": "massiv_208_california_cascades",
   "name": "California Cascades",
