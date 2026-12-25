@@ -2321,6 +2321,17 @@
   "version": 1
  },
  {
+  "nr": 192,
+  "ordner": "massiv_192_ganesh_und_sringi",
+  "name": "Ganesh und Sringi",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 374037,
+  "routen": 41,
+  "mb": 62.0,
+  "version": 1
+ },
+ {
   "nr": 193,
   "ordner": "massiv_193_western_kokshaal_too",
   "name": "Western Kokshaal-Too",
