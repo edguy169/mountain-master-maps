@@ -6,11 +6,11 @@ HINWEIS    149  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 202045 (x 31411, y 12918) 1062 bis 1088 m, 60 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 283463 (x 20615, y 9290) 1659 bis 1665 m, 43 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 396264 (x 14880, y 12849) 2126 bis 2198 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    280  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    286  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2397 (x 14107, y 4375) 834 bis 860 m, 56 Grad, Platte, Boden Wald, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 35527 (x 7404, y 10979) 2780 bis 2815 m, 38 Grad, Firngrat, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
-             Feld 296797 (x 12709, y 13504) 2549 bis 2605 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 335724 (x 46559, y 12861) 2466 bis 2498 m, 80 Grad, Quergang, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 36005 (x 7359, y 11043) 2758 bis 2789 m, 34 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 296876 (x 13250, y 13532) 2560 bis 2616 m, 48 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 335773 (x 47261, y 13138) 2502 bis 2538 m, 60 Grad, Riss, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
              Feld 398697 (x 14203, y 12071) 1458 bis 1470 m, 29 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
 HINWEIS        Route Jubiläumsgrat geht zwischendurch 173 m bergab
 WIDERSPRUCHSFREI: ja
