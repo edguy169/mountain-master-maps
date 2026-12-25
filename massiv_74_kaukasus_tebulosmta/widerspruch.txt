@@ -1,0 +1,11 @@
+Widersprüche im Massiv 74, 46106 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     43  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 874 (x 11554, y 2811) 1748 bis 1791 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 12885 (x 6961, y 8073) 3409 bis 3452 m, 13 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 25911 (x 10538, y 11274) 4304 bis 4352 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 34036 (x 7159, y 12955) 2718 bis 2740 m, 14 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 43326 (x 8032, y 15615) 3743 bis 3785 m, 13 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+HINWEIS        Route Südgrat von Tuschetien, georgischer Normalweg geht zwischendurch 432 m bergab
+HINWEIS        Route Couloir der Nordwestseite (Ski-Team 2025) geht zwischendurch 189 m bergab
+WIDERSPRUCHSFREI: ja

@@ -760,6 +760,17 @@
  },
  {
   "nr": 74,
+  "ordner": "massiv_74_kaukasus_tebulosmta",
+  "name": "Kaukasus, Tebulosmta",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 46106,
+  "routen": 5,
+  "mb": 11.2,
+  "version": 1
+ },
+ {
+  "nr": 74,
   "ordner": "massiv_74_kaukasus_ushba",
   "name": "Kaukasus, Ushba",
   "art": "Massiv",
@@ -2421,17 +2432,6 @@
  },
  {
   "nr": 188,
-  "ordner": "massiv_188_wind_river_range_wolfs_head",
-  "name": "Wind River Range, Wolf’s Head",
-  "art": "Massiv",
-  "welle": 4,
-  "felder": 82962,
-  "routen": 57,
-  "mb": 33.5,
-  "version": 1
- },
- {
-  "nr": 188,
   "ordner": "massiv_188_wind_river_range_gannett_peak",
   "name": "Wind River Range, Gannett Peak",
   "art": "Massiv",
@@ -2439,6 +2439,17 @@
   "felder": 25540,
   "routen": 10,
   "mb": 8.9,
+  "version": 1
+ },
+ {
+  "nr": 188,
+  "ordner": "massiv_188_wind_river_range_wolfs_head",
+  "name": "Wind River Range, Wolf’s Head",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 82962,
+  "routen": 57,
+  "mb": 33.5,
   "version": 1
  },
  {
