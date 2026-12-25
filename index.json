@@ -1375,6 +1375,17 @@
   "version": 1
  },
  {
+  "nr": 118,
+  "ordner": "massiv_118_nordland_mountains",
+  "name": "Nordland Mountains",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 13522,
+  "routen": 10,
+  "mb": 5.8,
+  "version": 1
+ },
+ {
   "nr": 119,
   "ordner": "massiv_119_sierra_nevada",
   "name": "Sierra Nevada",
