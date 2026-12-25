@@ -2354,6 +2354,17 @@
   "version": 1
  },
  {
+  "nr": 205,
+  "ordner": "massiv_205_ndoto_mountains",
+  "name": "Ndoto Mountains",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 13530,
+  "routen": 10,
+  "mb": 5.1,
+  "version": 1
+ },
+ {
   "nr": 207,
   "ordner": "massiv_207_shakhdara_range",
   "name": "Shakhdara Range",
