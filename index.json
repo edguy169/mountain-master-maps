@@ -2398,6 +2398,17 @@
   "version": 1
  },
  {
+  "nr": 180,
+  "ordner": "massiv_180_central_hindu_kush_mir_samir",
+  "name": "Central Hindu Kush, Mir Samir",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 57330,
+  "routen": 7,
+  "mb": 18.0,
+  "version": 1
+ },
+ {
   "nr": 181,
   "ordner": "massiv_181_central_volcanic_zone_llullaillaco",
   "name": "Central Volcanic Zone, Llullaillaco",
