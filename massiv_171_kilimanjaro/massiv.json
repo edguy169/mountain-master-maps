@@ -1,0 +1,734 @@
+{
+ "format": 1,
+ "nr": 171,
+ "name": "Kilimanjaro",
+ "ordner": "massiv_171_kilimanjaro",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32737,
+ "ursprung": [
+  289305.0,
+  9680395.0
+ ],
+ "groesse": [
+  51880.0,
+  45160.0
+ ],
+ "zmin": 970.6152954101562,
+ "zmax": 5895.0,
+ "halbkugel": "S",
+ "hauptwind_grad": 89,
+ "baumgrenze": 3100,
+ "schneegrenze": 5400,
+ "raster": {
+  "res": 10.0,
+  "nx": 5189,
+  "ny": 4517
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 940.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 80.0,
+    "nx": 649,
+    "ny": 565
+   },
+   {
+    "stufe": 1,
+    "res": 40.0,
+    "nx": 1298,
+    "ny": 1130
+   },
+   {
+    "stufe": 2,
+    "res": 20.0,
+    "nx": 2595,
+    "ny": 2259
+   },
+   {
+    "stufe": 3,
+    "res": 10.0,
+    "nx": 5189,
+    "ny": 4517
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "2": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "3": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.491,
+    "mittel": 0.152,
+    "grob": 0.357
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 4,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 8,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 23,
+     "ohne_eigene_hoehe": 0.364
+    },
+    {
+     "stufe": 3,
+     "kacheln": 73,
+     "ohne_eigene_hoehe": 0.58
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": "2019 bis 2025"
+ },
+ "maske": "gelaende/maske.png",
+ "maske_ansicht": "gelaende/maske_ansicht.png",
+ "felsfarbe": [
+  0.381,
+  0.369,
+  0.352
+ ],
+ "stueck": {
+  "nr": "210.1",
+  "gebiet": "gelaende/gebiet.png",
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 970.2,
+  "einheiten": 4,
+  "nebengipfel": 4
+ },
+ "wandnetze": [
+  "e01a000",
+  "e01a001",
+  "e01a002",
+  "e02a000",
+  "e02a001",
+  "e02a002",
+  "e02a003"
+ ],
+ "wandnetze_dateien": [
+  "waende/netze_01.mmw",
+  "waende/netze_02.mmw"
+ ],
+ "ansichten_dateien": [
+  "waende/ansichten_01.mmw"
+ ],
+ "ansichten_von": [
+  0
+ ],
+ "wandnetze_liste": [
+  {
+   "kurz": "e01a000",
+   "datei": 0,
+   "ort": [
+    26637.9,
+    20753.7,
+    5286.9
+   ],
+   "felder_von": 96056,
+   "felder": 90
+  },
+  {
+   "kurz": "e01a001",
+   "datei": 0,
+   "ort": [
+    20783.3,
+    28238.1,
+    2187.0
+   ],
+   "felder_von": 96146,
+   "felder": 19
+  },
+  {
+   "kurz": "e01a002",
+   "datei": 0,
+   "ort": [
+    17731.2,
+    24272.4,
+    2640.6
+   ],
+   "felder_von": 96165,
+   "felder": 18
+  },
+  {
+   "kurz": "e02a000",
+   "datei": 1,
+   "ort": [
+    39410.4,
+    22603.1,
+    4918.2
+   ],
+   "felder_von": 96183,
+   "felder": 22
+  },
+  {
+   "kurz": "e02a001",
+   "datei": 1,
+   "ort": [
+    41434.9,
+    20930.0,
+    3620.0
+   ],
+   "felder_von": 96205,
+   "felder": 23
+  },
+  {
+   "kurz": "e02a002",
+   "datei": 1,
+   "ort": [
+    40948.9,
+    21869.4,
+    3652.6
+   ],
+   "felder_von": 96228,
+   "felder": 13
+  },
+  {
+   "kurz": "e02a003",
+   "datei": 1,
+   "ort": [
+    41452.7,
+    21094.3,
+    3486.9
+   ],
+   "felder_von": 96241,
+   "felder": 10
+  }
+ ],
+ "waende": [
+  {
+   "name": "Kilimanjaro, Westwand",
+   "wand": "e01a000",
+   "mitte": [
+    26637.9,
+    20753.7,
+    5286.9
+   ],
+   "blick_grad": 0,
+   "breite": 584,
+   "hoehe": 280,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  }
+ ],
+ "felder": 96251,
+ "felder_gelaende": 96056,
+ "routen": 38,
+ "bau": {
+  "sekunden": 478,
+  "speicher_mb": 2208,
+  "einheiten": [
+   {
+    "nr": 1,
+    "n0": 34752,
+    "nf": 34879,
+    "nw": 3,
+    "sekunden": 201,
+    "speicher_mb": 2100
+   },
+   {
+    "nr": 2,
+    "n0": 21474,
+    "nf": 21542,
+    "nw": 4,
+    "sekunden": 89,
+    "speicher_mb": 1335
+   },
+   {
+    "nr": 3,
+    "n0": 33670,
+    "nf": 33670,
+    "nw": 0,
+    "sekunden": 143,
+    "speicher_mb": 2208
+   },
+   {
+    "nr": 4,
+    "n0": 6160,
+    "nf": 6160,
+    "nw": 0,
+    "sekunden": 28,
+    "speicher_mb": 844
+   }
+  ]
+ },
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": ""
+  },
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege, Wasser, Namen",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ]
+}
