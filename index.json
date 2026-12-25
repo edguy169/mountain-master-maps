@@ -826,6 +826,17 @@
  },
  {
   "nr": 90,
+  "ordner": "massiv_90_drakensberg_champagne_castle",
+  "name": "Drakensberg, Champagne Castle",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24788,
+  "routen": 8,
+  "mb": 7.8,
+  "version": 1
+ },
+ {
+  "nr": 90,
   "ordner": "massiv_90_drakensberg_mont_aux_sources",
   "name": "Drakensberg, Mont-aux-Sources",
   "art": "Massiv",

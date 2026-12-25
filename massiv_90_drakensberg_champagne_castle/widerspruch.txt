@@ -1,0 +1,9 @@
+Widersprüche im Massiv 90, 24788 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     52  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3699 (x 5262, y 5428) 2488 bis 2527 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 10678 (x 8430, y 8375) 3167 bis 3167 m, 6 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 13936 (x 7970, y 10102) 2819 bis 2873 m, 38 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 19412 (x 9150, y 12916) 3008 bis 3063 m, 43 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 24470 (x 9002, y 8557) 2698 bis 2722 m, 71 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+WIDERSPRUCHSFREI: ja
