@@ -1,0 +1,16 @@
+Widersprüche im Massiv 55, 27350 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     11  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 1671 (x 12094, y 4574) 9 bis 24 m, 41 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 4425 (x 12261, y 8166) 407 bis 419 m, 53 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 9977 (x 9590, y 9840) 1288 bis 1295 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11176 (x 14303, y 10040) 220 bis 232 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 21315 (x 8025, y 13155) 386 bis 391 m, 38 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+HINWEIS     96  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 1969 (x 9940, y 5070) 156 bis 163 m, 46 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 11164 (x 12131, y 10041) 774 bis 798 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 1, Griffe 1, Haken 0, Lager 0
+             Feld 12634 (x 10612, y 10324) 1471 bis 1524 m, 48 Grad, Raueis und Eispilz, Boden Fels, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 15906 (x 10900, y 11105) 876 bis 885 m, 47 Grad, Weg und Geröll, Boden Weg, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
+             Feld 27244 (x 10692, y 10864) 1122 bis 1146 m, 83 Grad, Steile Wand, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Ostgrat im Winter (東稜) geht zwischendurch 157 m bergab
+WIDERSPRUCHSFREI: ja

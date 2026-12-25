@@ -528,6 +528,17 @@
   "version": 1
  },
  {
+  "nr": 55,
+  "ordner": "massiv_55_uebrige_berge_in_japan_rishiri",
+  "name": "Übrige Berge in Japan, Rishiri",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 27350,
+  "routen": 9,
+  "mb": 6.5,
+  "version": 1
+ },
+ {
   "nr": 56,
   "ordner": "massiv_56_fiordland",
   "name": "Fiordland",
