@@ -29,8 +29,8 @@ Stand 25.12.2026. Beide Prüfungen sagen ja (`FERTIG: ja`, `WIDERSPRUCHSFREI: ja
 - **Wegpunkte.** 0 Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.
 - Die Höhen sind ein Laserscan mit 1 m (über Mapterhorn). Dächer und Überhänge zeigt er nicht, dort sind die Wände etwas zu flach.
 - Die Reihenfolge der Routen an der Turnia Kukuczki ist geschätzt, sie richtet sich nach Namen und Länge der Routen. Belegt ist nur, dass der Komin Kukuczki in der Ostwand liegt.
-- Auch die Stelle zum Abseilen an der Turnia Kukuczki ist geschätzt.
 - Lewe kaskady und Prawe kaskady liegen in der Südwand der Turnia nad Kaskadami, der genaue Verlauf ist geschätzt.
 - Der Mysi trawers liegt an dem Nachbarfelsen, den die Landkarte nach ihm benennt. Die Recherche nannte die Turnia nad Kaskadami.
 - Die übrigen Felsen ringsum sind nur Landschaft und haben keine Routen.
 - Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.
+- Ringi kursowe und Nieznana rysa stehen am Ostpfeiler der Turnia Kukuczki, weil die Hauptwand für alle Routen zu schmal ist, geschätzt. Abgeseilt wird über den Komin Kukuczki.
