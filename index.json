@@ -3069,6 +3069,17 @@
   "version": 1
  },
  {
+  "nr": 231,
+  "ordner": "massiv_231_heritage_range",
+  "name": "Heritage Range",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 18135,
+  "routen": 3,
+  "mb": 4.8,
+  "version": 1
+ },
+ {
   "nr": 232,
   "ordner": "massiv_232_huangshan_massif",
   "name": "Huangshan Massif",
