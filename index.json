@@ -2431,6 +2431,17 @@
   "version": 1
  },
  {
+  "nr": 229,
+  "ordner": "massiv_229_ethiopian_highlands_ras_dashen",
+  "name": "Ethiopian Highlands, Ras Dashen",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 15302,
+  "routen": 6,
+  "mb": 5.5,
+  "version": 1
+ },
+ {
   "nr": 230,
   "ordner": "massiv_230_guatemalan_highlands",
   "name": "Guatemalan Highlands",

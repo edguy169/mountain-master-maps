@@ -1,0 +1,48 @@
+[
+{
+"art": "gipfel",
+"name": "Ras Dashen",
+"x": 12755.0,
+"y": 6750.0,
+"z": 4550,
+"feld": 8449,
+"hoehe_echt": 4550,
+"hoehe_modell": 4550,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "lager",
+"name": "Ambiko",
+"x": 6053.3,
+"y": 6526.8,
+"z": 3127,
+"feld": 7915,
+"hoehe_echt": 3127,
+"hoehe_modell": 3136,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/dashen.html",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 4.449",
+"x": 10765.0,
+"y": 7700.0,
+"z": 4449,
+"feld": 10292,
+"hoehe_echt": 4449,
+"hoehe_modell": 4449,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_RAS_DASHEN",
+"schartenhoehe": 180,
+"hoehe_karte": null
+}
+]
