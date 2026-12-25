@@ -1,0 +1,48 @@
+[
+{
+"art": "gipfel",
+"name": "Toussidé",
+"x": 8035.0,
+"y": 6930.0,
+"z": 3315,
+"feld": 1081,
+"hoehe_echt": 3315,
+"hoehe_modell": 3315,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "ort",
+"name": "Piste am Trou au Natron",
+"x": 12972.6,
+"y": 10291.7,
+"z": 2215,
+"feld": 2647,
+"hoehe_echt": 2215,
+"hoehe_modell": 2216,
+"baujahr": null,
+"lager": null,
+"unterkunft": null,
+"quelle": "https://en.wikipedia.org/wiki/Toussid%C3%A9",
+"herkunft": "geschätzt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 1.639",
+"x": 17595.0,
+"y": 15460.0,
+"z": 1639,
+"feld": 9410,
+"hoehe_echt": 1639,
+"hoehe_modell": 1639,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_AFRICA_SAHARA_TOUSSIDE",
+"schartenhoehe": 104,
+"hoehe_karte": null
+}
+]

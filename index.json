@@ -3157,6 +3157,17 @@
   "version": 1
  },
  {
+  "nr": 241,
+  "ordner": "massiv_241_tibesti_tousside",
+  "name": "Tibesti, Toussidé",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 13839,
+  "routen": 3,
+  "mb": 4.7,
+  "version": 1
+ },
+ {
   "nr": 242,
   "ordner": "massiv_242_yulong_snow_mountains",
   "name": "Yulong Snow Mountains",
