@@ -15,7 +15,7 @@
 },
 {
 "art": "lager",
-"name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)",
+"name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m)",
 "x": 50760.1,
 "y": 35640.2,
 "z": 4600,
@@ -30,7 +30,7 @@
 },
 {
 "art": "markant",
-"name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)",
+"name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (5710 m)",
 "x": 50340.2,
 "y": 36910.9,
 "z": 5710,
@@ -340,7 +340,7 @@
 },
 {
 "art": "lager",
-"name": "Basislager auf dem Trango-Gletscher (Höhe geschätzt, 4150 m)",
+"name": "Basislager auf dem Trango-Gletscher (4150 m)",
 "x": 20614.5,
 "y": 34940.5,
 "z": 4150,
@@ -355,7 +355,7 @@
 },
 {
 "art": "lager",
-"name": "Boulder Camp unter einem Block am Fuß des Couloirs (Höhe geschätzt, 4750 m)",
+"name": "Boulder Camp unter einem Block am Fuß des Couloirs (4750 m)",
 "x": 19807.7,
 "y": 34703.8,
 "z": 4750,
@@ -370,7 +370,7 @@
 },
 {
 "art": "markant",
-"name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+"name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
 "x": 22757.1,
 "y": 33466.9,
 "z": 5700,
@@ -400,7 +400,7 @@
 },
 {
 "art": "lager",
-"name": "Vorgeschobenes Basislager unter dem Shipton Spire (4450 m nach Vidal, Lage geschätzt)",
+"name": "Vorgeschobenes Basislager unter dem Shipton Spire (4450 m)",
 "x": 15714.4,
 "y": 32624.9,
 "z": 4450,
@@ -801,7 +801,7 @@
 },
 {
 "art": "lager",
-"name": "Basislager auf dem Trango-Gletscher (4400 m nach AAJ 2005, Lage geschätzt)",
+"name": "Basislager auf dem Trango-Gletscher (4400 m)",
 "x": 16088.9,
 "y": 32405.4,
 "z": 4400,
