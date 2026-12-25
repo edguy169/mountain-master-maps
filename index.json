@@ -2068,6 +2068,17 @@
   "version": 1
  },
  {
+  "nr": 150,
+  "ordner": "massiv_150_franconia_notch",
+  "name": "Franconia Notch",
+  "art": "Massiv",
+  "welle": 3,
+  "felder": 24046,
+  "routen": 26,
+  "mb": 11.1,
+  "version": 1
+ },
+ {
   "nr": 151,
   "ordner": "massiv_151_hells_gate",
   "name": "Hell’s Gate",

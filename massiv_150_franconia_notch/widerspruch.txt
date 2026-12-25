@@ -1,0 +1,16 @@
+Widersprüche im Massiv 150, 24046 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     23  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 3781 (x 8348, y 7726) 773 bis 778 m, 46 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 9506 (x 7985, y 11816) 801 bis 812 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 12095 (x 6150, y 15740) 879 bis 905 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 16494 (x 10019, y 7364) 794 bis 815 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 17859 (x 14101, y 8469) 1123 bis 1151 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+HINWEIS     82  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3781 (x 8348, y 7726) 773 bis 778 m, 46 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 8061 (x 8476, y 10484) 1013 bis 1033 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 22003 (x 15088, y 13020) 892 bis 895 m, 35 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 23927 (x 9887, y 9300) 902 bis 938 m, 67 Grad, Kamin, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 24043 (x 10570, y 7880) 866 bis 898 m, 80 Grad, Verschneidung, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
+HINWEIS        Route Abstieg nach Norden zum Profile Lake geht zwischendurch 402 m bergab
+WIDERSPRUCHSFREI: ja
