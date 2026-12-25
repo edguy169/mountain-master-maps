@@ -1,0 +1,63 @@
+[
+{
+"art": "gipfel",
+"name": "Mount Karisimbi",
+"x": 6560.0,
+"y": 12325.0,
+"z": 4507,
+"feld": 2578,
+"hoehe_echt": 4507,
+"hoehe_modell": 4507,
+"baujahr": null,
+"lager": null,
+"quelle": "Massivliste",
+"herkunft": "belegt"
+},
+{
+"art": "lager",
+"name": "Lager am Fuß des Kegels",
+"x": 8252.4,
+"y": 10982.5,
+"z": 3525,
+"feld": 1608,
+"hoehe_echt": 3525,
+"hoehe_modell": 3523,
+"baujahr": null,
+"lager": 1,
+"unterkunft": null,
+"quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html",
+"herkunft": "belegt"
+},
+{
+"art": "ort",
+"name": "Ausgangsdorf am Parkrand",
+"x": 13512.5,
+"y": 6592.5,
+"z": 2605,
+"feld": 6997,
+"hoehe_echt": 2605,
+"hoehe_modell": 2607,
+"baujahr": null,
+"lager": null,
+"unterkunft": null,
+"quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/karisimbi.html",
+"herkunft": "belegt"
+},
+{
+"art": "gipfel",
+"name": "Punkt 3.704",
+"x": 10465.0,
+"y": 7005.0,
+"z": 3704,
+"feld": 7370,
+"hoehe_echt": 3704,
+"hoehe_modell": 3704,
+"baujahr": null,
+"lager": null,
+"quelle": "Höhengitter",
+"herkunft": "belegt",
+"nebengipfel_von": "OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI",
+"schartenhoehe": 577,
+"hoehe_karte": null
+}
+]
