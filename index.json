@@ -2057,6 +2057,17 @@
   "version": 1
  },
  {
+  "nr": 180,
+  "ordner": "massiv_180_central_hindu_kush_koh_e_bandaka",
+  "name": "Central Hindu Kush, Koh-e Bandaka",
+  "art": "Massiv",
+  "welle": 4,
+  "felder": 88202,
+  "routen": 11,
+  "mb": 29.2,
+  "version": 1
+ },
+ {
   "nr": 181,
   "ordner": "massiv_181_central_volcanic_zone_llullaillaco",
   "name": "Central Volcanic Zone, Llullaillaco",

@@ -1,0 +1,16 @@
+Widersprüche im Massiv 180, 88202 Felder geprüft, 37 Regeln
+Felder mit mindestens einem Fehler: 0
+HINWEIS     17  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 8289 (x 7021, y 12243) 4348 bis 4401 m, 64 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 25015 (x 4248, y 18161) 3797 bis 3850 m, 62 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 32521 (x 8995, y 2783) 5223 bis 5239 m, 40 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 52303 (x 6477, y 11452) 4886 bis 4907 m, 57 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 82074 (x 3271, y 16480) 4006 bis 4022 m, 44 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+HINWEIS     84  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 388 (x 11309, y 9166) 5963 bis 6008 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 3392 (x 11576, y 10821) 6817 bis 6844 m, 25 Grad, Firngrat, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 12112 (x 8887, y 13902) 5088 bis 5134 m, 35 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 37404 (x 8770, y 4778) 5597 bis 5635 m, 35 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 87078 (x 5490, y 14046) 4606 bis 4642 m, 80 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Nordwestwand (Japaner 1969) geht zwischendurch 171 m bergab
+WIDERSPRUCHSFREI: ja
