@@ -2194,10 +2194,10 @@
   "name": "Nideggen in der Eifel",
   "art": "Klettergarten",
   "welle": 3,
-  "felder": 214,
+  "felder": 316,
   "routen": 8,
-  "mb": 0.4,
-  "version": 1
+  "mb": 0.6,
+  "version": 2
  },
  {
   "nr": 156,
