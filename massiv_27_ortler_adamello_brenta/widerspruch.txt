@@ -6,11 +6,11 @@ HINWEIS    258  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 249351 (x 26920, y 13177) 2298 bis 2314 m, 49 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 334970 (x 14834, y 22874) 2393 bis 2417 m, 58 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 485247 (x 45278, y 44031) 2762 bis 2818 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    306  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    314  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 624 (x 15784, y 3135) 1580 bis 1601 m, 47 Grad, Leichter Fels, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 20179 (x 15322, y 11122) 3478 bis 3535 m, 37 Grad, Firngrat, Boden Firn, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 45900 (x 42995, y 47355) 2274 bis 2279 m, 35 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 419989 (x 18606, y 12684) 3278 bis 3322 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 20429 (x 15293, y 11183) 3531 bis 3541 m, 43 Grad, Eiswand, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 46564 (x 52416, y 47508) 1014 bis 1035 m, 64 Grad, Platte, Boden Wiese, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 420013 (x 18617, y 12738) 3374 bis 3418 m, 61 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
              Feld 481514 (x 24074, y 22652) 2894 bis 2918 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Marltgrat geht zwischendurch 157 m bergab
 HINWEIS        Route Schückrinne (Ostwand) geht zwischendurch 283 m bergab
