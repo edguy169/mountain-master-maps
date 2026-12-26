@@ -6,11 +6,11 @@ HINWEIS     86  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 93044 (x 6445, y 5810) 1626 bis 1635 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 122085 (x 15078, y 14526) 1666 bis 1706 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 170388 (x 8514, y 6333) 1490 bis 1506 m, 45 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    128  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    127  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2273 (x 21915, y 9790) 1202 bis 1219 m, 47 Grad, Felsgrat, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 19188 (x 15653, y 15098) 2056 bis 2103 m, 47 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 108719 (x 8885, y 9544) 1812 bis 1845 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 126075 (x 17632, y 14319) 2118 bis 2150 m, 78 Grad, Steile Wand, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 126073 (x 17619, y 14271) 2118 bis 2154 m, 70 Grad, Steile Wand, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
              Feld 171978 (x 4481, y 9912) 2190 bis 2218 m, 77 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Nordwand: Kurze Deutsche Route (Zimmer-Jahn) geht zwischendurch 193 m bergab
 HINWEIS        Route Gesicherter Südgrat, Zugang über Kriška stena geht zwischendurch 197 m bergab
