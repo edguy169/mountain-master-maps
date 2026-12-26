@@ -6,11 +6,11 @@ HINWEIS    297  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 172005 (x 13279, y 23648) 1975 bis 1997 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 285895 (x 31645, y 6590) 824 bis 832 m, 52 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 444665 (x 35844, y 18087) 2610 bis 2626 m, 37 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    210  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    217  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4703 (x 8905, y 29725) 2397 bis 2424 m, 41 Grad, Platte, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 68693 (x 33087, y 23940) 2586 bis 2594 m, 34 Grad, Fels mit Schnee und Eis, Boden Moräne, Fels 1, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 350898 (x 5475, y 26500) 1833 bis 1839 m, 45 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 378174 (x 39099, y 17953) 2799 bis 2832 m, 60 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 69195 (x 34765, y 24072) 3232 bis 3286 m, 48 Grad, Felsgrat, Boden Firn, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 363697 (x 42625, y 15150) 2703 bis 2709 m, 47 Grad, Felsgrat, Boden Moräne, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 379317 (x 39512, y 18337) 2751 bis 2819 m, 53 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
              Feld 450986 (x 38795, y 19136) 3558 bis 3598 m, 72 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 3, Haken 2, Lager 0
 HINWEIS        Route Von der Geltenhütte über den Col du Brochet und den Südgrat geht zwischendurch 181 m bergab
 HINWEIS        Route Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat) geht zwischendurch 234 m bergab
