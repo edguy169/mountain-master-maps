@@ -6,11 +6,11 @@ HINWEIS    122  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 338574 (x 21606, y 8802) 5829 bis 5876 m, 48 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 413275 (x 10597, y 28550) 4696 bis 4716 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 596606 (x 4324, y 15753) 5574 bis 5618 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    747  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    751  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 87 (x 26995, y 10223) 6274 bis 6297 m, 5 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 3
-             Feld 75941 (x 25584, y 23568) 5920 bis 5955 m, 12 Grad, Felsgrat, Boden Firn, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 2
-             Feld 205899 (x 17107, y 30794) 5436 bis 5479 m, 45 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 394294 (x 9003, y 21830) 4888 bis 4918 m, 34 Grad, Steiles und dünnes Eis, Boden Wald, Fels 2, Eis 5, Griffe 4, Haken 0, Lager 0
+             Feld 76744 (x 22540, y 23640) 5060 bis 5070 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 206953 (x 16799, y 31014) 5220 bis 5254 m, 16 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 1
+             Feld 394708 (x 8931, y 22083) 5066 bis 5119 m, 44 Grad, Steiles und dünnes Eis, Boden Fels, Fels 2, Eis 5, Griffe 3, Haken 0, Lager 0
              Feld 601851 (x 53678, y 27447) 4798 bis 4846 m, 75 Grad, Eiswand, Boden Eis, Fels 6, Eis 5, Griffe 4, Haken 3, Lager 0
 HINWEIS        Route Westwand des Nordsattels, Nordwestwand und Nordgrat zum Nordgipfel (Tschechen 1994) geht zwischendurch 736 m bergab
 HINWEIS        Route Nordgrat von Westen über die Kopfwand zum Nordsattel (Versuch der Amerikaner 1980, Nordgipfel nicht erreicht) geht zwischendurch 523 m bergab
