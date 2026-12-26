@@ -6,10 +6,10 @@ HINWEIS    104  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 119106 (x 16770, y 21150) 3197 bis 3210 m, 48 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 238408 (x 5182, y 14676) 4269 bis 4324 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 372010 (x 33485, y 40148) 5406 bis 5450 m, 74 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    200  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    203  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 167 (x 29310, y 20000) 3584 bis 3597 m, 46 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 53999 (x 22256, y 31866) 6041 bis 6070 m, 42 Grad, Firnhang, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
-             Feld 105766 (x 15180, y 18450) 2772 bis 2786 m, 45 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 54043 (x 20020, y 31880) 6248 bis 6289 m, 41 Grad, Firngrat, Boden Firn, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
+             Feld 139127 (x 19967, y 25584) 5283 bis 5334 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
              Feld 257341 (x 6246, y 17373) 3318 bis 3346 m, 50 Grad, Leichter Fels, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 372927 (x 29798, y 39524) 5146 bis 5190 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Westgrat vom Sattel zum Pabil (Schweizer 1984, Koreaner 1986) geht zwischendurch 223 m bergab
