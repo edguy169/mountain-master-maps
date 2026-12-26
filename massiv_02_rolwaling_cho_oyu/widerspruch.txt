@@ -6,11 +6,11 @@ HINWEIS    126  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 211542 (x 45416, y 36772) 4992 bis 5022 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 349125 (x 54197, y 11817) 6000 bis 6025 m, 52 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 563322 (x 44674, y 47814) 3902 bis 3926 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    468  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    470  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 6693 (x 8880, y 28010) 3551 bis 3562 m, 45 Grad, Felsgrat, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 93655 (x 3796, y 41423) 2653 bis 2677 m, 47 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 137781 (x 51755, y 25000) 5255 bis 5305 m, 62 Grad, Gletscherbruch, Boden Firn, Fels 6, Eis 4, Griffe 5, Haken 2, Lager 0
-             Feld 309207 (x 54637, y 19473) 7869 bis 7914 m, 45 Grad, Verschneidung, Boden Firn, Fels 6, Eis 2, Griffe 3, Haken 2, Lager 0
+             Feld 99367 (x 46696, y 16976) 6230 bis 6265 m, 64 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 137752 (x 40467, y 25050) 5236 bis 5257 m, 8 Grad, Fels mit Schnee und Eis, Boden Moräne, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 2
+             Feld 309114 (x 54600, y 19432) 7900 bis 7942 m, 33 Grad, Firnhang, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 0
              Feld 549852 (x 48828, y 45669) 4986 bis 4998 m, 29 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
 HINWEIS        Route Westgrat zum Südgipfel Gauri (britisch-nepalesische Expedition 1979) geht zwischendurch 329 m bergab
 HINWEIS        Route Südostgrat über Dolma Kang zum Südgipfel (Japaner 1984) geht zwischendurch 282 m bergab
