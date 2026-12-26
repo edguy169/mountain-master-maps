@@ -8,9 +8,9 @@ HINWEIS     78  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 739781 (x 49415, y 45954) 5066 bis 5134 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS    227  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 6930 (x 15920, y 4630) 2202 bis 2215 m, 48 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 85673 (x 34948, y 13692) 4812 bis 4861 m, 55 Grad, Firngrat, Boden Eis, Fels 1, Eis 3, Griffe 1, Haken 0, Lager 0
-             Feld 279250 (x 52200, y 50500) 4126 bis 4135 m, 13 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 414772 (x 67501, y 30800) 4379 bis 4408 m, 49 Grad, Leichter Fels, Boden Geröll, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 102270 (x 34137, y 16644) 7102 bis 7128 m, 29 Grad, Firnhang, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 1
+             Feld 280665 (x 60730, y 50747) 4270 bis 4310 m, 60 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 438368 (x 46392, y 14454) 5052 bis 5102 m, 35 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
              Feld 742872 (x 20741, y 18244) 4950 bis 4994 m, 83 Grad, Verschneidung, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 2, Lager 0
 HINWEIS        Route Nordwestgrat vom Biro-Gletscher geht zwischendurch 371 m bergab
 HINWEIS        Route Versuch 1947 am Nordwestgrat geht zwischendurch 254 m bergab
