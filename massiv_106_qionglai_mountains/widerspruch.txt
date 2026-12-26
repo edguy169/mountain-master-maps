@@ -6,12 +6,12 @@ HINWEIS      6  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 30135 (x 19371, y 22158) 4507 bis 4569 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 37512 (x 14475, y 23700) 4038 bis 4054 m, 37 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 102810 (x 11206, y 17167) 4455 bis 4507 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    251  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    261  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2100 (x 17957, y 14551) 4929 bis 4990 m, 30 Grad, Firngrat, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 12887 (x 16588, y 18403) 5519 bis 5552 m, 34 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 4, Haken 0, Lager 0
-             Feld 29325 (x 16520, y 22022) 5188 bis 5251 m, 50 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 0
-             Feld 101967 (x 10408, y 16894) 5284 bis 5349 m, 52 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 116076 (x 10808, y 16951) 4842 bis 4878 m, 63 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 2, Griffe 2, Haken 2, Lager 0
+             Feld 13003 (x 16600, y 18445) 5494 bis 5523 m, 31 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 29660 (x 16486, y 22073) 5180 bis 5256 m, 52 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 102135 (x 12030, y 16920) 4085 bis 4097 m, 45 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 116384 (x 5895, y 5815) 4770 bis 4818 m, 65 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 1, Griffe 4, Haken 0, Lager 0
 HINWEIS        Route Verbindungsgrat vom Er Feng zum Da Feng geht zwischendurch 218 m bergab
 HINWEIS        Route Gratüberschreitung vom Da Feng zum Er Feng geht zwischendurch 185 m bergab
 HINWEIS        Route Verbindungsgrat zwischen Er Feng und San Feng geht zwischendurch 234 m bergab
