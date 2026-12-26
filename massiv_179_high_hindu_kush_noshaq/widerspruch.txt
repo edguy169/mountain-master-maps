@@ -6,11 +6,11 @@ HINWEIS     58  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 407465 (x 55316, y 33375) 4280 bis 4325 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 503385 (x 24610, y 34040) 4090 bis 4105 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 676055 (x 28771, y 39345) 5110 bis 5162 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    326  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    330  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7039 (x 15930, y 64370) 4440 bis 4445 m, 14 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 147355 (x 9691, y 51684) 6752 bis 6816 m, 45 Grad, Rinne, Boden Fels, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 301897 (x 34560, y 39678) 5043 bis 5078 m, 29 Grad, Leichter Fels, Boden Geröll, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 1
-             Feld 451241 (x 22936, y 43617) 4580 bis 4605 m, 25 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 1
+             Feld 157036 (x 10942, y 52860) 6856 bis 6920 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 305857 (x 33444, y 40325) 5050 bis 5111 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 462442 (x 20656, y 54382) 6050 bis 6083 m, 38 Grad, Rinne, Boden Fels, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 678910 (x 26377, y 38219) 6914 bis 6958 m, 67 Grad, Steiles und dünnes Eis, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Südwestgrat vom South-Barum-Gletscher (Erstbesteigung 1950) geht zwischendurch 406 m bergab
 HINWEIS        Route Nordwand (The Secret Line) geht zwischendurch 781 m bergab
