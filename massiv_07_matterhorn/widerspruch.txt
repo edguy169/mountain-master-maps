@@ -8,9 +8,9 @@ HINWEIS    410  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 719674 (x 45592, y 3275) 1086 bis 1110 m, 45 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
 HINWEIS    466  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4300 (x 45054, y 28126) 3042 bis 3047 m, 13 Grad, Firnhang, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 199660 (x 10495, y 27929) 3426 bis 3473 m, 49 Grad, Firnhang, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 377552 (x 27481, y 27303) 2654 bis 2701 m, 40 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 1, Eis 1, Griffe 2, Haken 0, Lager 0
-             Feld 623547 (x 46080, y 34689) 4526 bis 4558 m, 73 Grad, Rinne, Boden Firn, Fels 1, Eis 2, Griffe 1, Haken 0, Lager 0
+             Feld 200012 (x 11227, y 28030) 3796 bis 3832 m, 42 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 1, Griffe 5, Haken 0, Lager 0
+             Feld 381771 (x 29472, y 29123) 3383 bis 3432 m, 48 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 8, Eis 4, Griffe 2, Haken 1, Lager 0
+             Feld 623550 (x 46057, y 34696) 4542 bis 4590 m, 59 Grad, Rinne, Boden Firn, Fels 1, Eis 2, Griffe 1, Haken 0, Lager 0
              Feld 724213 (x 15923, y 34410) 3202 bis 3230 m, 60 Grad, Riss, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Nordgrat von der Monte-Rosa-Hütte geht zwischendurch 225 m bergab
 HINWEIS        Route Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti geht zwischendurch 302 m bergab
