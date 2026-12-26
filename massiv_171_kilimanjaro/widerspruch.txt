@@ -5,11 +5,11 @@ HINWEIS      4  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 6865 (x 29205, y 17900) 5252 bis 5268 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 7722 (x 30036, y 18263) 5112 bis 5129 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 80642 (x 25200, y 34941) 1723 bis 1770 m, 37 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    123  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    125  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 6591 (x 27236, y 17793) 5589 bis 5639 m, 30 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 11978 (x 30010, y 20437) 5271 bis 5324 m, 29 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 1
+             Feld 12175 (x 25982, y 20488) 4796 bis 4817 m, 14 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
              Feld 14089 (x 26114, y 21202) 4571 bis 4614 m, 45 Grad, Steiles und dünnes Eis, Boden Fels, Fels 4, Eis 4, Griffe 5, Haken 0, Lager 0
-             Feld 42686 (x 39695, y 22235) 4542 bis 4593 m, 35 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 42742 (x 39308, y 22238) 4890 bis 4911 m, 35 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 4, Haken 0, Lager 0
              Feld 96126 (x 26693, y 20829) 5318 bis 5358 m, 70 Grad, Steile Wand, Boden Fels, Fels 6, Eis 0, Griffe 4, Haken 3, Lager 0
 HINWEIS        Route Machame-Weg geht zwischendurch 743 m bergab
 HINWEIS        Route Lemosho-Weg geht zwischendurch 743 m bergab
