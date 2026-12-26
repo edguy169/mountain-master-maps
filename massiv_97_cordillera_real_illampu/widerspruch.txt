@@ -3,11 +3,11 @@ Felder mit mindestens einem Fehler: 0
 HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 16927 (x 6700, y 8020) 4550 bis 4555 m, 38 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 53653 (x 7727, y 19997) 4846 bis 4900 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    115  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    119  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1892 (x 8436, y 3940) 4514 bis 4583 m, 35 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 24027 (x 9761, y 9856) 6022 bis 6088 m, 45 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
-             Feld 26658 (x 9092, y 10498) 5823 bis 5876 m, 50 Grad, Firnhang, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
-             Feld 40371 (x 6479, y 14816) 5108 bis 5128 m, 50 Grad, Eiswand, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 24134 (x 9729, y 9888) 6071 bis 6138 m, 53 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 27025 (x 9648, y 10600) 6148 bis 6202 m, 42 Grad, Eiswand, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 40047 (x 9664, y 14721) 6282 bis 6325 m, 29 Grad, Firngrat, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
              Feld 68947 (x 8097, y 12916) 5446 bis 5486 m, 66 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Überschreitung Illampu und Ancohuma geht zwischendurch 778 m bergab
 HINWEIS        Route Südwestgrat, Normalweg (Pfann, Horeschowsky, Hörtnagel, Hein, 1928) geht zwischendurch 155 m bergab
