@@ -11,5 +11,5 @@
 8. Weitab große Felder: 8986, im Mittel 12807 m² (alle anderen Felder im Gelände von oben: 304806, im Mittel 2558 m²)
 9. Rand des Stücks 9.1: Randlinie mit 1887 Punkten, geschlossen ja | Randfelder 3207, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 29 (mit Namen 12, nach der Höhe benannt 17) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 42.5 MB
+6. Datenmenge 42.4 MB
 FERTIG: ja
