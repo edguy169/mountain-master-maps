@@ -1,0 +1,31 @@
+1. Felder 114579, Punkte im Gelände 43686054, Punkte in Wandnetzen 923113
+   Stück 6.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Fitz Roy                 echt  3405 Modell  3405 
+2. Gipfel Aguja Poincenot          echt  3002 Modell  3002 
+2. Gipfel Aguja Guillaumet         echt  2574 Modell  2574 
+2. Gipfel Aguja Desmochada         echt  2650 Modell  2650 
+2. Gipfel Aguja Mermoz             echt  2732 Modell  2732 
+2. Gipfel Aguja Rafael Juárez      echt  2450 Modell  2450 
+2. Gipfel Aguja Saint-Exupéry      echt  2558 Modell  2558 
+2. Gipfel Aguja de la Silla        echt  2938 Modell  2938 
+2. Gipfel Aguja de l'S             echt  2335 Modell  2335 
+2. Gipfel Cerro Torre              echt  3128 Modell  3128 
+2. Gipfel Aguja Standhardt         echt  2730 Modell  2730 
+2. Gipfel Torre Egger              echt  2685 Modell  2685 
+2. Gipfel El Mocho                 echt  1951 Modell  1951 
+2. Gipfel Punta Herron             echt  2750 Modell  2750 
+2. Gipfel Cerro Piergiorgio        echt  2719 Modell  2719 
+2. Gipfel Cerro Marconi Central    echt  2401 Modell  2401 
+2. Gipfel Cerro Pollone            echt  2579 Modell  2579 
+3. Routen 310 (belegt 21, teilweise 113, geschätzt 176, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 33, davon fehlerhaft 0
+4. Bekannte Lagerplätze 14, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 12 in selbst gefundenen | Löcher: 0 und 0
+   Bilder von vorn für selbst gefundene Wände: 79, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 58 %
+8. Weitab große Felder: 4871, im Mittel 22672 m² (alle anderen Felder im Gelände von oben: 92494, im Mittel 3950 m²)
+9. Rand des Stücks 6.1: Randlinie mit 945 Punkten, geschlossen ja | Randfelder 1000, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 38 (mit Namen 33, nach der Höhe benannt 5) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 28.6 MB
+FERTIG: ja
