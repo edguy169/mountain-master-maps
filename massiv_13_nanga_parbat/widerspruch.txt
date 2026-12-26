@@ -1,16 +1,16 @@
 Widersprüche im Massiv 13, 334166 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     66  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS     65  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 4566 (x 41212, y 9630) 2439 bis 2456 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 93898 (x 40620, y 28410) 3714 bis 3725 m, 39 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 150782 (x 31620, y 28910) 3022 bis 3033 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 258635 (x 8810, y 26232) 4215 bis 4242 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 150886 (x 31630, y 28920) 3018 bis 3030 m, 51 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 263399 (x 6460, y 27360) 5015 bis 5025 m, 47 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 329449 (x 21464, y 31525) 4262 bis 4298 m, 75 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    132  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    137  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 461 (x 40550, y 6190) 2451 bis 2464 m, 49 Grad, Felsgrat, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 130561 (x 16793, y 27093) 5350 bis 5369 m, 46 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 159583 (x 17670, y 29695) 7039 bis 7041 m, 11 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 2
-             Feld 279668 (x 10386, y 34423) 5078 bis 5094 m, 35 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
+             Feld 132603 (x 20375, y 27320) 7853 bis 7863 m, 31 Grad, Felsgrat, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 159679 (x 17620, y 29700) 7045 bis 7050 m, 22 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 3, Griffe 2, Haken 0, Lager 1
+             Feld 295902 (x 10593, y 22083) 5117 bis 5135 m, 45 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 334164 (x 15823, y 25982) 4906 bis 4918 m, 68 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS        Route Rakhiot-Flanke, Nordostgrat über Silbersattel und Bazhin-Scharte, Erstbesteigung (Buhl, 3. Juli 1953) geht zwischendurch 274 m bergab
 HINWEIS        Route Diamirflanke, Kinshofer-Route über Eisrinne, Felsstufe und Bazhin-Scharte (22. Juni 1962) geht zwischendurch 377 m bergab
