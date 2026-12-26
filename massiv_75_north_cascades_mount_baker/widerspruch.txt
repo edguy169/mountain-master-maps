@@ -6,15 +6,14 @@ HINWEIS    234  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 89045 (x 13245, y 41760) 1702 bis 1709 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 189151 (x 13411, y 27383) 1209 bis 1223 m, 45 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 286370 (x 29928, y 24080) 1550 bis 1578 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    176  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    190  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1366 (x 25328, y 27762) 944 bis 966 m, 56 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 28054 (x 28714, y 35464) 1130 bis 1137 m, 25 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 85445 (x 8861, y 41002) 1925 bis 1962 m, 60 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 270258 (x 26712, y 31224) 1894 bis 1942 m, 76 Grad, Eiswand, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 95682 (x 6275, y 43400) 970 bis 979 m, 48 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 268236 (x 28556, y 32661) 2098 bis 2138 m, 70 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
              Feld 283840 (x 21089, y 37339) 958 bis 990 m, 69 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route North Face geht zwischendurch 405 m bergab
-HINWEIS        Route Hanging Glacier Route (1939) geht zwischendurch 170 m bergab
+HINWEIS        Route Hanging Glacier Route (1939) geht zwischendurch 174 m bergab
 HINWEIS        Route Northwest Rib geht zwischendurch 272 m bergab
 HINWEIS        Route North Rib geht zwischendurch 405 m bergab
-HINWEIS        Route Üblicher Abstieg (Crossover Pass) geht zwischendurch 179 m bergab
 WIDERSPRUCHSFREI: ja
