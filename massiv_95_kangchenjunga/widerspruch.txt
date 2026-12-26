@@ -6,9 +6,9 @@ HINWEIS     98  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 220978 (x 11375, y 10620) 6094 bis 6159 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 320072 (x 4808, y 30720) 3694 bis 3722 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 492062 (x 22635, y 13038) 6290 bis 6326 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    383  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    391  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 18 (x 20913, y 23728) 5244 bis 5272 m, 12 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 2
-             Feld 53677 (x 10590, y 30910) 6000 bis 6035 m, 32 Grad, Rinne, Boden Firn, Fels 1, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 53120 (x 14660, y 30722) 5874 bis 5921 m, 16 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 1
              Feld 146253 (x 15985, y 40661) 5022 bis 5059 m, 46 Grad, Rinne, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 337634 (x 22481, y 10378) 7404 bis 7447 m, 28 Grad, Firngrat, Boden Firn, Fels 2, Eis 3, Griffe 4, Haken 0, Lager 1
              Feld 497509 (x 26546, y 21902) 6954 bis 7002 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
@@ -26,7 +26,7 @@ HINWEIS        Route Westseite: Nordwestwand und Nordgrat, Himalayan Trad (2025)
 HINWEIS        Route Nordwestwand zum Grenzgrat (Versuch 1953) geht zwischendurch 161 m bergab
 HINWEIS        Route Versuch 1979 am Nordgrat geht zwischendurch 158 m bergab
 HINWEIS        Route Nordwestgrat, Route der Erstbesteiger (1936) geht zwischendurch 196 m bergab
-HINWEIS        Route Route der Inder 1979 (in der Liste als Süd und Südostwand) geht zwischendurch 167 m bergab
+HINWEIS        Route Route der Inder 1979 geht zwischendurch 167 m bergab
 HINWEIS        Route Dome Kang über das Couloir der Südostwand (2009) geht zwischendurch 668 m bergab
 HINWEIS        Route Dome Kang, Versuch von Süden (2006) geht zwischendurch 162 m bergab
 HINWEIS        Route Ostseite vom Zemugletscher (1936) geht zwischendurch 274 m bergab

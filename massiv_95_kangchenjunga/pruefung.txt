@@ -21,6 +21,6 @@
    Bilder von vorn für selbst gefundene Wände: 308, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 66 %
 8. Weitab große Felder: 14104, im Mittel 16465 m² (alle anderen Felder im Gelände von oben: 419474, im Mittel 3201 m²)
 9. Rand des Stücks 108.1: Randlinie mit 1957 Punkten, geschlossen ja | Randfelder 2373, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke keine | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
-   Nebengipfel 112 (mit Namen 23, nach der Höhe benannt 89) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+   Nebengipfel 112 (mit Namen 25, nach der Höhe benannt 87) | Schartenhöhe zu klein: 0 | ohne Feld: 0
 6. Datenmenge 73.1 MB
 FERTIG: ja
