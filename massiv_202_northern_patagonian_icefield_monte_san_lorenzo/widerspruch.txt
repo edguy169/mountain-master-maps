@@ -3,12 +3,12 @@ Felder mit mindestens einem Fehler: 0
 HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 26789 (x 13795, y 15355) 2804 bis 2810 m, 43 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 41884 (x 7000, y 19525) 2419 bis 2423 m, 37 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    145  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    143  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 100 (x 13170, y 2325) 820 bis 827 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 24338 (x 12698, y 14432) 3096 bis 3106 m, 54 Grad, Rinne, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 26631 (x 13558, y 15333) 2959 bis 3004 m, 31 Grad, Leichter Fels, Boden Firn, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
-             Feld 45544 (x 8693, y 21019) 3028 bis 3081 m, 57 Grad, Eiswand, Boden Firn, Fels 4, Eis 5, Griffe 4, Haken 0, Lager 0
-             Feld 64623 (x 8624, y 21619) 2542 bis 2570 m, 61 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 22024 (x 12944, y 13558) 2463 bis 2514 m, 14 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
+             Feld 26600 (x 13452, y 15325) 3014 bis 3053 m, 29 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 44900 (x 9589, y 20735) 2180 bis 2211 m, 43 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 64220 (x 9657, y 20805) 2098 bis 2150 m, 65 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 5, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route De-Agostini-Route (Erstbesteigung 1943) geht zwischendurch 222 m bergab
 HINWEIS        Route Südgipfel, Südwand und Westgrat (Buscaini-Metzeltin) geht zwischendurch 272 m bergab
 HINWEIS        Route Südgrat über den Südgipfel geht zwischendurch 250 m bergab
