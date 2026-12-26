@@ -6,11 +6,11 @@ HINWEIS     10  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 21766 (x 3367, y 14392) 233 bis 255 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 46171 (x 9885, y 14770) 1034 bis 1058 m, 59 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 1
              Feld 50447 (x 12996, y 8410) 938 bis 974 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    103  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    106  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 331 (x 4372, y 7233) 10 bis 37 m, 15 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 1
-             Feld 10545 (x 9373, y 11904) 686 bis 739 m, 31 Grad, Gletscherbruch, Boden Eis, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
-             Feld 18242 (x 11456, y 13715) 1200 bis 1270 m, 45 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 40238 (x 12805, y 7780) 815 bis 817 m, 8 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 10638 (x 9461, y 11931) 744 bis 793 m, 35 Grad, Gletscherbruch, Boden Eis, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 18298 (x 11701, y 13727) 813 bis 857 m, 33 Grad, Flacher Gletscher, Boden Eis, Fels 1, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 40347 (x 12920, y 7820) 748 bis 753 m, 45 Grad, Felsgrat, Boden Wiese, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 52901 (x 11571, y 5487) 1062 bis 1114 m, 68 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Von Westen über den Holmbukttinden (Normalweg) geht zwischendurch 214 m bergab
 HINWEIS        Route Direkt über den Blåisen geht zwischendurch 736 m bergab
