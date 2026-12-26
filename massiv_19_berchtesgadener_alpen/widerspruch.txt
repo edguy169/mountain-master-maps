@@ -6,10 +6,10 @@ HINWEIS    202  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 112018 (x 28830, y 12900) 1784 bis 1791 m, 52 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 155449 (x 18897, y 3020) 566 bis 579 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 314362 (x 11737, y 6514) 1846 bis 1862 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    166  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    169  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 8011 (x 26974, y 20748) 1190 bis 1218 m, 35 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 118803 (x 21550, y 15975) 1238 bis 1242 m, 35 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 234321 (x 11594, y 6445) 2009 bis 2076 m, 60 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 120915 (x 26315, y 16732) 1842 bis 1851 m, 60 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 235092 (x 11504, y 6671) 2003 bis 2046 m, 45 Grad, Felsgrat, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 255011 (x 28537, y 25304) 2410 bis 2454 m, 75 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 316556 (x 11133, y 6236) 1682 bis 1726 m, 78 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Berchtesgadener Weg (Ostwand) geht zwischendurch 184 m bergab
