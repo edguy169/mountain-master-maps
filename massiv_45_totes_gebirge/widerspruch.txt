@@ -6,11 +6,11 @@ HINWEIS     56  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 35313 (x 12972, y 8025) 1881 bis 1895 m, 54 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 54064 (x 9840, y 11816) 869 bis 889 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 71515 (x 7807, y 6226) 1214 bis 1250 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    115  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    118  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4938 (x 10329, y 4210) 842 bis 868 m, 64 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 40482 (x 6159, y 8907) 1729 bis 1773 m, 51 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 2, Lager 0
-             Feld 43765 (x 7618, y 9494) 2455 bis 2506 m, 45 Grad, Rinne, Boden Fels, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 67172 (x 9819, y 11624) 1010 bis 1054 m, 86 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
-             Feld 71394 (x 6170, y 8298) 1230 bis 1262 m, 81 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 40803 (x 6062, y 9004) 1868 bis 1944 m, 28 Grad, Leichter Fels, Boden Wiese, Fels 2, Eis 0, Griffe 4, Haken 0, Lager 1
+             Feld 43677 (x 7570, y 9474) 2428 bis 2478 m, 54 Grad, Rinne, Boden Fels, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 66226 (x 9231, y 7741) 1926 bis 1966 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 73531 (x 9897, y 14173) 1206 bis 1238 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Prielüberschreitung über Kleinen Priel und Nordgrat geht zwischendurch 255 m bergab
 WIDERSPRUCHSFREI: ja
