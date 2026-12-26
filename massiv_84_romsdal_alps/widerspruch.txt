@@ -6,11 +6,11 @@ HINWEIS     18  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 26383 (x 5595, y 12540) 1015 bis 1019 m, 36 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 41150 (x 14525, y 8515) 1180 bis 1185 m, 38 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 51556 (x 10618, y 12261) 1342 bis 1354 m, 45 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    114  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    116  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 2264 (x 10370, y 5098) 673 bis 688 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 11073 (x 9842, y 8657) 934 bis 962 m, 48 Grad, Leichter Fels, Boden Wald, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 33628 (x 15590, y 5450) 1205 bis 1209 m, 35 Grad, Felsgrat, Boden Geröll, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 41140 (x 14530, y 8510) 1175 bis 1180 m, 38 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 33970 (x 15090, y 5590) 1050 bis 1058 m, 50 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 42716 (x 13520, y 9635) 249 bis 257 m, 46 Grad, Felsgrat, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 60857 (x 15934, y 6020) 1742 bis 1778 m, 67 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Normalweg von Stigrøra über das Bruraskaret geht zwischendurch 552 m bergab
 WIDERSPRUCHSFREI: ja
