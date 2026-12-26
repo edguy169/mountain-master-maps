@@ -4,11 +4,11 @@ HINWEIS      3  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 820 (x 13562, y 4424) 3262 bis 3294 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 26900 (x 4937, y 14690) 3014 bis 3034 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 31827 (x 11492, y 18517) 2957 bis 2974 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    134  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    145  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1410 (x 14091, y 5395) 3322 bis 3333 m, 12 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 10498 (x 8488, y 10274) 5129 bis 5161 m, 32 Grad, Leichter Fels, Boden Firn, Fels 2, Eis 2, Griffe 3, Haken 0, Lager 0
-             Feld 13173 (x 5007, y 11308) 4473 bis 4534 m, 49 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 1, Griffe 5, Haken 0, Lager 0
-             Feld 16020 (x 4517, y 12299) 3735 bis 3796 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 11764 (x 7585, y 10758) 4927 bis 4991 m, 46 Grad, Leichter Fels, Boden Firn, Fels 1, Eis 2, Griffe 1, Haken 0, Lager 0
+             Feld 13281 (x 5027, y 11339) 4504 bis 4560 m, 41 Grad, Platte, Boden Firn, Fels 5, Eis 1, Griffe 3, Haken 0, Lager 0
+             Feld 25055 (x 3648, y 11864) 3554 bis 3589 m, 32 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
              Feld 34072 (x 5724, y 8725) 3942 bis 3966 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS        Route Überschreitung Ostgipfel zum Westgipfel geht zwischendurch 235 m bergab
 HINWEIS        Route Kjukjurtlju-Südwand (Nekrasow) geht zwischendurch 469 m bergab
