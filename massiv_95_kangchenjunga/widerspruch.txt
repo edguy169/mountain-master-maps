@@ -6,14 +6,14 @@ HINWEIS     98  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 220978 (x 11375, y 10620) 6094 bis 6159 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 320072 (x 4808, y 30720) 3694 bis 3722 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 492062 (x 22635, y 13038) 6290 bis 6326 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    388  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    395  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 18 (x 20913, y 23728) 5244 bis 5272 m, 12 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 2
-             Feld 53677 (x 10590, y 30910) 6000 bis 6035 m, 32 Grad, Rinne, Boden Firn, Fels 1, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 53787 (x 14258, y 30956) 6285 bis 6342 m, 31 Grad, Steiles und dünnes Eis, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
              Feld 146302 (x 16020, y 40640) 5073 bis 5082 m, 33 Grad, Rinne, Boden Moräne, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 337661 (x 22768, y 10356) 7245 bis 7266 m, 26 Grad, Firngrat, Boden Firn, Fels 1, Eis 4, Griffe 3, Haken 0, Lager 1
+             Feld 338332 (x 23375, y 10902) 7025 bis 7074 m, 12 Grad, Firngrat, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 2
              Feld 497509 (x 26546, y 21902) 6954 bis 7002 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
-HINWEIS        Route Südwestwand vom Yalung-Gletscher, Normalweg (1955) geht zwischendurch 352 m bergab
-HINWEIS        Route La Luce del Nirvana, direkter Ausstieg in der Südwestwand geht zwischendurch 352 m bergab
+HINWEIS        Route Südwestwand vom Yalung-Gletscher, Normalweg (1955) geht zwischendurch 477 m bergab
+HINWEIS        Route La Luce del Nirvana, direkter Ausstieg in der Südwestwand geht zwischendurch 477 m bergab
 HINWEIS        Route Vom Sattel zwischen Mittel- und Hauptgipfel (Sowjetunion 1989) geht zwischendurch 688 m bergab
 HINWEIS        Route Überschreitung vom Yalung Kang zum Hauptgipfel (1989) geht zwischendurch 688 m bergab
 HINWEIS        Route Versuch 1905 von der Yalung-Seite geht zwischendurch 624 m bergab
