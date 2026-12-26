@@ -22,5 +22,5 @@ HINWEIS        Route Südwestflanke, Versuche 1974 bis 1982 geht zwischendurch 2
 HINWEIS        Route Nordostgrat, Versuch 1959 geht zwischendurch 585 m bergab
 HINWEIS        Route Südostgrat und Südostwand (1985) geht zwischendurch 206 m bergab
 HINWEIS        Route Nordostwand und Nordwestgrat (Ukraine 2007) geht zwischendurch 492 m bergab
-HINWEIS        Route Ostgrat (Japaner 1970, Gipfel ungeklärt) geht zwischendurch 375 m bergab
+HINWEIS        Route Ostgrat (Japaner 1970) geht zwischendurch 375 m bergab
 WIDERSPRUCHSFREI: ja
