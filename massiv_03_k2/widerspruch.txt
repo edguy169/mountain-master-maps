@@ -6,11 +6,11 @@ HINWEIS     42  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 371422 (x 39343, y 57203) 4583 bis 4603 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 545965 (x 36737, y 25628) 6042 bis 6082 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 646176 (x 48747, y 30093) 5086 bis 5114 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    411  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    413  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 14600 (x 50980, y 35666) 4561 bis 4624 m, 18 Grad, Rinne, Boden Moräne, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
-             Feld 199907 (x 22661, y 33461) 5641 bis 5679 m, 23 Grad, Riss, Boden Wald, Fels 7, Eis 0, Griffe 3, Haken 1, Lager 1
-             Feld 248425 (x 50327, y 19351) 8010 bis 8055 m, 42 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
-             Feld 351851 (x 41208, y 51572) 5271 bis 5287 m, 35 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 199974 (x 22920, y 33455) 5764 bis 5823 m, 56 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 2, Griffe 5, Haken 0, Lager 0
+             Feld 248532 (x 50063, y 19393) 7774 bis 7830 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 353659 (x 40778, y 52090) 5050 bis 5084 m, 39 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
              Feld 644461 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Erstbesteigung 1980 allein durch Ivano Ghirardini: Rinne auf der rechten Bergseite, Grat und Gipfelwand geht zwischendurch 153 m bergab
 HINWEIS        Route Südostwand, Route der Erstbesteigung 1960 geht zwischendurch 218 m bergab
@@ -25,5 +25,4 @@ HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwische
 HINWEIS        Route Slowenische Route über die Südsüdostwand (Jugoslawische Route) geht zwischendurch 385 m bergab
 HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 687 m bergab
 HINWEIS        Route No Fear, Nordwestwand (2011) geht zwischendurch 737 m bergab
-HINWEIS        Route Westwand (direkt): russische Expedition 2007 geht zwischendurch 191 m bergab
 WIDERSPRUCHSFREI: ja
