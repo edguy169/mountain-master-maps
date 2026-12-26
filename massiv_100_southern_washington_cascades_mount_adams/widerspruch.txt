@@ -6,10 +6,10 @@ HINWEIS     29  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 12308 (x 10734, y 15925) 2807 bis 2832 m, 62 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 16930 (x 12555, y 18230) 2118 bis 2124 m, 48 Grad, Felsgrat, Boden Moräne, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 30242 (x 8547, y 13685) 3006 bis 3030 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS     85  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS     86  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 775 (x 7353, y 10342) 2075 bis 2097 m, 45 Grad, Leichter Fels, Boden Geröll, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 6654 (x 8830, y 13980) 3362 bis 3367 m, 14 Grad, Randkluft, Boden Firn, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 12172 (x 9368, y 15872) 3385 bis 3411 m, 38 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 4, Eis 2, Griffe 5, Haken 0, Lager 0
-             Feld 19503 (x 8525, y 19630) 1937 bis 1943 m, 45 Grad, Felsgrat, Boden Geröll, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 11728 (x 11342, y 15692) 2560 bis 2572 m, 36 Grad, Randkluft, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 19475 (x 8495, y 19622) 1935 bis 1942 m, 46 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 30445 (x 10137, y 12877) 2682 bis 2702 m, 57 Grad, Verschneidung, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
 WIDERSPRUCHSFREI: ja
