@@ -8,10 +8,10 @@ HINWEIS     24  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 67452 (x 12635, y 6918) 4714 bis 4730 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS    228  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3715 (x 15375, y 7063) 4554 bis 4592 m, 28 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
-             Feld 10188 (x 12675, y 9425) 5023 bis 5077 m, 22 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 1
-             Feld 12941 (x 12747, y 10281) 5573 bis 5650 m, 30 Grad, Leichter Fels, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 0
-             Feld 31770 (x 13107, y 6022) 4756 bis 4769 m, 36 Grad, Leichter Fels, Boden Moräne, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 77131 (x 7359, y 14689) 5450 bis 5494 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 10131 (x 14587, y 9377) 6415 bis 6477 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 12833 (x 13053, y 10218) 5609 bis 5640 m, 43 Grad, Rinne, Boden Fels, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 29923 (x 13369, y 5115) 4846 bis 4863 m, 34 Grad, Leichter Fels, Boden Moräne, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 75792 (x 8161, y 14329) 5190 bis 5238 m, 75 Grad, Riss, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Südwandrinne und Westgrat (Erstbesteigung 1954) geht zwischendurch 151 m bergab
 HINWEIS        Route Südostgrat (Armeesportklub 1963) geht zwischendurch 161 m bergab
 HINWEIS        Route Nordgrat vom Schaboi-Gletscher (Budanow 1964) geht zwischendurch 169 m bergab
