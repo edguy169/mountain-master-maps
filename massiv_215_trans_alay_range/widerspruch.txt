@@ -1,9 +1,9 @@
 Widersprüche im Massiv 215, 126118 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS    122  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    124  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 244 (x 7940, y 1860) 4116 bis 4125 m, 32 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 21118 (x 20672, y 9732) 5537 bis 5592 m, 47 Grad, Firnhang, Boden Firn, Fels 1, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 50952 (x 22255, y 13771) 6327 bis 6414 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 14713 (x 6540, y 8640) 4450 bis 4457 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 48090 (x 16040, y 13321) 5920 bis 5961 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
              Feld 67036 (x 11876, y 16316) 5607 bis 5627 m, 35 Grad, Felsgrat, Boden Geröll, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 125973 (x 9265, y 14122) 5270 bis 5310 m, 68 Grad, Platte, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Überschreitung vom Pik Dserschinski (1960) geht zwischendurch 865 m bergab
