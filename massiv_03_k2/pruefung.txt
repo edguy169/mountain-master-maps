@@ -12,7 +12,7 @@
 2. Gipfel Laila Peak               echt  6096 Modell  6096 
 2. Gipfel Shipton Spire            echt  5885 Modell  5885 
 2. Gipfel Skyang Kangri            echt  7545 Modell  7550 
-3. Routen 81 (belegt 0, teilweise 51, geschätzt 30, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 22, davon fehlerhaft 0
+3. Routen 82 (belegt 0, teilweise 52, geschätzt 30, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 22, davon fehlerhaft 0
 4. Bekannte Lagerplätze 16, davon im Feld zu klein eingetragen 0 []
 7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
    davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
@@ -21,5 +21,5 @@
 8. Weitab große Felder: 5299, im Mittel 9171 m² (alle anderen Felder im Gelände von oben: 504300, im Mittel 3200 m²)
 9. Rand des Stücks 2.2: Randlinie mit 2840 Punkten, geschlossen ja | Randfelder 2912, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 2.1 (gebaut, 956 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
    Nebengipfel 146 (mit Namen 13, nach der Höhe benannt 133) | Schartenhöhe zu klein: 0 | ohne Feld: 0
-6. Datenmenge 108.6 MB
+6. Datenmenge 108.8 MB
 FERTIG: ja
