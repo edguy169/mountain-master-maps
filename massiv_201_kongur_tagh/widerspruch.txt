@@ -6,13 +6,13 @@ HINWEIS     25  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 115092 (x 6008, y 21981) 3944 bis 3999 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 160316 (x 8594, y 12095) 5936 bis 5974 m, 62 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
              Feld 189075 (x 14647, y 11138) 4966 bis 4998 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    119  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    123  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3680 (x 35226, y 14036) 4367 bis 4381 m, 35 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 28950 (x 27534, y 18778) 6621 bis 6718 m, 62 Grad, Steiles und dünnes Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 28766 (x 27538, y 18740) 6584 bis 6667 m, 63 Grad, Steiles und dünnes Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
              Feld 109084 (x 18650, y 20342) 5392 bis 5465 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
-             Feld 173550 (x 25173, y 15612) 4382 bis 4422 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 173930 (x 35020, y 15188) 4422 bis 4458 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 190731 (x 11586, y 8750) 5350 bis 5390 m, 75 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
-HINWEIS        Route Südwestrippe und Westgrat (Erstbesteigung 1981) geht zwischendurch 583 m bergab
+HINWEIS        Route Südwestrippe und Westgrat (Erstbesteigung 1981) geht zwischendurch 540 m bergab
 HINWEIS        Route Ostgrat über den Gipfel 5975 (Italiener 2004, Versuch) geht zwischendurch 205 m bergab
 HINWEIS        Route Vom Kongur-Sattel über den Verbindungsgrat geht zwischendurch 540 m bergab
 WIDERSPRUCHSFREI: ja
