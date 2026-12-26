@@ -6,11 +6,13 @@ HINWEIS     60  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 32121 (x 10520, y 9250) 1994 bis 2001 m, 51 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 41583 (x 9991, y 11164) 1954 bis 1983 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 66889 (x 2801, y 13017) 1706 bis 1754 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS     47  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS     48  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7582 (x 7260, y 4630) 2103 bis 2107 m, 35 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 27811 (x 7625, y 8613) 1859 bis 1880 m, 36 Grad, Rinne, Boden Wiese, Fels 1, Eis 3, Griffe 4, Haken 0, Lager 0
              Feld 32797 (x 7735, y 9383) 2353 bis 2399 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 1, Griffe 4, Haken 0, Lager 0
-             Feld 56775 (x 5274, y 4051) 1530 bis 1566 m, 68 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 58021 (x 5378, y 4114) 1506 bis 1538 m, 76 Grad, Verschneidung, Boden Fels, Fels 4, Eis 0, Griffe 1, Haken 0, Lager 0
              Feld 65076 (x 3932, y 12670) 2366 bis 2422 m, 85 Grad, Steile Wand, Boden Fels, Fels 10, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS        Route Südseite von Lozzi über die Ercu-Hütte geht zwischendurch 253 m bergab
 HINWEIS        Route Nordseite von Haut-Asco über die Pointe des Éboulis geht zwischendurch 165 m bergab
+HINWEIS        Route Pampanosa-Rinne und Südwestgrat geht zwischendurch 253 m bergab
 WIDERSPRUCHSFREI: ja
