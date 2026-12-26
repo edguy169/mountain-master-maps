@@ -6,7 +6,7 @@ HINWEIS    297  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 172005 (x 13279, y 23648) 1975 bis 1997 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 285895 (x 31645, y 6590) 824 bis 832 m, 52 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 444665 (x 35844, y 18087) 2610 bis 2626 m, 37 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    217  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    213  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4703 (x 8905, y 29725) 2397 bis 2424 m, 41 Grad, Platte, Boden Wiese, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 69195 (x 34765, y 24072) 3232 bis 3286 m, 48 Grad, Felsgrat, Boden Firn, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
              Feld 363697 (x 42625, y 15150) 2703 bis 2709 m, 47 Grad, Felsgrat, Boden Moräne, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
