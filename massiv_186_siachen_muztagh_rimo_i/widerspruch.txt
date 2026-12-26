@@ -5,13 +5,12 @@ HINWEIS      4  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 98281 (x 28630, y 10503) 5502 bis 5543 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 100732 (x 13591, y 9899) 5378 bis 5426 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 102846 (x 6595, y 20393) 4766 bis 4782 m, 41 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    114  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    119  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1710 (x 15565, y 8435) 5710 bis 5741 m, 30 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 7801 (x 16252, y 10947) 5961 bis 6011 m, 44 Grad, Felsgrat, Boden Firn, Fels 5, Eis 2, Griffe 3, Haken 0, Lager 0
-             Feld 29415 (x 15048, y 12705) 5700 bis 5765 m, 40 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
-             Feld 68767 (x 12411, y 19453) 4524 bis 4567 m, 38 Grad, Leichter Fels, Boden Moräne, Fels 2, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 7386 (x 18266, y 10839) 6790 bis 6849 m, 60 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
+             Feld 29558 (x 15080, y 12734) 5729 bis 5763 m, 29 Grad, Leichter Fels, Boden Firn, Fels 2, Eis 2, Griffe 4, Haken 0, Lager 1
+             Feld 82577 (x 20392, y 4867) 5756 bis 5768 m, 30 Grad, Randkluft, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
              Feld 104715 (x 19337, y 4410) 6246 bis 6286 m, 76 Grad, Verschneidung, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 2, Lager 0
 HINWEIS        Route Südwand und Südwestgrat über den Ibex-Sattel (1988) geht zwischendurch 1129 m bergab
 HINWEIS        Route Südwestgrat (Venables und Saunders 1985, Versuch) geht zwischendurch 301 m bergab
-HINWEIS        Route Südwestsporn (Alteintrag zum Versuch 1985) geht zwischendurch 253 m bergab
 WIDERSPRUCHSFREI: ja
