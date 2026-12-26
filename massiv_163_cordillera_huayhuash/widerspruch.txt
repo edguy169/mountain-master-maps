@@ -6,12 +6,12 @@ HINWEIS      5  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 26289 (x 6649, y 22497) 4821 bis 4839 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 47621 (x 13812, y 15380) 4800 bis 4823 m, 36 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 48468 (x 13538, y 16698) 4737 bis 4783 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    221  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    231  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 17 (x 5665, y 10767) 4227 bis 4250 m, 30 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 11909 (x 8244, y 15766) 5928 bis 5947 m, 52 Grad, Steiles und dünnes Eis, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
-             Feld 42747 (x 8130, y 10645) 5657 bis 5693 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 11986 (x 8200, y 15786) 5835 bis 5870 m, 63 Grad, Steiles und dünnes Eis, Boden Fels, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+             Feld 42861 (x 8161, y 10689) 5653 bis 5695 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
              Feld 44242 (x 8263, y 11222) 5589 bis 5652 m, 57 Grad, Platte, Boden Firn, Fels 7, Eis 5, Griffe 2, Haken 2, Lager 0
-             Feld 60573 (x 8110, y 10900) 5870 bis 5918 m, 65 Grad, Steile Wand, Boden Firn, Fels 6, Eis 5, Griffe 3, Haken 2, Lager 0
+             Feld 60573 (x 8110, y 10900) 5870 bis 5918 m, 65 Grad, Steile Wand, Boden Firn, Fels 4, Eis 5, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Westwand, Westrippe (Cassinweg) geht zwischendurch 272 m bergab
 HINWEIS        Route Südwand (Bowlin und Caldwell) geht zwischendurch 272 m bergab
 HINWEIS        Route Südwestwand (Drlík und Stejskal) geht zwischendurch 272 m bergab
