@@ -6,10 +6,10 @@ HINWEIS    123  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 334164 (x 22685, y 47835) 3819 bis 3839 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 435370 (x 25282, y 47034) 3095 bis 3157 m, 48 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 634817 (x 35548, y 21447) 5902 bis 5938 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    167  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    179  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 9333 (x 27387, y 10043) 4986 bis 5061 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 1, Griffe 3, Haken 0, Lager 0
-             Feld 72079 (x 25291, y 17638) 5806 bis 5842 m, 47 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 139208 (x 30343, y 32550) 5289 bis 5356 m, 32 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 66105 (x 26337, y 16890) 5495 bis 5538 m, 20 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 137387 (x 32865, y 32212) 6379 bis 6439 m, 45 Grad, Firngrat, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
              Feld 313388 (x 20756, y 42893) 5322 bis 5339 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
              Feld 634210 (x 39731, y 24370) 5890 bis 5930 m, 75 Grad, Eiswand, Boden Firn, Fels 9, Eis 5, Griffe 5, Haken 4, Lager 0
 HINWEIS        Route Südostflanke und Ostgrat über Shipton Col, Erstbesteigung 1974 geht zwischendurch 389 m bergab
