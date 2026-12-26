@@ -1,16 +1,16 @@
 Widersprüche im Massiv 75, 114425 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     41  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS     44  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 2382 (x 5465, y 4670) 1090 bis 1095 m, 40 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 20963 (x 10827, y 10358) 1929 bis 1947 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 56374 (x 16370, y 4820) 1828 bis 1835 m, 46 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 69472 (x 17324, y 10092) 1789 bis 1804 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 56968 (x 15282, y 5383) 1924 bis 1940 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 73056 (x 16427, y 11035) 2448 bis 2457 m, 55 Grad, Firngrat, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 105828 (x 27618, y 7232) 1854 bis 1894 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    167  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    165  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 5340 (x 7550, y 5815) 1980 bis 1981 m, 3 Grad, Weg und Geröll, Boden Geröll, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 17442 (x 8140, y 9570) 2421 bis 2424 m, 30 Grad, Randkluft, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 93308 (x 35679, y 6784) 1911 bis 1927 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 111716 (x 16440, y 12496) 1814 bis 1862 m, 75 Grad, Verschneidung, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 17611 (x 7917, y 9602) 2436 bis 2449 m, 45 Grad, Randkluft, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 93296 (x 35530, y 6792) 2030 bis 2072 m, 50 Grad, Riss, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 112141 (x 35246, y 6486) 2042 bis 2094 m, 79 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 1, Haken 1, Lager 0
              Feld 114424 (x 35278, y 6545) 2022 bis 2058 m, 67 Grad, Platte, Boden Fels, Fels 8, Eis 0, Griffe 1, Haken 1, Lager 0
 HINWEIS        Route North Ridge geht zwischendurch 323 m bergab
 HINWEIS        Route Northwest Face des North Ridge geht zwischendurch 323 m bergab
