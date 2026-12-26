@@ -5,11 +5,11 @@ HINWEIS      4  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 3255 (x 5287, y 3844) 3507 bis 3524 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 8261 (x 5031, y 5618) 2662 bis 2688 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 13884 (x 6867, y 7043) 3646 bis 3690 m, 55 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-HINWEIS    258  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    261  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 326 (x 4677, y 2610) 2787 bis 2814 m, 45 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 22702 (x 9538, y 8964) 4712 bis 4743 m, 47 Grad, Rinne, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 32360 (x 7921, y 11292) 4214 bis 4290 m, 55 Grad, Steiles und dünnes Eis, Boden Fels, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
-             Feld 42467 (x 9257, y 10555) 4410 bis 4454 m, 74 Grad, Rinne, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 22807 (x 4960, y 8980) 3668 bis 3672 m, 37 Grad, Felsgrat, Boden Moräne, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 32502 (x 8190, y 11324) 4150 bis 4213 m, 50 Grad, Rinne, Boden Firn, Fels 3, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 42477 (x 9383, y 10642) 4418 bis 4454 m, 69 Grad, Rinne, Boden Fels, Fels 3, Eis 3, Griffe 1, Haken 0, Lager 0
              Feld 52998 (x 9135, y 9032) 4402 bis 4434 m, 76 Grad, Rinne, Boden Fels, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Südseite der Erstbesteiger (Simagin) geht zwischendurch 1126 m bergab
 WIDERSPRUCHSFREI: ja
