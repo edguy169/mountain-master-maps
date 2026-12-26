@@ -6,12 +6,12 @@ HINWEIS    365  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 262112 (x 7582, y 21995) 1837 bis 1847 m, 47 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 340731 (x 33040, y 12807) 2191 bis 2213 m, 50 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 604950 (x 18230, y 46318) 2274 bis 2282 m, 39 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    172  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    170  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7705 (x 16330, y 18652) 1712 bis 1735 m, 61 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 120283 (x 16092, y 42999) 2421 bis 2444 m, 33 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 354242 (x 41857, y 16301) 1158 bis 1201 m, 32 Grad, Weg und Geröll, Boden Wasser, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
-             Feld 484316 (x 16026, y 43027) 1890 bis 1902 m, 43 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 2
-             Feld 602733 (x 16032, y 26206) 2246 bis 2282 m, 84 Grad, Verschneidung, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 484163 (x 16456, y 40712) 3106 bis 3154 m, 78 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 602730 (x 16012, y 26215) 2218 bis 2258 m, 79 Grad, Steile Wand, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Traverse über die Tofana di Dentro zur Tofana di Mezzo, Klettersteige Formenton und Lamon geht zwischendurch 165 m bergab
 HINWEIS        Route Argento Vivo durch die Nordwand der Piccola Civetta geht zwischendurch 180 m bergab
 HINWEIS        Route Leichtester Weg, Normalweg über die Ostseite und den Sentiero Tivàn geht zwischendurch 171 m bergab
