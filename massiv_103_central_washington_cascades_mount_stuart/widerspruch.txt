@@ -6,11 +6,11 @@ HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 22223 (x 11572, y 7124) 1547 bis 1584 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 25234 (x 6430, y 11440) 1993 bis 2041 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 37622 (x 8984, y 9243) 2474 bis 2490 m, 41 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    125  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    130  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1403 (x 8216, y 7024) 2267 bis 2285 m, 43 Grad, Firngrat, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 6917 (x 9034, y 9306) 2512 bis 2520 m, 36 Grad, Rinne, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 8939 (x 6257, y 9959) 2165 bis 2199 m, 69 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 35909 (x 9039, y 9483) 2742 bis 2782 m, 75 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 6924 (x 11402, y 9310) 1827 bis 1870 m, 70 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 10389 (x 9247, y 10429) 2193 bis 2262 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 35963 (x 9683, y 9240) 2298 bis 2334 m, 61 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
              Feld 38099 (x 11705, y 5478) 1870 bis 1894 m, 63 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Cascadian Couloir geht zwischendurch 405 m bergab
 HINWEIS        Route North Ridge geht zwischendurch 150 m bergab
