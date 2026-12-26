@@ -6,11 +6,11 @@ HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 54313 (x 3775, y 9550) 2648 bis 2666 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 79127 (x 7003, y 19299) 2287 bis 2328 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 94548 (x 7513, y 21387) 1980 bis 2022 m, 38 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    136  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    139  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 54 (x 20844, y 12902) 4738 bis 4742 m, 9 Grad, Weg und Geröll, Boden Moräne, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
-             Feld 41341 (x 25230, y 11242) 5800 bis 5805 m, 30 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 60471 (x 7269, y 12182) 4419 bis 4458 m, 43 Grad, Firnhang, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
-             Feld 63440 (x 13881, y 13213) 4120 bis 4140 m, 24 Grad, Firnhang, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
+             Feld 41445 (x 17220, y 11290) 3559 bis 3561 m, 14 Grad, Weg und Geröll, Boden Wiese, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 2
+             Feld 60696 (x 7814, y 12294) 4112 bis 4169 m, 29 Grad, Firnhang, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 63320 (x 8596, y 13191) 3274 bis 3338 m, 33 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 3, Eis 2, Griffe 5, Haken 0, Lager 0
              Feld 98383 (x 6806, y 12670) 4310 bis 4354 m, 63 Grad, Steiles und dünnes Eis, Boden Fels, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Erstbegehung 1928: über den Sattel zum San José und den Grat nach Norden geht zwischendurch 517 m bergab
 HINWEIS        Route Route über den Portezuelo San José (heute leichtester Weg) geht zwischendurch 467 m bergab
