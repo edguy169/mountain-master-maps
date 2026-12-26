@@ -1,0 +1,76 @@
+1. Felder 552135, Punkte im Gelände 101846403, Punkte in Wandnetzen 5248007
+   Stück 3.1 mit Nachbarn: Punkte mit Feld außerhalb der Grenze: 0
+   Punkte ohne Feld: 0 | Felder, die nirgends vorkommen: 0 | Felder ohne Nachbarn: 0 | Stücke: 1 | Risse an Kachelrändern: 0 | Randpunkte der Wandnetze neben der Geländefläche: 0
+2. Gipfel Mont Blanc               echt  4806 Modell  4807 
+2. Gipfel Mont Blanc de Courmayeur echt  4748 Modell  4750 
+2. Gipfel Rocher de la Tournette   echt  4677 Modell  4698 
+2. Gipfel Pic Luigi Amedeo         echt  4469 Modell  4464 
+2. Gipfel Mont Maudit              echt  4465 Modell  4462 
+2. Gipfel Dôme du Goûter           echt  4304 Modell  4304 
+2. Gipfel Mont Blanc du Tacul      echt  4248 Modell  4247 
+2. Gipfel Grand Pilier d’Angle     echt  4243 Modell  4250 
+2. Gipfel Aiguilles du Diable      echt  4114 Modell  4113 
+2. Gipfel Aiguille Blanche de Peuterey echt  4112 Modell  4111 
+2. Gipfel Aiguilles du Diable, Pointe Carmen echt  4109 Modell  4093 
+2. Gipfel Aiguilles du Diable, Pointe Médiane echt  4097 Modell  4089 
+2. Gipfel Aiguilles du Diable, Pointe Chaubert echt  4074 Modell  4069 
+2. Gipfel Mont Brouillard          echt  4069 Modell  4063 
+2. Gipfel Aiguilles du Diable, Corne du Diable echt  4064 Modell  4056 
+2. Gipfel Aiguille de Bionnassay   echt  4052 Modell  4044 
+2. Gipfel Punta Baretti            echt  4013 Modell  4011 
+2. Gipfel Aiguille du Goûter       echt  3863 Modell  3861 
+2. Gipfel Aiguille du Midi         echt  3842 Modell  3840 
+2. Gipfel Grand Capucin            echt  3838 Modell  3836 
+2. Gipfel Tour Ronde               echt  3792 Modell  3791 
+2. Gipfel Aiguille Noire de Peuterey echt  3773 Modell  3770 
+2. Gipfel Aiguille du Plan         echt  3673 Modell  3665 
+2. Gipfel Pointe Lachenal          echt  3613 Modell  3612 
+2. Gipfel Grand Flambeau           echt  3559 Modell  3558 
+2. Gipfel Aiguille de Blaitière    echt  3522 Modell  3517 
+2. Gipfel Aiguille du Grépon       echt  3502 Modell  3476 
+2. Gipfel Aiguille du Fou          echt  3501 Modell  3488 
+2. Gipfel Aiguille des Grands Charmoz echt  3445 Modell  3438 
+2. Gipfel Dent du Requin           echt  3422 Modell  3416 
+2. Gipfel Aiguille de Roc          echt  3409 Modell  3407 
+2. Gipfel Aiguille des Pélerins    echt  3318 Modell  3314 
+2. Gipfel Aiguille du Peigne       echt  3192 Modell  3187 
+2. Gipfel Aiguille de l'M          echt  2844 Modell  2838 
+2. Gipfel Aiguille du Chardonnet   echt  3824 Modell  3823 
+2. Gipfel Aiguille du Tour         echt  3544 Modell  3538 
+2. Gipfel Mont Vélan               echt  3726 Modell  3715 
+2. Gipfel Grand Combin             echt  4309 Modell  4310 
+2. Gipfel Combin de Valsorey       echt  4184 Modell  4184 
+2. Gipfel Combin de la Tsessette   echt  4132 Modell  4132 
+2. Gipfel Aiguille de Tré-la-Tête  echt  3920 Modell  3924 
+2. Gipfel Aiguille des Glaciers    echt  3817 Modell  3814 
+2. Gipfel Aiguille de Triolet      echt  3870 Modell  3867 
+2. Gipfel Mont Dolent              echt  3820 Modell  3818 
+2. Gipfel Petites Jorasses         echt  3649 Modell  3646 
+2. Gipfel Aiguille Verte           echt  4122 Modell  4119 
+2. Gipfel Grande Rocheuse          echt  4102 Modell  4100 
+2. Gipfel Aiguille du Jardin       echt  4035 Modell  4032 
+2. Gipfel Les Droites              echt  4000 Modell  3995 
+2. Gipfel Les Courtes              echt  3856 Modell  3856 
+2. Gipfel Aiguille du Dru          echt  3754 Modell  3747 
+2. Gipfel Aiguille du Moine        echt  3412 Modell  3409 
+2. Gipfel Grandes Jorasses         echt  4208 Modell  4203 
+2. Gipfel Grandes Jorasses, Pointe Whymper echt  4184 Modell  4181 
+2. Gipfel Grandes Jorasses, Pointe Croz echt  4110 Modell  4104 
+2. Gipfel Grandes Jorasses, Pointe Marguerite echt  4065 Modell  4060 
+2. Gipfel Grandes Jorasses, Pointe Elena echt  4045 Modell  4037 
+2. Gipfel Dôme de Rochefort        echt  4015 Modell  4012 
+2. Gipfel Dent du Géant            echt  4013 Modell  4005 
+2. Gipfel Aiguille de Rochefort    echt  4001 Modell  3995 
+2. Gipfel Aiguille d'Argentière    echt  3900 Modell  3895 
+2. Gipfel Dômes de Miage           echt  3673 Modell  3672 
+3. Routen 343 (belegt 31, teilweise 166, geschätzt 146, davon ohne belegte Linie und deshalb ohne Felder 0), dazu Verweise auf eine Route (leichtester Weg, Abstieg) 126, davon fehlerhaft 0
+4. Bekannte Lagerplätze 8, davon im Feld zu klein eingetragen 0 []
+7. Felder in Feldern: 0 (Ausnahmen Wasser und Orte zählen nicht) | zu schmal oder zu lang: 0 (davon im Wandnetz 0) | höher als 110 m: im Wandnetz 0, im Gelände von oben 0 (dort lässt es das Gitter nicht feiner zu)
+   davon kleine Wasserflecken in einem anderen Feld: 0 | Gratfelder im Wandnetz: 0 | Gratfelder höher als 110 m: 0
+   Fehlende Säulen in Wandnetzen: 0 | abgerissene Stücke: 0 | Schlitze: 0 in Wänden von Hand, 242 in selbst gefundenen | Löcher: 0 und 1
+   Bilder von vorn für selbst gefundene Wände: 382, ohne Bild: 0 | Löcher mitten im Bild: 0 | Punkte mit falscher Feldnummer: 0 | Anteil Nachbarnetze und Gelände im Bild im Mittel 68 %
+8. Weitab große Felder: 2951, im Mittel 18272 m² (alle anderen Felder im Gelände von oben: 453790, im Mittel 2814 m²)
+9. Rand des Stücks 3.1: Randlinie mit 2134 Punkten, geschlossen ja | Randfelder 4336, fehlen 0, zu viel 0, doppelt 0 | Nachbarstücke 3.4 (gebaut, 487 Felder) | Nachbarfeld falsch (fehlt bei gebautem oder steht bei nicht gebautem Nachbarn): 0
+   Nebengipfel 231 (mit Namen 226, nach der Höhe benannt 5) | Schartenhöhe zu klein: 0 | ohne Feld: 0
+6. Datenmenge 146.0 MB
+FERTIG: ja

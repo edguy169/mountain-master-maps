@@ -6,10 +6,10 @@ HINWEIS    272  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 240766 (x 39648, y 13893) 1638 bis 1651 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 341952 (x 29928, y 21705) 3015 bis 3029 m, 52 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 545785 (x 32161, y 14957) 3086 bis 3122 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    767  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    776  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1730 (x 20252, y 18684) 1809 bis 1864 m, 35 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 81921 (x 30090, y 4380) 1580 bis 1587 m, 45 Grad, Felsgrat, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 381543 (x 25520, y 25930) 4188 bis 4198 m, 55 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 93864 (x 22820, y 6907) 1691 bis 1716 m, 59 Grad, Platte, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 381540 (x 25161, y 25942) 4084 bis 4121 m, 51 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 0
              Feld 482054 (x 18155, y 27008) 3758 bis 3802 m, 76 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
              Feld 548879 (x 27135, y 15609) 3238 bis 3274 m, 74 Grad, Randkluft, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Überschreitung vom Col du Diable bis Corne du Diable (Arête du Diable) geht zwischendurch 151 m bergab
@@ -37,17 +37,17 @@ HINWEIS        Route O Sole Mio (Südsüdwestpfeiler) geht zwischendurch 167 m b
 HINWEIS        Route Voyage selon Gulliver (Südwand) geht zwischendurch 167 m bergab
 HINWEIS        Route Elixir d’Astaroth (Südostwand) geht zwischendurch 167 m bergab
 HINWEIS        Route Directe des Capucins (Ostwand) geht zwischendurch 167 m bergab
-HINWEIS        Route Triple Directe (nur Name) geht zwischendurch 167 m bergab
+HINWEIS        Route Triple Directe geht zwischendurch 167 m bergab
 HINWEIS        Route Sourire de l’été (Südwand) geht zwischendurch 167 m bergab
 HINWEIS        Route Via Lecco (Ragni-Route, Südostwand) geht zwischendurch 167 m bergab
 HINWEIS        Route Voie Petit (Ostwand) geht zwischendurch 167 m bergab
-HINWEIS        Route Tabou (nur Name, Chandelle du Tacul) geht zwischendurch 167 m bergab
-HINWEIS        Route Week-End in Transylvania (nur Name, Trident du Tacul) geht zwischendurch 167 m bergab
-HINWEIS        Route Bonne Éthique (nur Name, Trident du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Tabou (Chandelle du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Week-End in Transylvania (Trident du Tacul) geht zwischendurch 167 m bergab
+HINWEIS        Route Bonne Éthique (Trident du Tacul) geht zwischendurch 167 m bergab
 HINWEIS        Route Écho des Alpages (Südostwand) geht zwischendurch 167 m bergab
 HINWEIS        Route L’Or du Temps (Südwand, Start an der Bonatti-Route) geht zwischendurch 167 m bergab
 HINWEIS        Route Po-Eticomania (Ostwand) geht zwischendurch 167 m bergab
-HINWEIS        Route Alta Tension (nur Name) geht zwischendurch 167 m bergab
+HINWEIS        Route Alta Tension geht zwischendurch 167 m bergab
 HINWEIS        Route Eau et Gaz à tous les étages (Ostwand) geht zwischendurch 167 m bergab
 HINWEIS        Route Fragrant Délire (Südostwand) geht zwischendurch 167 m bergab
 HINWEIS        Route De fil en aiguille (Südwand) geht zwischendurch 167 m bergab
@@ -82,16 +82,16 @@ HINWEIS        Route Nordwand, No Siesta geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Extreme Dream (Variante des MacIntyre-Starts) geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Manitua (Schild links des Croz-Sporns) geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Hugues d'en Haut geht zwischendurch 151 m bergab
-HINWEIS        Route Nordwand, Directe à la Pointe Walker (nur Name) geht zwischendurch 151 m bergab
-HINWEIS        Route Nordwand, Monomania (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Directe à la Pointe Walker geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Monomania geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Alexis (rechte Rinne des oberen Eisfelds) geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Eldorado (Babanov) geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Slowenenroute (Croz-Sporn, untere Rinne) geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, A Leï geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Combinaison Polonaise (nach der Polnischen Route) geht zwischendurch 151 m bergab
-HINWEIS        Route Nordwand, Yugoslavenroute (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Yugoslavenroute geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand der Pointe Hélène, La Belle Hélène geht zwischendurch 151 m bergab
-HINWEIS        Route Nordwand, Heidi (nur Name) geht zwischendurch 151 m bergab
+HINWEIS        Route Nordwand, Heidi geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Directe à la Pointe Marguerite geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand der Pointe Marguerite, Couzy-Desmaison geht zwischendurch 151 m bergab
 HINWEIS        Route Nordwand, Basique (Pointe Whymper) geht zwischendurch 151 m bergab
