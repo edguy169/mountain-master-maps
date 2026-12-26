@@ -6,11 +6,11 @@ HINWEIS    272  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 240766 (x 39648, y 13893) 1638 bis 1651 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 341952 (x 29928, y 21705) 3015 bis 3029 m, 52 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 545785 (x 32161, y 14957) 3086 bis 3122 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    776  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    775  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1730 (x 20252, y 18684) 1809 bis 1864 m, 35 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 93864 (x 22820, y 6907) 1691 bis 1716 m, 59 Grad, Platte, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 381540 (x 25161, y 25942) 4084 bis 4121 m, 51 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 2, Griffe 2, Haken 0, Lager 0
-             Feld 482054 (x 18155, y 27008) 3758 bis 3802 m, 76 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 72404 (x 14078, y 32585) 2409 bis 2446 m, 35 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 2, Eis 1, Griffe 2, Haken 0, Lager 0
+             Feld 381525 (x 25515, y 25925) 4188 bis 4198 m, 52 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 2, Haken 0, Lager 0
+             Feld 482047 (x 18170, y 27026) 3706 bis 3758 m, 76 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 2, Haken 0, Lager 0
              Feld 548879 (x 27135, y 15609) 3238 bis 3274 m, 74 Grad, Randkluft, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Überschreitung vom Col du Diable bis Corne du Diable (Arête du Diable) geht zwischendurch 151 m bergab
 HINWEIS        Route Überschreitung vom Col du Diable bis Pointe Carmen (Arête du Diable) geht zwischendurch 151 m bergab
