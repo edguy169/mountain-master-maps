@@ -8,9 +8,9 @@ HINWEIS     13  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 560280 (x 40681, y 36568) 2174 bis 2218 m, 73 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
 HINWEIS    480  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4123 (x 51627, y 6162) 1613 bis 1654 m, 30 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
-             Feld 309660 (x 33679, y 37410) 2829 bis 2875 m, 43 Grad, Platte, Boden Firn, Fels 7, Eis 3, Griffe 5, Haken 2, Lager 0
-             Feld 412912 (x 56048, y 33540) 1694 bis 1745 m, 40 Grad, Steiles und dünnes Eis, Boden Eis, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
-             Feld 469320 (x 41290, y 37090) 2806 bis 2818 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
+             Feld 309779 (x 31941, y 37484) 4367 bis 4415 m, 29 Grad, Firnhang, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 1
+             Feld 412932 (x 56090, y 33549) 1716 bis 1779 m, 50 Grad, Steiles und dünnes Eis, Boden Eis, Fels 0, Eis 6, Griffe 0, Haken 0, Lager 0
+             Feld 470020 (x 41290, y 37295) 2717 bis 2752 m, 48 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 4, Griffe 5, Haken 0, Lager 0
              Feld 570967 (x 41295, y 35905) 3014 bis 3062 m, 68 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 4, Griffe 5, Haken 4, Lager 0
 HINWEIS        Route Cassin Ridge (Erstbegehung 1961) geht zwischendurch 152 m bergab
 HINWEIS        Route South Buttress (Erstbegehung 1954, Thayer-Route) geht zwischendurch 528 m bergab
