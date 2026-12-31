@@ -1,28 +1,32 @@
-Widersprüche im Massiv 3, 647551 Felder geprüft, 37 Regeln
+Widersprüche im Massiv 3, 620147 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS     42  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
-             Feld 2379 (x 37550, y 29800) 5528 bis 5537 m, 43 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 208529 (x 19830, y 34870) 4831 bis 4843 m, 41 Grad, Felsgrat, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 371422 (x 39343, y 57203) 4583 bis 4603 m, 37 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 545965 (x 36737, y 25628) 6042 bis 6082 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-             Feld 646176 (x 48747, y 30093) 5086 bis 5114 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    413  Kombination, die es im ganzen Massiv höchstens zweimal gibt
-             Feld 14600 (x 50980, y 35666) 4561 bis 4624 m, 18 Grad, Rinne, Boden Moräne, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 1
-             Feld 199974 (x 22920, y 33455) 5764 bis 5823 m, 56 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 2, Griffe 5, Haken 0, Lager 0
-             Feld 248532 (x 50063, y 19393) 7774 bis 7830 m, 44 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 5, Griffe 3, Haken 0, Lager 0
-             Feld 353659 (x 40778, y 52090) 5050 bis 5084 m, 39 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 2, Haken 0, Lager 0
-             Feld 644461 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
-HINWEIS        Route Erstbesteigung 1980 allein durch Ivano Ghirardini: Rinne auf der rechten Bergseite, Grat und Gipfelwand geht zwischendurch 153 m bergab
-HINWEIS        Route Südostwand, Route der Erstbesteigung 1960 geht zwischendurch 218 m bergab
-HINWEIS        Route Versuch 1938: Serac-Gletscher und Südostwand, Umkehr rund 200 m unter dem Gipfel geht zwischendurch 158 m bergab
-HINWEIS        Route Versuch 1957: Manchester Himalayan Expedition, Südostwand, rund 100 m unter dem Gipfel umgekehrt geht zwischendurch 173 m bergab
-HINWEIS        Route Ostgrat (Ziel der Briten 1989), erreicht wurde nur der Fuß des Masherbrum East geht zwischendurch 391 m bergab
-HINWEIS        Route Ostwand: Erkundung 1987 durch Child, Swenson, Scott und Macartney-Snape, bis 6500 m abgebrochen geht zwischendurch 248 m bergab
-HINWEIS        Route Westgrat und Nordwestgrat, britische Erstbesteigung 1956 geht zwischendurch 641 m bergab
-HINWEIS        Route Südostgrat, französische Route 1956 geht zwischendurch 245 m bergab
+HINWEIS     27  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+             Feld 13576 (x 46136, y 19425) 6137 bis 6169 m, 51 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 210972 (x 37490, y 10866) 4746 bis 4782 m, 36 Grad, Leichter Fels, Boden Geröll, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 317045 (x 6720, y 37727) 4662 bis 4693 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 360679 (x 56578, y 10663) 5776 bis 5804 m, 54 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 614646 (x 36262, y 19860) 5246 bis 5290 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
+HINWEIS    309  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+             Feld 3967 (x 53336, y 17196) 6543 bis 6589 m, 64 Grad, Firngrat, Boden Fels, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
+             Feld 85511 (x 39086, y 53573) 4082 bis 4102 m, 41 Grad, Firnhang, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
+             Feld 282319 (x 22271, y 32840) 5108 bis 5189 m, 45 Grad, Rinne, Boden Fels, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 425307 (x 16080, y 41810) 3750 bis 3763 m, 42 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 615545 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
+HINWEIS        Route Ostwand: Erkundung 1987 durch Child, Swenson, Scott und Macartney-Snape, bis 6500 m abgebrochen geht zwischendurch 241 m bergab
 HINWEIS        Route Skil-Brum-Sattel, Versuch 1995 (Italiener unter Visintini), am Sattel abgebrochen geht zwischendurch 167 m bergab
-HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwischendurch 506 m bergab
-HINWEIS        Route Slowenische Route über die Südsüdostwand (Jugoslawische Route) geht zwischendurch 385 m bergab
-HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 687 m bergab
+HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwischendurch 502 m bergab
+HINWEIS        Route Südostwand, Route der Erstbesteigung 1960 geht zwischendurch 233 m bergab
+HINWEIS        Route Versuch 1938: Serac-Gletscher und Südostwand, Umkehr rund 200 m unter dem Gipfel geht zwischendurch 164 m bergab
+HINWEIS        Route Versuch 1955: neuseeländische Mannschaft an der Südostwand, im Tiefschnee gescheitert geht zwischendurch 221 m bergab
+HINWEIS        Route Versuch 1957: Manchester Himalayan Expedition, Südostwand, rund 100 m unter dem Gipfel umgekehrt geht zwischendurch 214 m bergab
+HINWEIS        Route Ostgrat (Ziel der Briten 1989), erreicht wurde nur der Fuß des Masherbrum East geht zwischendurch 387 m bergab
+HINWEIS        Route Westgrat und Nordwestgrat, britische Erstbesteigung 1956 geht zwischendurch 637 m bergab
+HINWEIS        Route Südostgrat, französische Route 1956 geht zwischendurch 228 m bergab
+HINWEIS        Route Erstbesteigung 1980 allein durch Ivano Ghirardini: Rinne auf der rechten Bergseite, Grat und Gipfelwand geht zwischendurch 159 m bergab
+HINWEIS        Route Britische Route über die Südwestwand zum Gipfel geht zwischendurch 346 m bergab
+HINWEIS        Route Slowenische Route über die Südsüdostwand (Jugoslawische Route) geht zwischendurch 386 m bergab
+HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 678 m bergab
+HINWEIS        Route Südwestwand: Versuch der Briten 1975 bis rund 250 m unter den Gipfel geht zwischendurch 346 m bergab
+HINWEIS        Route Südwestwand von unten, Alpinstil-Versuch 1984, Umkehr rund eineinhalb Seillängen unter dem Gipfelfirn geht zwischendurch 346 m bergab
 HINWEIS        Route No Fear, Nordwestwand (2011) geht zwischendurch 737 m bergab
 WIDERSPRUCHSFREI: ja

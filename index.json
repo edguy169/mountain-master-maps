@@ -38,9 +38,9 @@
   "name": "Baltoro, K2",
   "art": "Massiv",
   "welle": 1,
-  "felder": 647551,
+  "felder": 620147,
   "routen": 104,
-  "mb": 105.8,
+  "mb": 104.3,
   "version": 1
  },
  {
@@ -148,7 +148,7 @@
   "name": "Annapurna",
   "art": "Massiv",
   "welle": 1,
-  "felder": 581612,
+  "felder": 578093,
   "routen": 60,
   "mb": 87.7,
   "version": 1
