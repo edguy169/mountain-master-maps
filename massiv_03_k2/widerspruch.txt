@@ -12,8 +12,6 @@ HINWEIS    334  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 278456 (x 21920, y 32214) 5192 bis 5261 m, 59 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 2, Griffe 3, Haken 2, Lager 0
              Feld 411354 (x 18170, y 36641) 4353 bis 4427 m, 43 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 4, Haken 0, Lager 0
              Feld 615545 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
-FEHLER      1  Wand, durch die frei ein leichterer Weg führt als die leichteste echte Route
-             e01a244, 180 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 496257 496260 496265 496266 496268
 HINWEIS        Route Ostwand: Erkundung 1987 durch Child, Swenson, Scott und Macartney-Snape, bis 6500 m abgebrochen geht zwischendurch 241 m bergab
 HINWEIS        Route Skil-Brum-Sattel, Versuch 1995 (Italiener unter Visintini), am Sattel abgebrochen geht zwischendurch 167 m bergab
 HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwischendurch 502 m bergab
@@ -31,4 +29,4 @@ HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 678
 HINWEIS        Route Südwestwand: Versuch der Briten 1975 bis rund 250 m unter den Gipfel geht zwischendurch 346 m bergab
 HINWEIS        Route Südwestwand von unten, Alpinstil-Versuch 1984, Umkehr rund eineinhalb Seillängen unter dem Gipfelfirn geht zwischendurch 346 m bergab
 HINWEIS        Route No Fear, Nordwestwand (2011) geht zwischendurch 737 m bergab
-WIDERSPRUCHSFREI: nein
+WIDERSPRUCHSFREI: ja

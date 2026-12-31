@@ -9,7 +9,7 @@ HINWEIS     51  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
 HINWEIS    187  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 4520 (x 14682, y 3532) 1682 bis 1697 m, 45 Grad, Weg und Geröll, Boden Fels, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 0
              Feld 39315 (x 8929, y 4394) 1302 bis 1321 m, 45 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 72326 (x 15235, y 6674) 2010 bis 2050 m, 76 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 73804 (x 14662, y 5724) 2058 bis 2074 m, 78 Grad, Dach und Überhang, Boden Fels, Fels 6, Eis 0, Griffe 3, Haken 1, Lager 0
+             Feld 72259 (x 14046, y 5549) 1942 bis 1990 m, 74 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 73792 (x 14633, y 5871) 2030 bis 2070 m, 71 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 1, Haken 0, Lager 0
              Feld 82878 (x 12887, y 6151) 1786 bis 1834 m, 76 Grad, Platte, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
 WIDERSPRUCHSFREI: ja

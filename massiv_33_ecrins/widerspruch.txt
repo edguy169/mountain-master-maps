@@ -1,16 +1,16 @@
 Widersprüche im Massiv 33, 306091 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS    101  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS    100  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 234 (x 3734, y 2558) 1027 bis 1042 m, 50 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 43133 (x 5765, y 10350) 1980 bis 2003 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 144787 (x 24944, y 15084) 2563 bis 2587 m, 46 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 223679 (x 3397, y 9138) 1170 bis 1182 m, 45 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
+             Feld 37098 (x 16080, y 9354) 2580 bis 2606 m, 47 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 143871 (x 18758, y 14800) 2866 bis 2895 m, 53 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 223094 (x 18479, y 9928) 2729 bis 2784 m, 62 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 305977 (x 17055, y 7526) 3918 bis 3954 m, 74 Grad, Steile Wand, Boden Fels, Fels 8, Eis 0, Griffe 2, Haken 1, Lager 0
-HINWEIS    416  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    423  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 5 (x 3230, y 2160) 932 bis 958 m, 61 Grad, Platte, Boden Wald, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
-             Feld 111479 (x 18711, y 24963) 3622 bis 3667 m, 46 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 217018 (x 17620, y 7583) 3860 bis 3924 m, 57 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 279454 (x 21151, y 17391) 2818 bis 2866 m, 67 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
+             Feld 111996 (x 16847, y 24992) 2276 bis 2300 m, 45 Grad, Randkluft, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
+             Feld 218618 (x 16663, y 8188) 3082 bis 3103 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 2, Eis 2, Griffe 3, Haken 0, Lager 0
+             Feld 280101 (x 20733, y 17302) 3314 bis 3374 m, 76 Grad, Steiles und dünnes Eis, Boden Fels, Fels 7, Eis 6, Griffe 2, Haken 1, Lager 0
              Feld 305809 (x 17051, y 7787) 3270 bis 3318 m, 77 Grad, Riss, Boden Fels, Fels 8, Eis 0, Griffe 2, Haken 1, Lager 0
 HINWEIS        Route Nordwestwand, Voie Devies und Gervasutti geht zwischendurch 256 m bergab
 HINWEIS        Route Direkte Südwand, Allain und Leininger geht zwischendurch 169 m bergab
