@@ -6,12 +6,14 @@ HINWEIS     27  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 317045 (x 6720, y 37727) 4662 bis 4693 m, 41 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 360679 (x 56578, y 10663) 5776 bis 5804 m, 54 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 614646 (x 36262, y 19860) 5246 bis 5290 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    309  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    334  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3967 (x 53336, y 17196) 6543 bis 6589 m, 64 Grad, Firngrat, Boden Fels, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 85511 (x 39086, y 53573) 4082 bis 4102 m, 41 Grad, Firnhang, Boden Eis, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
-             Feld 282319 (x 22271, y 32840) 5108 bis 5189 m, 45 Grad, Rinne, Boden Fels, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 425307 (x 16080, y 41810) 3750 bis 3763 m, 42 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
+             Feld 33167 (x 50695, y 22901) 5249 bis 5280 m, 23 Grad, Firnhang, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 1
+             Feld 278456 (x 21920, y 32214) 5192 bis 5261 m, 59 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 7, Eis 2, Griffe 3, Haken 2, Lager 0
+             Feld 411354 (x 18170, y 36641) 4353 bis 4427 m, 43 Grad, Rinne, Boden Fels, Fels 3, Eis 4, Griffe 4, Haken 0, Lager 0
              Feld 615545 (x 49218, y 30699) 5386 bis 5446 m, 60 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 4, Griffe 1, Haken 0, Lager 0
+FEHLER      1  Wand, durch die frei ein leichterer Weg führt als die leichteste echte Route
+             e01a244, 180 m hoch, leichtester Weg 4 statt mindestens 5 (geschätzt aus 67 Grad), Felder 496257 496260 496265 496266 496268
 HINWEIS        Route Ostwand: Erkundung 1987 durch Child, Swenson, Scott und Macartney-Snape, bis 6500 m abgebrochen geht zwischendurch 241 m bergab
 HINWEIS        Route Skil-Brum-Sattel, Versuch 1995 (Italiener unter Visintini), am Sattel abgebrochen geht zwischendurch 167 m bergab
 HINWEIS        Route Ostgrat (Staircase Route), Erstbesteigung 1976 geht zwischendurch 502 m bergab
@@ -29,4 +31,4 @@ HINWEIS        Route Grand Diedre Desplomado, Westpfeiler geht zwischendurch 678
 HINWEIS        Route Südwestwand: Versuch der Briten 1975 bis rund 250 m unter den Gipfel geht zwischendurch 346 m bergab
 HINWEIS        Route Südwestwand von unten, Alpinstil-Versuch 1984, Umkehr rund eineinhalb Seillängen unter dem Gipfelfirn geht zwischendurch 346 m bergab
 HINWEIS        Route No Fear, Nordwestwand (2011) geht zwischendurch 737 m bergab
-WIDERSPRUCHSFREI: ja
+WIDERSPRUCHSFREI: nein
