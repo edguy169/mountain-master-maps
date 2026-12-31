@@ -1,16 +1,1 @@
-[
-{
-"art": "gipfel",
-"name": "Nideggener Felsen",
-"x": 851.0,
-"y": 1802.0,
-"z": 309,
-"feld": 52,
-"hoehe_echt": 309,
-"hoehe_modell": 311,
-"baujahr": null,
-"lager": null,
-"quelle": "Massivliste",
-"herkunft": "belegt"
-}
-]
+[{"art": "gipfel", "name": "Nideggener Felsen", "x": 851.0, "y": 1802.0, "z": 309, "feld": 52, "hoehe_echt": 309, "hoehe_modell": 311, "baujahr": null, "lager": null, "quelle": "Massivliste", "herkunft": "belegt"}]
