@@ -20,6 +20,8 @@
  "hauptwind_grad": 215,
  "baumgrenze": 1600,
  "schneegrenze": 2300,
+ "lawine_breit_m": 100,
+ "gefahr_stand": 8,
  "raster": {
   "res": 4.0,
   "nx": 3702,
