@@ -21,7 +21,7 @@
  "baumgrenze": 1300,
  "schneegrenze": 4450,
  "lawine_breit_m": 100,
- "gefahr_stand": 8,
+ "gefahr_stand": 9,
  "raster": {
   "res": 5.0,
   "nx": 2942,
