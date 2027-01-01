@@ -6,11 +6,11 @@ HINWEIS     52  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 296186 (x 44985, y 39410) 5742 bis 5762 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 397005 (x 30837, y 25534) 5017 bis 5050 m, 58 Grad, Gletscherbruch, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
              Feld 554253 (x 22637, y 45753) 5582 bis 5638 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    118  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    120  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 13851 (x 22392, y 35788) 7672 bis 7710 m, 29 Grad, Firngrat, Boden Firn, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 1
              Feld 106174 (x 38088, y 46108) 6421 bis 6451 m, 40 Grad, Eiswand, Boden Firn, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
-             Feld 236417 (x 14831, y 28934) 6399 bis 6476 m, 58 Grad, Firngrat, Boden Firn, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 367214 (x 7673, y 23572) 4389 bis 4442 m, 24 Grad, Leichter Fels, Boden Moräne, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 1
+             Feld 237812 (x 14737, y 29213) 6166 bis 6246 m, 52 Grad, Steiles und dünnes Eis, Boden Firn, Fels 1, Eis 5, Griffe 1, Haken 0, Lager 0
+             Feld 369240 (x 7944, y 24492) 4320 bis 4332 m, 18 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 1
              Feld 559534 (x 28177, y 3265) 5394 bis 5426 m, 70 Grad, Randkluft, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Ostflanke und Südostgrat (Japaner und Pakistaner 1962) geht zwischendurch 187 m bergab
 HINWEIS        Route Likah-Gletscher und Südostgrat (Waller 1935, Versuch) geht zwischendurch 784 m bergab

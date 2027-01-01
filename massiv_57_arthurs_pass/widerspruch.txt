@@ -6,7 +6,7 @@ HINWEIS     18  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 14821 (x 9205, y 6608) 1390 bis 1410 m, 53 Grad, Leichter Fels, Boden Fels, Fels 5, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 30743 (x 6190, y 9855) 1705 bis 1709 m, 37 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 53725 (x 3780, y 8126) 1306 bis 1342 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    151  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    152  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 6205 (x 10433, y 4300) 767 bis 785 m, 49 Grad, Leichter Fels, Boden Wald, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 15146 (x 6815, y 6705) 2020 bis 2056 m, 35 Grad, Rinne, Boden Fels, Fels 1, Eis 3, Griffe 1, Haken 0, Lager 0
              Feld 20347 (x 6247, y 7923) 2016 bis 2056 m, 43 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0

@@ -12,4 +12,6 @@ HINWEIS    101  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 25450 (x 8758, y 10304) 5067 bis 5108 m, 35 Grad, Leichter Fels, Boden Fels, Fels 3, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 35763 (x 7199, y 13627) 4866 bis 4921 m, 30 Grad, Firnhang, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 0
              Feld 43327 (x 6491, y 3962) 3478 bis 3494 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
+HINWEIS        Route Westgrat 1963 (Italiener, Erstbesteigung) geht zwischendurch 278 m bergab
+HINWEIS        Route Nordwestgrat 2011 (Schwestern aus Neuseeland) geht zwischendurch 278 m bergab
 WIDERSPRUCHSFREI: ja

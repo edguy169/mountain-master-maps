@@ -6,12 +6,12 @@ HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 24752 (x 9245, y 14692) 4903 bis 4948 m, 62 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 42215 (x 12127, y 23916) 3430 bis 3455 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 56390 (x 13253, y 8845) 5106 bis 5154 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    171  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    180  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3132 (x 6640, y 7285) 4983 bis 4996 m, 34 Grad, Felsgrat, Boden Moräne, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 17762 (x 9085, y 13069) 6263 bis 6320 m, 54 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 21854 (x 9738, y 14045) 5402 bis 5459 m, 36 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 3, Griffe 4, Haken 0, Lager 0
-             Feld 24556 (x 9536, y 14660) 4727 bis 4766 m, 42 Grad, Firnhang, Boden Eis, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 17661 (x 8788, y 13049) 6543 bis 6608 m, 64 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 21677 (x 6850, y 13975) 5669 bis 5674 m, 37 Grad, Leichter Fels, Boden Geröll, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
+             Feld 24501 (x 9198, y 14661) 4996 bis 5057 m, 62 Grad, Steiles und dünnes Eis, Boden Fels, Fels 6, Eis 8, Griffe 3, Haken 2, Lager 0
              Feld 56302 (x 13165, y 8777) 4886 bis 4906 m, 60 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 0
-HINWEIS        Route Argentinische Ostwandroute über den ganzen Ostgletscher (1978) geht zwischendurch 225 m bergab
-HINWEIS        Route Variante der Mendoziner über die Pyramide (1982) geht zwischendurch 281 m bergab
+HINWEIS        Route Güssfeldts Versuch über Valle Penitente und den Büßerpass (1883) geht zwischendurch 182 m bergab
+HINWEIS        Route Güssfeldt Route vollendet (Chilenen) geht zwischendurch 182 m bergab
 WIDERSPRUCHSFREI: ja

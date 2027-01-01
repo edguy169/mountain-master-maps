@@ -6,11 +6,11 @@ HINWEIS      9  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 69223 (x 6016, y 24701) 1633 bis 1655 m, 39 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 96510 (x 23434, y 13332) 437 bis 458 m, 46 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 112940 (x 5279, y 5673) 2014 bis 2050 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    438  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    440  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 589 (x 13202, y 7311) 650 bis 665 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 21938 (x 15025, y 15910) 1851 bis 1858 m, 46 Grad, Felsgrat, Boden Geröll, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 86462 (x 9008, y 10189) 2444 bis 2497 m, 40 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 5, Eis 3, Griffe 5, Haken 0, Lager 0
-             Feld 104604 (x 13011, y 11089) 2414 bis 2446 m, 72 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 6, Eis 6, Griffe 3, Haken 2, Lager 0
+             Feld 86465 (x 9286, y 10216) 2265 bis 2332 m, 34 Grad, Leichter Fels, Boden Firn, Fels 3, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 104608 (x 13016, y 11105) 2430 bis 2446 m, 73 Grad, Rinne, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
              Feld 114550 (x 5105, y 5710) 2354 bis 2386 m, 67 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 3, Eis 5, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Puerta Blanca (Ostseite) geht zwischendurch 257 m bergab
 HINWEIS        Route Hypermermoz (Nordwestwand) geht zwischendurch 168 m bergab

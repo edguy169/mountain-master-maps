@@ -3,11 +3,11 @@ Felder mit mindestens einem Fehler: 0
 HINWEIS      2  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 44049 (x 19144, y 13080) 2174 bis 2197 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 64241 (x 12267, y 9972) 2577 bis 2600 m, 36 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-HINWEIS    215  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    221  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1316 (x 29605, y 11444) 2422 bis 2462 m, 45 Grad, Leichter Fels, Boden Wiese, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 5607 (x 27823, y 14007) 3401 bis 3453 m, 37 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 3, Eis 1, Griffe 4, Haken 0, Lager 0
-             Feld 36078 (x 21065, y 10640) 3026 bis 3030 m, 31 Grad, Randkluft, Boden Firn, Fels 0, Eis 2, Griffe 0, Haken 0, Lager 0
-             Feld 59911 (x 11579, y 7469) 2011 bis 2054 m, 41 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 5, Haken 0, Lager 0
+             Feld 5421 (x 28195, y 13916) 3349 bis 3370 m, 41 Grad, Firnhang, Boden Firn, Fels 2, Eis 3, Griffe 1, Haken 0, Lager 0
+             Feld 35333 (x 20626, y 10441) 3304 bis 3341 m, 33 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 2, Haken 0, Lager 0
+             Feld 59907 (x 11732, y 7440) 2076 bis 2082 m, 41 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 3, Eis 1, Griffe 2, Haken 0, Lager 0
              Feld 85557 (x 13379, y 9246) 2206 bis 2230 m, 60 Grad, Verschneidung, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Lefroy und Victoria über den Abbot Pass geht zwischendurch 515 m bergab
 WIDERSPRUCHSFREI: ja

@@ -6,11 +6,11 @@ HINWEIS     98  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 220978 (x 11375, y 10620) 6094 bis 6159 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
              Feld 320072 (x 4808, y 30720) 3694 bis 3722 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 492062 (x 22635, y 13038) 6290 bis 6326 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    395  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    398  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 18 (x 20913, y 23728) 5244 bis 5272 m, 12 Grad, Flacher Gletscher, Boden Eis, Fels 0, Eis 1, Griffe 0, Haken 0, Lager 2
-             Feld 53787 (x 14258, y 30956) 6285 bis 6342 m, 31 Grad, Steiles und dünnes Eis, Boden Firn, Fels 3, Eis 4, Griffe 3, Haken 0, Lager 0
-             Feld 146302 (x 16020, y 40640) 5073 bis 5082 m, 33 Grad, Rinne, Boden Moräne, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 338332 (x 23375, y 10902) 7025 bis 7074 m, 12 Grad, Firngrat, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 2
+             Feld 53892 (x 10646, y 31004) 6003 bis 6030 m, 31 Grad, Rinne, Boden Firn, Fels 3, Eis 5, Griffe 3, Haken 0, Lager 0
+             Feld 146334 (x 16000, y 40655) 5053 bis 5066 m, 39 Grad, Rinne, Boden Geröll, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 338817 (x 23975, y 11130) 6769 bis 6815 m, 46 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 497509 (x 26546, y 21902) 6954 bis 7002 m, 66 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 4, Eis 3, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Südwestwand vom Yalung-Gletscher, Normalweg (1955) geht zwischendurch 477 m bergab
 HINWEIS        Route La Luce del Nirvana, direkter Ausstieg in der Südwestwand geht zwischendurch 477 m bergab

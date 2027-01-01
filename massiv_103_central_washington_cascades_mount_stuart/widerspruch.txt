@@ -8,8 +8,8 @@ HINWEIS     33  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 37622 (x 8984, y 9243) 2474 bis 2490 m, 41 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
 HINWEIS    130  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 1403 (x 8216, y 7024) 2267 bis 2285 m, 43 Grad, Firngrat, Boden Eis, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
-             Feld 6924 (x 11402, y 9310) 1827 bis 1870 m, 70 Grad, Steile Wand, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 10389 (x 9247, y 10429) 2193 bis 2262 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 1, Haken 0, Lager 0
+             Feld 6843 (x 9215, y 9279) 2359 bis 2389 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 9932 (x 9710, y 10280) 2388 bis 2421 m, 34 Grad, Leichter Fels, Boden Moräne, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 35963 (x 9683, y 9240) 2298 bis 2334 m, 61 Grad, Flacher Gletscher, Boden Firn, Fels 0, Eis 3, Griffe 0, Haken 0, Lager 0
              Feld 38099 (x 11705, y 5478) 1870 bis 1894 m, 63 Grad, Riss, Boden Fels, Fels 2, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Cascadian Couloir geht zwischendurch 405 m bergab

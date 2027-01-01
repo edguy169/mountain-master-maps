@@ -11,8 +11,8 @@ HINWEIS     61  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 39706 (x 4930, y 16460) 3370 bis 3376 m, 45 Grad, Felsgrat, Boden Wald, Fels 3, Eis 0, Griffe 4, Haken 0, Lager 0
 HINWEIS        Route Ayoloco-Gletscher (Westseite) geht zwischendurch 201 m bergab
 HINWEIS        Route Directa al Pecho (Nordwestwand) geht zwischendurch 201 m bergab
-HINWEIS        Route La Hernia (Nordwestwand) geht zwischendurch 201 m bergab
-HINWEIS        Route El Orgasmo del Cerdo (Westgletscher) geht zwischendurch 201 m bergab
-HINWEIS        Route Oz (Nordwestgletscher) geht zwischendurch 201 m bergab
-HINWEIS        Route Westgletscher und Nordgrat (1932) geht zwischendurch 201 m bergab
+HINWEIS        Route La Hernia (Nordwestwand) geht zwischendurch 199 m bergab
+HINWEIS        Route El Orgasmo del Cerdo (Westgletscher) geht zwischendurch 199 m bergab
+HINWEIS        Route Oz (Nordwestgletscher) geht zwischendurch 199 m bergab
+HINWEIS        Route Westgletscher und Nordgrat (1932) geht zwischendurch 199 m bergab
 WIDERSPRUCHSFREI: ja

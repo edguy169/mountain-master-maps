@@ -6,12 +6,13 @@ HINWEIS     46  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 22925 (x 4968, y 9092) 1566 bis 1576 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 25948 (x 9845, y 9638) 743 bis 763 m, 56 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 34106 (x 8719, y 3599) 518 bis 550 m, 71 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS     69  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS     72  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 521 (x 9714, y 2867) 655 bis 686 m, 45 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 17628 (x 7374, y 8276) 1593 bis 1624 m, 47 Grad, Felsgrat, Boden Fels, Fels 3, Eis 0, Griffe 2, Haken 0, Lager 0
              Feld 22302 (x 7561, y 9010) 1639 bis 1677 m, 42 Grad, Platte, Boden Wiese, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 34098 (x 8548, y 3661) 510 bis 530 m, 83 Grad, Dach und Überhang, Boden Fels, Fels 8, Eis 0, Griffe 1, Haken 2, Lager 0
+             Feld 34096 (x 8441, y 3718) 502 bis 534 m, 78 Grad, Verschneidung, Boden Fels, Fels 7, Eis 0, Griffe 2, Haken 2, Lager 0
              Feld 39937 (x 7556, y 8187) 1262 bis 1290 m, 77 Grad, Quergang, Boden Fels, Fels 5, Eis 0, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Three Peak Traverse geht zwischendurch 171 m bergab
 HINWEIS        Route Middle Peak East Face geht zwischendurch 163 m bergab
+HINWEIS        Route Leichtester Weg (East Route) geht zwischendurch 247 m bergab
 WIDERSPRUCHSFREI: ja

@@ -6,10 +6,10 @@ HINWEIS    160  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 163023 (x 4843, y 37033) 2675 bis 2695 m, 41 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 347787 (x 40000, y 33876) 5243 bis 5295 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 522574 (x 49335, y 31995) 5114 bis 5146 m, 72 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    235  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    242  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 15043 (x 44943, y 9903) 5862 bis 5885 m, 47 Grad, Fels mit Schnee und Eis, Boden Wald, Fels 4, Eis 3, Griffe 4, Haken 0, Lager 0
-             Feld 51077 (x 43336, y 16946) 6168 bis 6194 m, 46 Grad, Fels mit Schnee und Eis, Boden Wiese, Fels 3, Eis 3, Griffe 3, Haken 0, Lager 0
-             Feld 305232 (x 21960, y 23340) 5362 bis 5369 m, 26 Grad, Rinne, Boden Eis, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 1
+             Feld 52269 (x 44845, y 17140) 7038 bis 7055 m, 33 Grad, Fels mit Schnee und Eis, Boden Firn, Fels 4, Eis 4, Griffe 3, Haken 0, Lager 0
+             Feld 307100 (x 20713, y 23809) 5072 bis 5116 m, 41 Grad, Rinne, Boden Eis, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 353925 (x 44290, y 36319) 6279 bis 6351 m, 43 Grad, Eiswand, Boden Firn, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
              Feld 531183 (x 49845, y 35454) 5626 bis 5654 m, 68 Grad, Gletscherbruch, Boden Firn, Fels 0, Eis 5, Griffe 0, Haken 0, Lager 0
 HINWEIS        Route Nordseite und Nordgrat (Normalweg, 1964) geht zwischendurch 244 m bergab

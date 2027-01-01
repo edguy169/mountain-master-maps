@@ -1,16 +1,16 @@
 Widersprüche im Massiv 8, 658458 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS    719  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS    718  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 2575 (x 40145, y 22867) 2119 bis 2128 m, 55 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 104862 (x 18101, y 27174) 1684 bis 1707 m, 48 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 104906 (x 17673, y 27171) 1684 bis 1709 m, 58 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 257379 (x 18951, y 17887) 1787 bis 1804 m, 42 Grad, Leichter Fels, Boden Wald, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 372080 (x 23823, y 19456) 1835 bis 1865 m, 49 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 652361 (x 44530, y 47903) 1842 bis 1858 m, 42 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 2, Haken 0, Lager 2
-HINWEIS    209  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    212  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 3104 (x 34363, y 23031) 2236 bis 2240 m, 4 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 3
-             Feld 104876 (x 20237, y 27196) 2378 bis 2432 m, 44 Grad, Platte, Boden Fels, Fels 4, Eis 0, Griffe 2, Haken 0, Lager 0
-             Feld 362824 (x 21233, y 27765) 1969 bis 2013 m, 17 Grad, Leichter Fels, Boden Wald, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 1
-             Feld 530814 (x 20165, y 27259) 2454 bis 2506 m, 86 Grad, Riss, Boden Fels, Fels 6, Eis 0, Griffe 2, Haken 2, Lager 0
+             Feld 104919 (x 19910, y 27190) 2935 bis 2974 m, 46 Grad, Platte, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 371357 (x 28371, y 19100) 3145 bis 3170 m, 45 Grad, Quergang, Boden Fels, Fels 3, Eis 0, Griffe 3, Haken 0, Lager 0
+             Feld 532173 (x 20130, y 26479) 2738 bis 2750 m, 77 Grad, Riss, Boden Fels, Fels 4, Eis 0, Griffe 3, Haken 0, Lager 0
              Feld 632147 (x 35818, y 21312) 2678 bis 2722 m, 85 Grad, Kamin, Boden Fels, Fels 5, Eis 0, Griffe 1, Haken 0, Lager 0
 HINWEIS        Route Vogelwild, Südostpfeiler der Punta Ombretta geht zwischendurch 195 m bergab
 HINWEIS        Route Ostroute durch die Valle Strut mit der Ferrata Gabitta d'Ignoti geht zwischendurch 319 m bergab

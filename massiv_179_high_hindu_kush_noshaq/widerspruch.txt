@@ -6,11 +6,11 @@ HINWEIS     58  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 407465 (x 55316, y 33375) 4280 bis 4325 m, 40 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
              Feld 503385 (x 24610, y 34040) 4090 bis 4105 m, 53 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 676055 (x 28771, y 39345) 5110 bis 5162 m, 70 Grad, Steile Wand, Boden Fels, Fels 9, Eis 0, Griffe 5, Haken 4, Lager 0
-HINWEIS    330  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    339  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 7039 (x 15930, y 64370) 4440 bis 4445 m, 14 Grad, Randkluft, Boden Eis, Fels 0, Eis 0, Griffe 0, Haken 0, Lager 1
-             Feld 157036 (x 10942, y 52860) 6856 bis 6920 m, 45 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 0
-             Feld 305857 (x 33444, y 40325) 5050 bis 5111 m, 36 Grad, Fels mit Schnee und Eis, Boden Geröll, Fels 1, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 462442 (x 20656, y 54382) 6050 bis 6083 m, 38 Grad, Rinne, Boden Fels, Fels 2, Eis 3, Griffe 3, Haken 0, Lager 0
+             Feld 157661 (x 22735, y 53072) 4265 bis 4307 m, 10 Grad, Leichter Fels, Boden Fels, Fels 1, Eis 0, Griffe 3, Haken 0, Lager 2
+             Feld 309822 (x 37850, y 40901) 7027 bis 7063 m, 44 Grad, Eiswand, Boden Firn, Fels 0, Eis 4, Griffe 0, Haken 0, Lager 0
+             Feld 459206 (x 21699, y 53493) 4674 bis 4722 m, 45 Grad, Firnhang, Boden Eis, Fels 1, Eis 2, Griffe 3, Haken 0, Lager 0
              Feld 678910 (x 26377, y 38219) 6914 bis 6958 m, 67 Grad, Steiles und dünnes Eis, Boden Firn, Fels 2, Eis 4, Griffe 3, Haken 0, Lager 0
 HINWEIS        Route Südwestgrat vom South-Barum-Gletscher (Erstbesteigung 1950) geht zwischendurch 406 m bergab
 HINWEIS        Route Nordwand (The Secret Line) geht zwischendurch 781 m bergab
@@ -45,6 +45,7 @@ HINWEIS        Route Nordwestwand 2025 (Georgier) geht zwischendurch 907 m berga
 HINWEIS        Route Südwand über den Mittelgrat zum Südgipfel geht zwischendurch 173 m bergab
 HINWEIS        Route Nordwestwand zum Nordwestgipfel geht zwischendurch 320 m bergab
 HINWEIS        Route Südwand und Plateau zum Südostgipfel geht zwischendurch 152 m bergab
+HINWEIS        Route Erstbesteigung 1964 durch die Nordwand geht zwischendurch 221 m bergab
 HINWEIS        Route Südgipfel 1967 über den Südgrat geht zwischendurch 289 m bergab
 HINWEIS        Route Mittelgipfel 1977 (Japaner) geht zwischendurch 202 m bergab
 HINWEIS        Route Kotgaz-Gletscher und Kotgaz Zom 1966 (Erstbesteigung) geht zwischendurch 450 m bergab
